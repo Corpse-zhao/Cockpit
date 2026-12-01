@@ -19,18 +19,32 @@ final class CockpitCastEngine: ObservableObject {
     @Published var isRunning: Bool = false
     @Published var isProbing: Bool = false
     /// 投屏中：界面据此切到「中间安全区」布局，避免被 aspect-fill 裁掉内容
-    @Published var castActive: Bool = false
+    @Published var castActive: Bool = false {
+        didSet { if oldValue != castActive { recomputeMode() } }
+    }
+
     /// 显示模式：true=投屏模式（三个小圆避开 P 挡），false=手机模式（原版大圆）
-    /// 由设置页开关控制；投屏时强制用投屏模式，投屏结束恢复用户选择
-    var castMode: Bool {
-        get { UserDefaults.standard.bool(forKey: "cast_view_mode") }
-        set {
-            objectWillChange.send()
-            UserDefaults.standard.set(newValue, forKey: "cast_view_mode")
+    ///
+    /// 注意：这里必须是真正的 `@Published` 存储属性。
+    /// 之前写成「计算属性 + 手动 objectWillChange.send()」，SwiftUI 在重建
+    /// 分段选择器时读到的还是 UserDefaults 里的旧值，表现就是点一下「投屏模式」
+    /// 立刻弹回「手机模式」。
+    @Published var castMode: Bool = CockpitCastEngine.storedCastMode() {
+        didSet {
+            guard oldValue != castMode else { return }
+            UserDefaults.standard.set(castMode, forKey: CockpitCastEngine.castModeKey)
             recomputeMode()
         }
     }
-    @Published var effectiveCastMode: Bool = false
+
+    /// 界面实际用哪套布局 = 用户选择 或 正在投屏（投屏时强制投屏布局）
+    @Published private(set) var effectiveCastMode: Bool = false
+
+    static let castModeKey = "cast_view_mode"
+
+    static func storedCastMode() -> Bool {
+        UserDefaults.standard.bool(forKey: castModeKey)
+    }
 
     private func recomputeMode() {
         let eff = castActive || castMode
@@ -88,6 +102,8 @@ final class CockpitCastEngine: ObservableObject {
 
     init() {
         callbackQueue.setSpecific(key: queueKey, value: 1)
+        // 冷启动就按上次选的模式渲染，不然选了投屏模式重启又回到大圆
+        effectiveCastMode = castMode
     }
 
     deinit {

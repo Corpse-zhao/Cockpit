@@ -47,31 +47,37 @@ struct NeonCastGauge: View {
 
 
     /// 大圆表盘已丢弃：改为围绕仪表 P 挡卡片的三个小圆。
-    /// 位置按用户实拍红圈标定（仪表会把画面拉宽，故此处为逻辑画布比例）：
-    /// 速度 x66%/y37%、功率 x62%/y67%、电压 x79%/y83%，
-    /// 避开 P 挡卡片占据的右上 x73-98%/y19-73%。
+    ///
+    /// 坐标是「安全区」内的比例（safeInset 之后那块，投到仪表上不会被裁）：
+    /// 仪表右侧 P 挡卡片实际占据 安全区 x0.80~1.00 / y0.09~0.53，
+    /// 所以三个圆全部压在它左边或下边。排列是一个规整的「L」：
+    ///   速度 / 功率 上下垂直（同一个 x = 0.62）
+    ///   功率 / 电压 左右平行（同一个 y = 0.72）
     var body: some View {
         GeometryReader { geo in
             let w = geo.size.width
             let h = geo.size.height
-            // 圆直径按整个屏幕宽度的 15%（仪表上投出来是约 170px 的小圆）
-            let d = min(w * 0.15, h * 0.28)
+            // 圆直径：按安全区宽 15.5% 取，投到 848×480 上约 105px
+            let d = min(w * 0.155, h * 0.29)
+            // 三圆的公共坐标轴：竖列 x、横排 y
+            let colX = w * 0.62
+            let rowY = h * 0.72
 
             ZStack(alignment: .topLeading) {
-                // 速度：红圈中心 x66% / y37%（P 挡卡片左上）
+                // 速度：大号圆，竖列上半（P 挡卡片左侧）
                 dial(value: Fmt.speed(speed), unit: "km/h", d: d,
                      accent: theme.accent, big: true)
-                    .position(x: w * 0.66 - d / 2, y: h * 0.37 - d / 2)
+                    .position(x: colX, y: h * 0.30)
 
-                // 功率：红圈中心 x62% / y67%（P 挡卡片左下）
+                // 功率：竖列下半，与电压同一水平线
                 dial(value: String(format: "%.2f", powerKW), unit: "kW", d: d,
                      accent: theme.needle, big: false)
-                    .position(x: w * 0.62 - d / 2, y: h * 0.67 - d / 2)
+                    .position(x: colX, y: rowY)
 
-                // 电压：红圈中心 x79% / y83%（P 挡卡片正下方）
-                dial(value: String(format: "%.1fV", voltage),
-                     unit: tempText, d: d, accent: theme.accent, big: false)
-                    .position(x: w * 0.79 - d / 2, y: h * 0.83 - d / 2)
+                // 电压：右下（P 挡卡片正下方的空白），与功率同一水平线
+                dial(value: String(format: "%.1f", voltage),
+                     unit: "V" + tempSuffix, d: d, accent: theme.accent, big: false)
+                    .position(x: colX + d * 1.55, y: rowY)
             }
             .frame(width: w, height: h)
         }
@@ -87,17 +93,18 @@ struct NeonCastGauge: View {
             Circle()
                 .stroke(accent.opacity(0.22), lineWidth: 6)
                 .blur(radius: 4)
-            VStack(spacing: d * 0.01) {
+            VStack(spacing: d * 0.015) {
                 Text(value)
-                    .font(.system(size: d * (big ? 0.30 : 0.25),
+                    .font(.system(size: d * (big ? 0.34 : 0.30),
                                   weight: .bold, design: .rounded))
                     .foregroundColor(.white)
                     .minimumScaleFactor(0.5)
                     .lineLimit(1)
                 Text(unit)
-                    .font(.system(size: d * 0.10, weight: .semibold))
-                    .foregroundColor(.white.opacity(0.70))
+                    .font(.system(size: d * 0.13, weight: .semibold))
+                    .foregroundColor(.white.opacity(0.78))
                     .lineLimit(1)
+                    .minimumScaleFactor(0.7)
             }
             .padding(.horizontal, d * 0.03)
         }
@@ -105,16 +112,10 @@ struct NeonCastGauge: View {
         .shadow(color: accent.opacity(0.25), radius: 8)
     }
 
-    private var tempText: String {
-        guard let t = temp else { return "—" }
-        return String(format: "%.0f℃", t)
-    }
-
-    private func divider(side: CGFloat) -> some View {
-        Rectangle()
-            .fill(Color.white.opacity(0.42))
-            .frame(width: side * 0.30, height: 1)
-            .padding(.vertical, side * 0.026)
+    /// 电压圆的副标题：V · 26℃
+    private var tempSuffix: String {
+        guard let t = temp else { return "" }
+        return String(format: " · %.0f℃", t)
     }
 }
 
