@@ -26,21 +26,18 @@ struct NeonBigGauge: View {
     private var majorCount: Int { 8 }
 
     var body: some View {
-
         GeometryReader { geo in
-
             let side = min(geo.size.width, geo.size.height)
+            gaugeContent(side: side)
+        }
+    }
 
-            let R = side / 2 - side * 0.035
-
-            let ring = side * 0.058
-
-            let cx = geo.size.width / 2
-
-            let cy = geo.size.height / 2
-
-            let p = min(max(progress, 0), 1)
-
+    private func gaugeContent(side: CGFloat) -> some View {
+        let R = side / 2 - side * 0.035
+        let ring = side * 0.058
+        let cx = side / 2
+        let cy = side / 2
+        let p = min(max(progress, 0), 1)
             ZStack {
 
                 // 内圈底盘（深色圆 + 品红描边发光）
@@ -232,9 +229,6 @@ struct NeonBigGauge: View {
                 .frame(width: side * 0.56)
 
             }
-
-        }
-
     }
 
     private var tempText: String {
