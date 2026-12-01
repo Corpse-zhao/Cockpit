@@ -114,12 +114,12 @@ struct SettingsView: View {
 
     var body: some View {
         Form {
+            castSection
             appearanceSection
             weatherSection
             portraitSection
             speedSourceSection
             connectionSection
-            castSection
             batterySection
             vehicleSection
             sensorSection
