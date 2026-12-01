@@ -118,14 +118,8 @@ final class CockpitCastEngine: ObservableObject {
         control.onReceive = { [weak self] data in self?.handleControl(data) }
         video.onReceive = { [weak self] data in self?.handleControl(data) }
 
-        let defaults = UserDefaults.standard
-        // 避开右上角仪表 P 挡遮挡：柔化那一片表盘弧段，整体不缩放
-        let avoid = AvoidConfig(
-            enabled: defaults.object(forKey: "cast_avoid_enabled") as? Bool ?? true,
-            strength: defaults.object(forKey: "cast_avoid_strength") as? Double ?? 26)
         let source = ScreenCaptureSource(width: preset.width,
-                                         height: preset.height,
-                                         avoid: avoid)
+                                         height: preset.height)
         source.start()
         screenSource = source
         if !source.failureMessage.isEmpty {

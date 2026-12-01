@@ -6,10 +6,7 @@ struct CastSettingsView: View {
     @EnvironmentObject var caster: CockpitCastEngine
     @AppStorage("cast_host") private var host = "192.168.1.1"
     @AppStorage("cast_auto") private var autoCast = false
-    @AppStorage("cast_avoid_enabled") private var avoidEnabled = true
-    @AppStorage("cast_avoid_strength") private var avoidStrength = 26.0
     @State private var showDiag = false
-    @State private var showAvoid = false
 
     private var diagText: String { Diag.tail(14) }
 
@@ -94,20 +91,9 @@ struct CastSettingsView: View {
                     .foregroundColor(.secondary)
             }
 
-            DisclosureGroup("避开右上角 P 挡遮挡", isExpanded: $showAvoid) {
-                Toggle("开启（柔化右上角表盘弧段）", isOn: $avoidEnabled)
-                HStack {
-                    Text("柔化强度").frame(width: 70, alignment: .leading)
-                    Slider(value: $avoidStrength, in: 8...60, step: 2)
-                    Text("\(Int(avoidStrength))").frame(width: 28, alignment: .trailing)
-                        .font(.caption.monospacedDigit())
-                }
-                Button("恢复默认（强度 26）") { avoidStrength = 26 }
-                    .font(.caption)
-                Text("九号仪表固件会在右上角叠一块 P 挡/状态卡片，盖住表盘 100–140 那段。开启后只把那一小片柔化淡入背景，速度/功率/电压读数都在左侧不受影响，整体画面不缩放。改完重启投屏生效。")
-                    .font(.caption2)
-                    .foregroundColor(.secondary)
-            }
+            Text("投屏画面已按九号 5 寸完整显示（不裁切）；仪表右上角的 P 挡卡片由仪表固件叠加，霓虹仪表盘已把读数改成围绕它的三个小圆（速度左上/功率左下/电压右下），右上角留空。")
+                .font(.caption2)
+                .foregroundColor(.secondary)
 
             DisclosureGroup("诊断日志", isExpanded: $showDiag) {
                 Text(diagText)
