@@ -5,15 +5,13 @@ import CoreMedia
 import ReplayKit
 import UIKit
 
-/// 投屏安全边距（像素，基于 848x480 的目标画布）。
-/// 九号 5 寸仪表顶部会叠一块状态区（信号/电量/时间），把画面内容避开它。
-struct CastInsets {
-    var top: Int
-    var bottom: Int
-    var left: Int
-    var right: Int
+/// 右上角 P 挡遮挡区的柔化配置。
+/// 九号 5 寸仪表固件在右上角叠一块挡位/状态卡片，盖住表盘 100–140 那段。
+struct AvoidConfig {
+    var enabled: Bool
+    var strength: Double   // 高斯模糊半径
 
-    static let `default` = CastInsets(top: 48, bottom: 0, left: 0, right: 0)
+    static let `default` = AvoidConfig(enabled: true, strength: 26)
 }
 
 /// ReplayKit 整屏抓帧源。
@@ -26,7 +24,7 @@ struct CastInsets {
 final class ScreenCaptureSource {
     private let width: Int
     private let height: Int
-    private let insets: CastInsets
+    private let avoid: AvoidConfig
     private let ciContext = CIContext(options: nil)
     private let lock = NSLock()
     private var destBuffers: [CVPixelBuffer] = []
@@ -35,10 +33,10 @@ final class ScreenCaptureSource {
     private var running = false
     private(set) var failureMessage = ""
 
-    init(width: Int, height: Int, insets: CastInsets = .default) {
+    init(width: Int, height: Int, avoid: AvoidConfig = .default) {
         self.width = width
         self.height = height
-        self.insets = insets
+        self.avoid = avoid
     }
 
     var isRunning: Bool { running }
@@ -78,31 +76,47 @@ final class ScreenCaptureSource {
         destIndex = (destIndex + 1) % destBuffers.count
         let dest = destBuffers[destIndex]
 
-        // 可用区域 = 目标尺寸扣掉安全边距（顶部状态区等遮挡）
-        let top = max(0, min(insets.top, height - 32))
-        let bottom = max(0, min(insets.bottom, height - 32 - top))
-        let left = max(0, min(insets.left, width - 32))
-        let right = max(0, min(insets.right, width - 32 - left))
-        let availW = width - left - right
-        let availH = height - top - bottom
         let srcImage = CIImage(cvPixelBuffer: src)
         let ext = srcImage.extent
+        let frame = CGRect(x: 0, y: 0, width: width, height: height)
 
-        // 等比缩放到可用区域（aspect-fit，不裁内容），居中放进可用区
-        let scale = min(CGFloat(availW) / ext.width, CGFloat(availH) / ext.height)
+        // 整屏铺满（aspect-fill），不缩放留黑：读数位置保持原样
+        let scale = max(CGFloat(width) / ext.width, CGFloat(height) / ext.height)
         var ci = srcImage.transformed(by: CGAffineTransform(scaleX: scale, y: scale))
         let e = ci.extent
-        let tx = CGFloat(left) + (CGFloat(availW) - e.width) / 2 - e.minX
-        // CoreImage 原点在左下：顶部留白对应 y 从 bottom 起
-        let ty = CGFloat(bottom) + (CGFloat(availH) - e.height) / 2 - e.minY
-        ci = ci.transformed(by: CGAffineTransform(translationX: tx, y: ty))
+        ci = ci.transformed(by: CGAffineTransform(
+            translationX: CGFloat(width) / 2 - e.midX,
+            y: CGFloat(height) / 2 - e.midY))
+        ci = ci.cropped(to: frame)
 
-        // 先把整块 buffer 涂黑（安全区留黑），再画缩放后的画面
-        let black = CIImage(color: CIColor(red: 0, green: 0, blue: 0, alpha: 1))
-            .cropped(to: CGRect(x: 0, y: 0, width: width, height: height))
-        let composed = ci.compositingOverImage(black)
-        ciContext.render(composed, to: dest,
-                         bounds: CGRect(x: 0, y: 0, width: width, height: height),
+        var composed = ci
+        if avoid.enabled {
+            // 右上角仪表固件 P 挡卡片遮挡区：按实拍换算 x669-848、y34-262。
+            // CoreImage 原点左下，转成 y = (height-262) .. (height-34)。
+            // 对该区做高斯柔化 + 横向渐变遮罩，让表盘右上弧段渐隐到背景，
+            // 三个读数（速度/功率/电压都在 x<669）完整保留，不突兀。
+            let topPx = CGFloat(height - 262)
+            let blockH = CGFloat(262 - 34)
+            let x0 = CGFloat(660)
+            let blockW = CGFloat(width) - x0
+            let rect = CGRect(x: x0, y: topPx, width: blockW, height: blockH)
+
+            let blurred = ci.applyingFilter("CIGaussianBlur",
+                                            parameters: [kCIInputRadiusKey: avoid.strength])
+            let grad = CIFilter.linearGradient()
+            grad.point0 = CIVector(x: x0, y: 0)
+            grad.point1 = CIVector(x: x0 + blockW * 0.45, y: 0)
+            grad.color0 = CIColor.black
+            grad.color1 = CIColor.white
+            let mask = (grad.outputImage ?? CIImage.empty()).cropped(to: rect)
+            let blend = CIFilter.blendWithMask()
+            blend.inputImage = blurred
+            blend.backgroundImage = ci
+            blend.maskImage = mask
+            composed = (blend.outputImage ?? ci).cropped(to: frame)
+        }
+
+        ciContext.render(composed, to: dest, bounds: frame,
                          colorSpace: CGColorSpaceCreateDeviceRGB())
         latestBuffer = dest
     }

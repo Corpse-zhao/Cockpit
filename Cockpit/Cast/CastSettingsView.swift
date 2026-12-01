@@ -6,26 +6,12 @@ struct CastSettingsView: View {
     @EnvironmentObject var caster: CockpitCastEngine
     @AppStorage("cast_host") private var host = "192.168.1.1"
     @AppStorage("cast_auto") private var autoCast = false
-    @AppStorage("cast_inset_top") private var insetTop = 48
-    @AppStorage("cast_inset_bottom") private var insetBottom = 0
-    @AppStorage("cast_inset_left") private var insetLeft = 0
-    @AppStorage("cast_inset_right") private var insetRight = 0
+    @AppStorage("cast_avoid_enabled") private var avoidEnabled = true
+    @AppStorage("cast_avoid_strength") private var avoidStrength = 26.0
     @State private var showDiag = false
-    @State private var showInsets = false
+    @State private var showAvoid = false
 
     private var diagText: String { Diag.tail(14) }
-
-    private func insetRow(_ label: String, value: Binding<Int>, max: Int) -> some View {
-        HStack {
-            Text(label).frame(width: 40, alignment: .leading)
-            Slider(value: Binding(
-                get: { Double(value.wrappedValue) },
-                set: { value.wrappedValue = Int($0) }
-            ), in: 0...Double(max), step: 4)
-            Text("\(value.wrappedValue)").frame(width: 36, alignment: .trailing)
-                .font(.caption.monospacedDigit())
-        }
-    }
 
     var body: some View {
         Section {
@@ -108,16 +94,17 @@ struct CastSettingsView: View {
                     .foregroundColor(.secondary)
             }
 
-            DisclosureGroup("避开遮挡 · 安全边距（默认顶部 48px）", isExpanded: $showInsets) {
-                insetRow("顶部", value: $insetTop, max: 160)
-                insetRow("底部", value: $insetBottom, max: 160)
-                insetRow("左侧", value: $insetLeft, max: 160)
-                insetRow("右侧", value: $insetRight, max: 160)
-                Button("恢复默认（顶部 48px）") {
-                    insetTop = 48; insetBottom = 0; insetLeft = 0; insetRight = 0
+            DisclosureGroup("避开右上角 P 挡遮挡", isExpanded: $showAvoid) {
+                Toggle("开启（柔化右上角表盘弧段）", isOn: $avoidEnabled)
+                HStack {
+                    Text("柔化强度").frame(width: 70, alignment: .leading)
+                    Slider(value: $avoidStrength, in: 8...60, step: 2)
+                    Text("\(Int(avoidStrength))").frame(width: 28, alignment: .trailing)
+                        .font(.caption.monospacedDigit())
                 }
-                .font(.caption)
-                Text("仪表会叠一层状态栏遮住画面顶部；把这些值调大让画面缩进留白区，改完重启投屏生效。")
+                Button("恢复默认（强度 26）") { avoidStrength = 26 }
+                    .font(.caption)
+                Text("九号仪表固件会在右上角叠一块 P 挡/状态卡片，盖住表盘 100–140 那段。开启后只把那一小片柔化淡入背景，速度/功率/电压读数都在左侧不受影响，整体画面不缩放。改完重启投屏生效。")
                     .font(.caption2)
                     .foregroundColor(.secondary)
             }

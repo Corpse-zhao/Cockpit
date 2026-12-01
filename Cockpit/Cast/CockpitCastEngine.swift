@@ -118,15 +118,14 @@ final class CockpitCastEngine: ObservableObject {
         control.onReceive = { [weak self] data in self?.handleControl(data) }
         video.onReceive = { [weak self] data in self?.handleControl(data) }
 
-        // 安全边距：把整屏画面缩进可用区域，让仪表自身的遮挡区落在留白上
-        let insets = CastInsets(
-            top: UserDefaults.standard.integer(forKey: "cast_inset_top"),
-            bottom: UserDefaults.standard.integer(forKey: "cast_inset_bottom"),
-            left: UserDefaults.standard.integer(forKey: "cast_inset_left"),
-            right: UserDefaults.standard.integer(forKey: "cast_inset_right"))
+        let defaults = UserDefaults.standard
+        // 避开右上角仪表 P 挡遮挡：柔化那一片表盘弧段，整体不缩放
+        let avoid = AvoidConfig(
+            enabled: defaults.object(forKey: "cast_avoid_enabled") as? Bool ?? true,
+            strength: defaults.object(forKey: "cast_avoid_strength") as? Double ?? 26)
         let source = ScreenCaptureSource(width: preset.width,
                                          height: preset.height,
-                                         insets: insets)
+                                         avoid: avoid)
         source.start()
         screenSource = source
         if !source.failureMessage.isEmpty {
