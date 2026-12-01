@@ -103,16 +103,16 @@ final class ScreenCaptureSource {
 
             let blurred = ci.applyingFilter("CIGaussianBlur",
                                             parameters: [kCIInputRadiusKey: avoid.strength])
-            let grad = CIFilter.linearGradient()
-            grad.point0 = CIVector(x: x0, y: 0)
-            grad.point1 = CIVector(x: x0 + blockW * 0.45, y: 0)
-            grad.color0 = CIColor.black
-            grad.color1 = CIColor.white
+            guard let grad = CIFilter(name: "CILinearGradient") else { return }
+            grad.setValue(CIVector(x: x0, y: 0), forKey: "inputPoint0")
+            grad.setValue(CIVector(x: x0 + blockW * 0.45, y: 0), forKey: "inputPoint1")
+            grad.setValue(CIColor.black, forKey: "inputColor0")
+            grad.setValue(CIColor.white, forKey: "inputColor1")
             let mask = (grad.outputImage ?? CIImage.empty()).cropped(to: rect)
-            let blend = CIFilter.blendWithMask()
-            blend.inputImage = blurred
-            blend.backgroundImage = ci
-            blend.maskImage = mask
+            guard let blend = CIFilter(name: "CIBlendWithMask") else { return }
+            blend.setValue(blurred, forKey: kCIInputImageKey)
+            blend.setValue(ci, forKey: kCIInputBackgroundImageKey)
+            blend.setValue(mask, forKey: kCIInputMaskImageKey)
             composed = (blend.outputImage ?? ci).cropped(to: frame)
         }
 
