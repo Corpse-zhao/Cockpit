@@ -23,7 +23,10 @@ struct NeonCastDashboard: View {
                     Spacer(minLength: 0).frame(width: 360)
                 }
                 .padding(.horizontal, 16)
-                .padding(.vertical, 8)
+                // 顶部要让出九号固件那条系统栏（电量/时间/图标，约屏高 6%），
+                // 不然它会把面板第一行「控制器名 + 蓝牙已连接」盖掉。
+                .padding(.top, H * 0.075)
+                .padding(.bottom, 8)
 
                 NeonCastGauge(progress: progress, speed: speed, powerKW: powerKW, temp: temp, voltage: voltage, maxSpeed: maxSpeed)
             }
@@ -48,11 +51,12 @@ struct NeonCastGauge: View {
 
     /// 大圆表盘已丢弃：改为围绕仪表 P 挡卡片的三个小圆。
     ///
-    /// 坐标是「安全区」内的比例（safeInset 之后那块，投到仪表上不会被裁）：
-    /// 仪表右侧 P 挡卡片实际占据 安全区 x0.80~1.00 / y0.09~0.53，
-    /// 所以三个圆全部压在它左边或下边。排列是一个规整的「L」：
-    ///   速度 / 功率 上下垂直（同一个 x = 0.62）
-    ///   功率 / 电压 左右平行（同一个 y = 0.72）
+    /// 坐标是「安全区」内的比例（safeInset 之后那块，投到仪表上不会被裁）。
+    /// 实拍标定：P 挡卡片在安全区里占 x0.78~1.00 / y0.09~0.60（底边比早期估计低，
+    /// 之前电压圆的上沿被它切掉一块，所以整排往下压）。
+    /// 排列是一个规整的「L」：
+    ///   速度 / 功率 上下垂直（同一个 x）
+    ///   功率 / 电压 左右平行（同一个 y，且圆心 y 必须 > 卡片底边 + 半径）
     var body: some View {
         GeometryReader { geo in
             let w = geo.size.width
@@ -60,14 +64,14 @@ struct NeonCastGauge: View {
             // 圆直径：按安全区宽 15.5% 取，投到 848×480 上约 105px
             let d = min(w * 0.155, h * 0.29)
             // 三圆的公共坐标轴：竖列 x、横排 y
-            let colX = w * 0.62
-            let rowY = h * 0.72
+            let colX = w * 0.60
+            let rowY = h * 0.795
 
             ZStack(alignment: .topLeading) {
                 // 速度：大号圆，竖列上半（P 挡卡片左侧）
                 dial(value: Fmt.speed(speed), unit: "km/h", d: d,
                      accent: theme.accent, big: true)
-                    .position(x: colX, y: h * 0.30)
+                    .position(x: colX, y: h * 0.28)
 
                 // 功率：竖列下半，与电压同一水平线
                 dial(value: String(format: "%.2f", powerKW), unit: "kW", d: d,
