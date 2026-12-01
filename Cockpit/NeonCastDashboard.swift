@@ -51,17 +51,6 @@ struct NeonCastDashboard: View {
             .frame(width: safeW, height: H)
             .clipped()
             .frame(width: W, height: H)
-            // 预览时把「投到仪表上会被裁掉」的两条区域压暗，所见即所得
-            .overlay(alignment: .center) {
-                if !caster.castActive && safeInset > 0 {
-                    HStack(spacing: 0) {
-                        Color.black.opacity(0.45).frame(width: W * safeInset / 2)
-                        Color.clear
-                        Color.black.opacity(0.45).frame(width: W * safeInset / 2)
-                    }
-                    .allowsHitTesting(false)
-                }
-            }
         }
     }
 
