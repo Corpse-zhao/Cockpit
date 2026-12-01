@@ -6,9 +6,26 @@ struct CastSettingsView: View {
     @EnvironmentObject var caster: CockpitCastEngine
     @AppStorage("cast_host") private var host = "192.168.1.1"
     @AppStorage("cast_auto") private var autoCast = false
+    @AppStorage("cast_inset_top") private var insetTop = 48
+    @AppStorage("cast_inset_bottom") private var insetBottom = 0
+    @AppStorage("cast_inset_left") private var insetLeft = 0
+    @AppStorage("cast_inset_right") private var insetRight = 0
     @State private var showDiag = false
+    @State private var showInsets = false
 
     private var diagText: String { Diag.tail(14) }
+
+    private func insetRow(_ label: String, value: Binding<Int>, max: Int) -> some View {
+        HStack {
+            Text(label).frame(width: 40, alignment: .leading)
+            Slider(value: Binding(
+                get: { Double(value.wrappedValue) },
+                set: { value.wrappedValue = Int($0) }
+            ), in: 0...Double(max), step: 4)
+            Text("\(value.wrappedValue)").frame(width: 36, alignment: .trailing)
+                .font(.caption.monospacedDigit())
+        }
+    }
 
     var body: some View {
         Section {
@@ -87,6 +104,20 @@ struct CastSettingsView: View {
                         .foregroundColor(.orange)
                 }
                 Text("本机 \(caster.localIPText)")
+                    .font(.caption2)
+                    .foregroundColor(.secondary)
+            }
+
+            DisclosureGroup("避开遮挡 · 安全边距（默认顶部 48px）", isExpanded: $showInsets) {
+                insetRow("顶部", value: $insetTop, max: 160)
+                insetRow("底部", value: $insetBottom, max: 160)
+                insetRow("左侧", value: $insetLeft, max: 160)
+                insetRow("右侧", value: $insetRight, max: 160)
+                Button("恢复默认（顶部 48px）") {
+                    insetTop = 48; insetBottom = 0; insetLeft = 0; insetRight = 0
+                }
+                .font(.caption)
+                Text("仪表会叠一层状态栏遮住画面顶部；把这些值调大让画面缩进留白区，改完重启投屏生效。")
                     .font(.caption2)
                     .foregroundColor(.secondary)
             }

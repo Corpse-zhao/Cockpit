@@ -118,11 +118,19 @@ final class CockpitCastEngine: ObservableObject {
         control.onReceive = { [weak self] data in self?.handleControl(data) }
         video.onReceive = { [weak self] data in self?.handleControl(data) }
 
-        let source = ScreenCaptureSource(width: preset.width, height: preset.height)
+        // 安全边距：把整屏画面缩进可用区域，让仪表自身的遮挡区落在留白上
+        let insets = CastInsets(
+            top: UserDefaults.standard.integer(forKey: "cast_inset_top"),
+            bottom: UserDefaults.standard.integer(forKey: "cast_inset_bottom"),
+            left: UserDefaults.standard.integer(forKey: "cast_inset_left"),
+            right: UserDefaults.standard.integer(forKey: "cast_inset_right"))
+        let source = ScreenCaptureSource(width: preset.width,
+                                         height: preset.height,
+                                         insets: insets)
         source.start()
         screenSource = source
-        if let msg = source.failureMessage, !msg.isEmpty {
-            statusText = msg
+        if !source.failureMessage.isEmpty {
+            statusText = source.failureMessage
             stop()
             return
         }

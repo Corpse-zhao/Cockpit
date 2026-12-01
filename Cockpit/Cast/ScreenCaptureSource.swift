@@ -5,6 +5,17 @@ import CoreMedia
 import ReplayKit
 import UIKit
 
+/// 投屏安全边距（像素，基于 848x480 的目标画布）。
+/// 九号 5 寸仪表顶部会叠一块状态区（信号/电量/时间），把画面内容避开它。
+struct CastInsets {
+    var top: Int
+    var bottom: Int
+    var left: Int
+    var right: Int
+
+    static let `default` = CastInsets(top: 48, bottom: 0, left: 0, right: 0)
+}
+
 /// ReplayKit 整屏抓帧源。
 ///
 /// 把 Cockpit 当前屏幕（仪表 / 数据台 / 设置，任何 SwiftUI 页面）按投屏目标尺寸
@@ -15,6 +26,7 @@ import UIKit
 final class ScreenCaptureSource {
     private let width: Int
     private let height: Int
+    private let insets: CastInsets
     private let ciContext = CIContext(options: nil)
     private let lock = NSLock()
     private var destBuffers: [CVPixelBuffer] = []
@@ -23,9 +35,10 @@ final class ScreenCaptureSource {
     private var running = false
     private(set) var failureMessage = ""
 
-    init(width: Int, height: Int) {
+    init(width: Int, height: Int, insets: CastInsets = .default) {
         self.width = width
         self.height = height
+        self.insets = insets
     }
 
     var isRunning: Bool { running }
@@ -64,9 +77,31 @@ final class ScreenCaptureSource {
         defer { lock.unlock() }
         destIndex = (destIndex + 1) % destBuffers.count
         let dest = destBuffers[destIndex]
-        let ci = FrameRenderer.aspectFillTransform(
-            CIImage(cvPixelBuffer: src), destWidth: width, destHeight: height)
-        ciContext.render(ci, to: dest,
+
+        // 可用区域 = 目标尺寸扣掉安全边距（顶部状态区等遮挡）
+        let top = max(0, min(insets.top, height - 32))
+        let bottom = max(0, min(insets.bottom, height - 32 - top))
+        let left = max(0, min(insets.left, width - 32))
+        let right = max(0, min(insets.right, width - 32 - left))
+        let availW = width - left - right
+        let availH = height - top - bottom
+        let srcImage = CIImage(cvPixelBuffer: src)
+        let ext = srcImage.extent
+
+        // 等比缩放到可用区域（aspect-fit，不裁内容），居中放进可用区
+        let scale = min(CGFloat(availW) / ext.width, CGFloat(availH) / ext.height)
+        var ci = srcImage.transformed(by: CGAffineTransform(scaleX: scale, y: scale))
+        let e = ci.extent
+        let tx = CGFloat(left) + (CGFloat(availW) - e.width) / 2 - e.minX
+        // CoreImage 原点在左下：顶部留白对应 y 从 bottom 起
+        let ty = CGFloat(bottom) + (CGFloat(availH) - e.height) / 2 - e.minY
+        ci = ci.transformed(by: CGAffineTransform(translationX: tx, y: ty))
+
+        // 先把整块 buffer 涂黑（安全区留黑），再画缩放后的画面
+        let black = CIImage(color: CIColor(red: 0, green: 0, blue: 0, alpha: 1))
+            .cropped(to: CGRect(x: 0, y: 0, width: width, height: height))
+        let composed = ci.compositingOverImage(black)
+        ciContext.render(composed, to: dest,
                          bounds: CGRect(x: 0, y: 0, width: width, height: height),
                          colorSpace: CGColorSpaceCreateDeviceRGB())
         latestBuffer = dest
