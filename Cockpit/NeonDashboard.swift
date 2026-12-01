@@ -1510,7 +1510,8 @@ struct NeonDashboard: View {
 
                     voltage: booting ? 0 : (central.telemetry?.busVoltage ?? 0),
 
-                    safeInset: caster.castActive ? 0.185 : 0
+                    // 预览和真投屏必须用同一套安全区，否则预览里圆会压到面板上
+                    safeInset: 0.185
 
                 )
 
