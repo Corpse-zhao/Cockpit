@@ -18,10 +18,12 @@ struct DashboardPreset: Identifiable, Equatable {
     let rtpPayloadType: UInt8
     let kcpConv: UInt32
 
-    /// 五寸（KZ110 验证过）：848x480 H.264/RTP 20FPS 2000kbps
+    /// 五寸（KZ110 验证过）：848x480 H.264/RTP 20FPS。
+    /// 码率提到 3Mbps：整屏 UI 字多、细节密，2Mbps 压缩后发糊；
+    /// 仪表支持 RTCP subtype3 请求码率，3Mbps 仍在可接受范围。
     static let fiveInch = DashboardPreset(
-        id: "5inch", title: "五寸 848x480 20FPS 2Mbps",
-        width: 848, height: 480, fps: 20, bitrate: 2_000_000,
+        id: "5inch", title: "五寸 848x480 20FPS 3Mbps",
+        width: 848, height: 480, fps: 20, bitrate: 3_000_000,
         codec: .h264rtp, rtpPayloadType: 32, kcpConv: 0)
 
     /// 五寸 M5P：848x480，但按官方 HUD 参数（25fps / 500kbps / gop 10）

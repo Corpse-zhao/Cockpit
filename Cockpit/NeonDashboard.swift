@@ -179,28 +179,33 @@ struct NeonGauge: View {
     private var majorCount: Int { 8 }
 
     /// 大圆表盘已丢弃：改为围绕仪表 P 挡卡片的三个小圆。
-    /// 布局：速度左上、功率左下、电压右下，右上角留空给仪表固件叠加的挡位卡片。
+    /// 位置按用户实拍红圈标定（仪表会把画面拉宽，故此处为逻辑画布比例）：
+    /// 速度 x66%/y37%、功率 x62%/y67%、电压 x79%/y83%，
+    /// 避开 P 挡卡片占据的右上 x73-98%/y19-73%。
     var body: some View {
         GeometryReader { geo in
             let w = geo.size.width
             let h = geo.size.height
-            let d = min(w * 0.44, h * 0.44)
-            let gap = min(w, h) * 0.04
+            // 圆直径按整个屏幕宽度的 15%（仪表上投出来是约 170px 的小圆）
+            let d = min(w * 0.15, h * 0.28)
 
-            VStack(alignment: .leading, spacing: gap) {
-                HStack(spacing: gap) {
-                    dial(value: Fmt.speed(speed), unit: "km/h", d: d,
-                         accent: theme.accent, big: true)
-                    Spacer(minLength: 0)
-                }
-                HStack(spacing: gap) {
-                    dial(value: String(format: "%.2f", powerKW), unit: "kW", d: d,
-                         accent: theme.needle, big: false)
-                    dial(value: String(format: "%.1f", voltage),
-                         unit: tempText, d: d, accent: theme.accent, big: false)
-                }
+            ZStack(alignment: .topLeading) {
+                // 速度：红圈中心 x66% / y37%（P 挡卡片左上）
+                dial(value: Fmt.speed(speed), unit: "km/h", d: d,
+                     accent: theme.accent, big: true)
+                    .position(x: w * 0.66 - d / 2, y: h * 0.37 - d / 2)
+
+                // 功率：红圈中心 x62% / y67%（P 挡卡片左下）
+                dial(value: String(format: "%.2f", powerKW), unit: "kW", d: d,
+                     accent: theme.needle, big: false)
+                    .position(x: w * 0.62 - d / 2, y: h * 0.67 - d / 2)
+
+                // 电压：红圈中心 x79% / y83%（P 挡卡片正下方）
+                dial(value: String(format: "%.1fV", voltage),
+                     unit: tempText, d: d, accent: theme.accent, big: false)
+                    .position(x: w * 0.79 - d / 2, y: h * 0.83 - d / 2)
             }
-            .frame(width: w, height: h, alignment: .top)
+            .frame(width: w, height: h)
         }
     }
 
@@ -681,27 +686,30 @@ struct NeonDashboard: View {
         ZStack {
             WallpaperBackground()
 
-            HStack(spacing: 16) {
+            // 数据卡片占左侧约 60%，右侧留给三个读数圆 + 仪表 P 挡卡片
+            HStack(spacing: 0) {
                 NeonStatusPanel()
                     .frame(maxWidth: .infinity)
                     .opacity(revealCards ? 1 : 0)
                     .offset(y: revealCards ? 0 : 10)
-
-                NeonGauge(
-                    progress: gaugeProgress,
-                    speed: booting ? bootSpeed : central.speedKmh,
-                    powerKW: booting
-                        ? 0
-                        : (central.telemetry?.busVoltage ?? 0) * (central.telemetry?.busCurrent ?? 0) / 1000.0,
-                    temp: booting ? nil : central.telemetry?.controllerTemp,
-                    voltage: booting ? 0 : (central.telemetry?.busVoltage ?? 0),
-                    maxSpeed: maxSpeed
-                )
-                .frame(width: 310)
-                .scaleEffect(booting ? 0.985 : 1.0)
+                Spacer(minLength: 0)
+                    .frame(width: 360)
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 8)
+
+            // 三个读数圆覆盖全屏，按仪表实拍红圈的百分比定位，避开右上 P 挡卡片
+            NeonGauge(
+                progress: gaugeProgress,
+                speed: booting ? bootSpeed : central.speedKmh,
+                powerKW: booting
+                    ? 0
+                    : (central.telemetry?.busVoltage ?? 0) * (central.telemetry?.busCurrent ?? 0) / 1000.0,
+                temp: booting ? nil : central.telemetry?.controllerTemp,
+                voltage: booting ? 0 : (central.telemetry?.busVoltage ?? 0),
+                maxSpeed: maxSpeed
+            )
+            .scaleEffect(booting ? 0.985 : 1.0)
         }
         .opacity(appear ? 1 : 0)
         .onAppear {
