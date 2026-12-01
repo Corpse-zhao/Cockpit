@@ -18,6 +18,8 @@ final class CockpitCastEngine: ObservableObject {
     @Published var statusText: String = "待机"
     @Published var isRunning: Bool = false
     @Published var isProbing: Bool = false
+    /// 投屏中：界面据此切到「中间安全区」布局，避免被 aspect-fill 裁掉内容
+    @Published var castActive: Bool = false
     @Published var sentFrames: Int = 0
     @Published var sentPackets: Int = 0
     @Published var pongCount: Int = 0
@@ -167,6 +169,7 @@ final class CockpitCastEngine: ObservableObject {
         dashboardReport = ""
         statusText = "投屏中 → \(target):5012（本机 \(localIP ?? "-")）"
         isRunning = true
+        castActive = true
         BackgroundKeeper.shared.start()
         Diag.log("CockpitCast start 完成")
     }
@@ -195,6 +198,7 @@ final class CockpitCastEngine: ObservableObject {
         controlChannel?.stop(); controlChannel = nil
         BackgroundKeeper.shared.stop()
         isRunning = false
+        castActive = false
         if statusText.hasPrefix("投屏中") { statusText = "已停止" }
         Diag.log("CockpitCast stop：\(sentFrames) 帧 / \(sentPackets) 包")
     }

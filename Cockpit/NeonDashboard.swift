@@ -671,6 +671,7 @@ extension View {
 struct NeonDashboard: View {
     @EnvironmentObject var central: CockpitCentral
     @EnvironmentObject var bms: BmsCentral
+    @EnvironmentObject var caster: CockpitCastEngine
     @AppStorage("gauge_max_speed") private var maxSpeed = 140.0
     @AppStorage("boot_animation") private var bootAnimation = true
 
@@ -683,33 +684,46 @@ struct NeonDashboard: View {
     @State private var bootTimer: Timer?
 
     var body: some View {
-        ZStack {
-            WallpaperBackground()
+        GeometryReader { geo in
+            let W = geo.size.width
+            let H = geo.size.height
+            // 投屏时：aspect-fill 会裁掉左右各约 9%（手机2.17:1→仪表1.77:1）。
+            // 把内容预置在中间 81.5% 宽的安全区，裁掉的只是两侧留白，内容不丢、不变形。
+            let safeW = caster.castActive ? W * 0.815 : W
 
-            // 数据卡片占左侧约 60%，右侧留给三个读数圆 + 仪表 P 挡卡片
-            HStack(spacing: 0) {
-                NeonStatusPanel()
-                    .frame(maxWidth: .infinity)
-                    .opacity(revealCards ? 1 : 0)
-                    .offset(y: revealCards ? 0 : 10)
-                Spacer(minLength: 0)
-                    .frame(width: 360)
+            ZStack {
+                WallpaperBackground()
+
+                ZStack {
+                    // 数据卡片占左侧约 60%，右侧留给三个读数圆 + 仪表 P 挡卡片
+                    HStack(spacing: 0) {
+                        NeonStatusPanel()
+                            .frame(maxWidth: .infinity)
+                            .opacity(revealCards ? 1 : 0)
+                            .offset(y: revealCards ? 0 : 10)
+                        Spacer(minLength: 0)
+                            .frame(width: 360)
+                    }
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 8)
+
+                    // 三个读数圆覆盖全屏，按仪表实拍红圈的百分比定位，避开右上 P 挡卡片
+                    NeonGauge(
+                        progress: gaugeProgress,
+                        speed: booting ? bootSpeed : central.speedKmh,
+                        powerKW: booting
+                            ? 0
+                            : (central.telemetry?.busVoltage ?? 0) * (central.telemetry?.busCurrent ?? 0) / 1000.0,
+                        temp: booting ? nil : central.telemetry?.controllerTemp,
+                        voltage: booting ? 0 : (central.telemetry?.busVoltage ?? 0),
+                        maxSpeed: maxSpeed
+                    )
+                    .scaleEffect(booting ? 0.985 : 1.0)
+                }
+                .frame(width: safeW, height: H)
+                .clipped()
             }
-            .padding(.horizontal, 16)
-            .padding(.vertical, 8)
-
-            // 三个读数圆覆盖全屏，按仪表实拍红圈的百分比定位，避开右上 P 挡卡片
-            NeonGauge(
-                progress: gaugeProgress,
-                speed: booting ? bootSpeed : central.speedKmh,
-                powerKW: booting
-                    ? 0
-                    : (central.telemetry?.busVoltage ?? 0) * (central.telemetry?.busCurrent ?? 0) / 1000.0,
-                temp: booting ? nil : central.telemetry?.controllerTemp,
-                voltage: booting ? 0 : (central.telemetry?.busVoltage ?? 0),
-                maxSpeed: maxSpeed
-            )
-            .scaleEffect(booting ? 0.985 : 1.0)
+            .frame(width: W, height: H)
         }
         .opacity(appear ? 1 : 0)
         .onAppear {

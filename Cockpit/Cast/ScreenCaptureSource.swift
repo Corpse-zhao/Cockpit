@@ -69,19 +69,17 @@ final class ScreenCaptureSource {
         let ext = srcImage.extent
         let frame = CGRect(x: 0, y: 0, width: width, height: height)
 
-        // 完整显示（aspect-fit）：手机 19.5:9 不硬塞进 848x480(1.77:1)，
-        // 否则左右被裁掉、速度表盘缺一块（实拍反馈"尺寸不对"）。
-        // 等比缩放后居中，上下留黑边——界面内容一字不裁。
-        let scale = min(CGFloat(width) / ext.width, CGFloat(height) / ext.height)
+        // 铺满全屏、不拉伸：等比放大（aspect-fill）覆盖 848x480。
+        // 手机 19.5:9 比仪表 1.77:1 宽，左右各会被裁约 9%；
+        // 界面内容已预置在中间 81.5% 安全区，裁掉的只是两侧留白，
+        // 因此既铺满、不变形、也不丢内容。
+        let scale = max(CGFloat(width) / ext.width, CGFloat(height) / ext.height)
         var ci = srcImage.transformed(by: CGAffineTransform(scaleX: scale, y: scale))
         let e = ci.extent
         ci = ci.transformed(by: CGAffineTransform(
             translationX: CGFloat(width) / 2 - e.midX,
             y: CGFloat(height) / 2 - e.midY))
-
-        let black = CIImage(color: CIColor(red: 0, green: 0, blue: 0, alpha: 1))
-            .cropped(to: frame)
-        let composed = ci.composited(over: black).cropped(to: frame)
+        let composed = ci.cropped(to: frame)
 
         ciContext.render(composed, to: dest, bounds: frame,
                          colorSpace: CGColorSpaceCreateDeviceRGB())
