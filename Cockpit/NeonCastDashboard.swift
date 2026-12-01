@@ -3,6 +3,8 @@ import SwiftUI
 /// 投屏模式：数据卡片 + 三个小圆（避开九号仪表 P 挡卡片）。
 /// self-contained，手机模式不加载这条路径。
 struct NeonCastDashboard: View {
+    @EnvironmentObject var caster: CockpitCastEngine
+
     var progress: Double
     var maxSpeed: Double
     var speed: Double
@@ -23,17 +25,47 @@ struct NeonCastDashboard: View {
                     Spacer(minLength: 0).frame(width: 360)
                 }
                 .padding(.horizontal, 16)
-                // 顶部要让出九号固件那条系统栏（电量/时间/图标，约屏高 6%），
+                // 顶部要让出九号固件那条系统栏（电量/时间/图标），
                 // 不然它会把面板第一行「控制器名 + 蓝牙已连接」盖掉。
                 .padding(.top, H * 0.075)
                 .padding(.bottom, 8)
 
                 NeonCastGauge(progress: progress, speed: speed, powerKW: powerKW, temp: temp, voltage: voltage, maxSpeed: maxSpeed)
+
+                // 投屏模式下标签栏已隐藏，用一个很淡的返回/停止胶囊兜住导航。
+                // 放在最顶部一条：投到仪表上正好被九号固件那条系统栏（电量/时间）压住，
+                // 所以在仪表上看不见，只在手机上可见。
+                VStack {
+                    HStack(spacing: 10) {
+                        exitPill(title: caster.isRunning ? "■ 停止投屏" : "← 退出投屏模式") {
+                            if caster.isRunning { caster.stop() }
+                            caster.castMode = false
+                        }
+                        Spacer(minLength: 0)
+                    }
+                    .padding(.leading, 16)
+                    .padding(.top, H * 0.018)
+                    Spacer(minLength: 0)
+                }
             }
             .frame(width: safeW, height: H)
             .clipped()
             .frame(width: W, height: H)
         }
+    }
+
+    private func exitPill(title: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(title)
+                .font(.system(size: 11, weight: .semibold))
+                .foregroundColor(.white.opacity(0.55))
+                .padding(.horizontal, 10)
+                .padding(.vertical, 5)
+                .background(
+                    Capsule().fill(Color.black.opacity(0.22))
+                )
+        }
+        .buttonStyle(.plain)
     }
 }
 
@@ -61,11 +93,12 @@ struct NeonCastGauge: View {
         GeometryReader { geo in
             let w = geo.size.width
             let h = geo.size.height
-            // 圆直径：按安全区宽 15.5% 取，投到 848×480 上约 105px
-            let d = min(w * 0.155, h * 0.29)
+            // 圆直径：安全区宽的 19.4%，落到 848×480 上约 165px
+            // （投屏模式下标签栏已隐藏，纵向才有位置放这个尺寸）
+            let d = min(w * 0.194, h * 0.36)
             // 三圆的公共坐标轴：竖列 x、横排 y
-            let colX = w * 0.60
-            let rowY = h * 0.795
+            let colX = w * 0.585
+            let rowY = h * 0.80
 
             ZStack(alignment: .topLeading) {
                 // 速度：大号圆，竖列上半（P 挡卡片左侧）
@@ -81,7 +114,7 @@ struct NeonCastGauge: View {
                 // 电压：右下（P 挡卡片正下方的空白），与功率同一水平线
                 dial(value: String(format: "%.1f", voltage),
                      unit: "V" + tempSuffix, d: d, accent: theme.accent, big: false)
-                    .position(x: colX + d * 1.55, y: rowY)
+                    .position(x: colX + d * 1.50, y: rowY)
             }
             .frame(width: w, height: h)
         }

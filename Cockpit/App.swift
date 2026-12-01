@@ -15,23 +15,33 @@ struct E400CockpitApp: App {
 
     var body: some Scene {
         WindowGroup {
-            TabView {
-                DashboardView()
-                    .tabItem { Label("仪表", systemImage: "speedometer") }
-                    // 仪表背景已经画到屏幕最底边，底栏再糊一层材质就成了
-                    // 「黑条压在画面上」，反而不像全屏
-                    .toolbarBackground(.hidden, for: .tabBar)
-                ConsoleView()
-                    .tabItem { Label("数据台", systemImage: "terminal") }
-                SettingsView()
-                    .tabItem { Label("设置", systemImage: "gearshape") }
+            ZStack {
+                if caster.effectiveCastMode {
+                    // 投屏模式：整屏只放仪表盘，不要底部标签栏。
+                    // 标签栏会吃掉屏底约 12% 的纵向空间，三个大圆就没地方放。
+                    // 退出用仪表盘左上角那颗淡胶囊：投到仪表上正好被九号固件
+                    // 那条系统栏（电量/时间）压住，仪表上看不见。
+                    DashboardView()
+                } else {
+                    TabView {
+                        DashboardView()
+                            .tabItem { Label("仪表", systemImage: "speedometer") }
+                            // 仪表背景已经画到屏幕最底边，底栏再糊一层材质就成了
+                            // 「黑条压在画面上」，反而不像全屏
+                            .toolbarBackground(.hidden, for: .tabBar)
+                        ConsoleView()
+                            .tabItem { Label("数据台", systemImage: "terminal") }
+                        SettingsView()
+                            .tabItem { Label("设置", systemImage: "gearshape") }
+                    }
+                }
             }
             .environmentObject(central)
             .environmentObject(bms)
             .environmentObject(caster)
             .preferredColorScheme(.dark)
             .tint(ThemeStore.preset(for: themeID).accent)
-            // 首次启动弹一次使用教程，看完（或关了 App）就不再打扰
+            // 首次启动弹一次教程，看完（或关了 App）就不再打扰
             .fullScreenCover(isPresented: $showTutorial) {
                 TutorialView()
             }
