@@ -93,11 +93,11 @@ struct NeonCastGauge: View {
         GeometryReader { geo in
             let w = geo.size.width
             let h = geo.size.height
-            // 圆直径：安全区宽的 19.4%，落到 848×480 上约 165px
+            // 圆直径：安全区宽的 21.7%，落到 848×480 上约 150px
             // （投屏模式下标签栏已隐藏，纵向才有位置放这个尺寸）
-            let d = min(w * 0.194, h * 0.36)
+            let d = min(w * 0.217, h * 0.38)
             // 三圆的公共坐标轴：竖列 x、横排 y
-            let colX = w * 0.585
+            let colX = w * 0.605
             let rowY = h * 0.80
 
             ZStack(alignment: .topLeading) {
