@@ -1,1 +1,94 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IENvcmVWaWRlbwppbXBvcnQgQ29yZUltYWdlCmltcG9ydCBDb3JlTWVkaWEKaW1wb3J0IFJlcGxheUtpdAppbXBvcnQgVUlLaXQKCi8vLyBSZXBsYXlLaXQg5pW05bGP5oqT5bin5rqQ44CCCi8vLwovLy8g5oqKIENvY2twaXQg5b2T5YmN5bGP5bmV77yI5Luq6KGoIC8g5pWw5o2u5Y+wIC8g6K6+572u77yM5Lu75L2VIFN3aWZ0VUkg6aG16Z2i77yJ5oyJ5oqV5bGP55uu5qCH5bC65a+4Ci8vLyDnvKnmlL7lkI7kuqTlh7rmnIDmlrDluKfjgILnlYzpnaLku6PnoIHkuIDooYzkuI3nlKjmlLnigJTigJTmiYvmnLrkuIrmmL7npLrku4DkuYjvvIzku6rooajkuIrlsLHmmK/ku4DkuYjjgIIKLy8vCi8vLyDnur/nqIvmqKHlnovvvJpzdGFydENhcHR1cmUg55qE5Zue6LCD55SoIENJQ29udGV4dCDmuLLmn5PliLDpooTliIbphY3nmoQgNSDlnZfnvJPlhrLvvIxsYXRlc3RGcmFtZSgpCi8vLyDkvpvlj5HpgIHnur/nqIvova7or6LvvJvmsaDlpKrlsI/kvJrlnKjnvJbnoIHlmajor7vlvpfmhaLml7bopobnm5bmraPlnKjor7vnmoTpgqPlnZfvvIjku6rooajkuIoi6Zeq5LiA5LiLIu+8ieOAggpmaW5hbCBjbGFzcyBTY3JlZW5DYXB0dXJlU291cmNlIHsKICAgIHByaXZhdGUgbGV0IHdpZHRoOiBJbnQKICAgIHByaXZhdGUgbGV0IGhlaWdodDogSW50CiAgICBwcml2YXRlIGxldCBjaUNvbnRleHQgPSBDSUNvbnRleHQob3B0aW9uczogbmlsKQogICAgcHJpdmF0ZSBsZXQgbG9jayA9IE5TTG9jaygpCiAgICBwcml2YXRlIHZhciBkZXN0QnVmZmVyczogW0NWUGl4ZWxCdWZmZXJdID0gW10KICAgIHByaXZhdGUgdmFyIGRlc3RJbmRleCA9IDAKICAgIHByaXZhdGUgdmFyIGxhdGVzdEJ1ZmZlcjogQ1ZQaXhlbEJ1ZmZlcj8KICAgIHByaXZhdGUgdmFyIHJ1bm5pbmcgPSBmYWxzZQogICAgcHJpdmF0ZShzZXQpIHZhciBmYWlsdXJlTWVzc2FnZSA9ICIiCgogICAgaW5pdCh3aWR0aDogSW50LCBoZWlnaHQ6IEludCkgewogICAgICAgIHNlbGYud2lkdGggPSB3aWR0aAogICAgICAgIHNlbGYuaGVpZ2h0ID0gaGVpZ2h0CiAgICB9CgogICAgdmFyIGlzUnVubmluZzogQm9vbCB7IHJ1bm5pbmcgfQoKICAgIGZ1bmMgc3RhcnQoKSB7CiAgICAgICAgZ3VhcmQgIXJ1bm5pbmcgZWxzZSB7IHJldHVybiB9CiAgICAgICAgZ3VhcmQgUlBTY3JlZW5SZWNvcmRlci5zaGFyZWQoKS5pc0F2YWlsYWJsZSBlbHNlIHsKICAgICAgICAgICAgZmFpbHVyZU1lc3NhZ2UgPSAi5b2T5YmN6K6+5aSH5LiN5pSv5oyB5bGP5bmV5o2V6I6377yI5qih5ouf5Zmo5oiW57O757uf6ZmQ5Yi277yJIgogICAgICAgICAgICBEaWFnLmxvZygiUmVwbGF5S2l0IOS4jeWPr+eUqCIpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBkZXN0QnVmZmVycyA9ICgwLi48NSkuY29tcGFjdE1hcCB7IF8gaW4KICAgICAgICAgICAgRnJhbWVSZW5kZXJlci5tYWtlQnVmZmVyKHdpZHRoOiB3aWR0aCwgaGVpZ2h0OiBoZWlnaHQpCiAgICAgICAgfQogICAgICAgIGd1YXJkICFkZXN0QnVmZmVycy5pc0VtcHR5IGVsc2UgewogICAgICAgICAgICBmYWlsdXJlTWVzc2FnZSA9ICLnm67moIfluKfnvJPlhrLliJvlu7rlpLHotKUiCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBmYWlsdXJlTWVzc2FnZSA9ICIiCiAgICAgICAgcnVubmluZyA9IHRydWUKICAgICAgICBSUFNjcmVlblJlY29yZGVyLnNoYXJlZCgpLnN0YXJ0Q2FwdHVyZSB7IFt3ZWFrIHNlbGZdIHNhbXBsZUJ1ZmZlciwgdHlwZSwgZXJyb3IgaW4KICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYsIHNlbGYucnVubmluZyBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgaWYgbGV0IGVycm9yIHsKICAgICAgICAgICAgICAgIERpYWcubG9nKCJSZXBsYXlLaXQg5oqT5bGP5Zue6LCD6ZSZ6K+vIFwoZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pIikKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGd1YXJkIHR5cGUgPT0gLnZpZGVvLAogICAgICAgICAgICAgICAgICBsZXQgc3JjID0gQ01TYW1wbGVCdWZmZXJHZXRJbWFnZUJ1ZmZlcihzYW1wbGVCdWZmZXIpIGVsc2UgeyByZXR1cm4gfQogICAgICAgICAgICBzZWxmLnJlbmRlcihzcmMpCiAgICAgICAgfQogICAgICAgIERpYWcubG9nKCJSZXBsYXlLaXQg5pW05bGP5oqT5bin5ZCv5YqoIOKGkiBcKHdpZHRoKXhcKGhlaWdodCkiKQogICAgfQoKICAgIHByaXZhdGUgZnVuYyByZW5kZXIoXyBzcmM6IENWUGl4ZWxCdWZmZXIpIHsKICAgICAgICBsb2NrLmxvY2soKQogICAgICAgIGRlZmVyIHsgbG9jay51bmxvY2soKSB9CiAgICAgICAgZGVzdEluZGV4ID0gKGRlc3RJbmRleCArIDEpICUgZGVzdEJ1ZmZlcnMuY291bnQKICAgICAgICBsZXQgZGVzdCA9IGRlc3RCdWZmZXJzW2Rlc3RJbmRleF0KICAgICAgICBsZXQgY2kgPSBGcmFtZVJlbmRlcmVyLmFzcGVjdEZpbGxUcmFuc2Zvcm0oCiAgICAgICAgICAgIENJSW1hZ2UoY3ZQaXhlbEJ1ZmZlcjogc3JjKSwgZGVzdFdpZHRoOiB3aWR0aCwgZGVzdEhlaWdodDogaGVpZ2h0KQogICAgICAgIGNpQ29udGV4dC5yZW5kZXIoY2ksIHRvOiBkZXN0LAogICAgICAgICAgICAgICAgICAgICAgICAgYm91bmRzOiBDR1JlY3QoeDogMCwgeTogMCwgd2lkdGg6IHdpZHRoLCBoZWlnaHQ6IGhlaWdodCksCiAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvclNwYWNlOiBDR0NvbG9yU3BhY2VDcmVhdGVEZXZpY2VSR0IoKSkKICAgICAgICBsYXRlc3RCdWZmZXIgPSBkZXN0CiAgICB9CgogICAgLy8vIOWPkemAgee6v+eoi+i9ruivou+8muaLv+acgOaWsOaKk+WIsOeahOaVtOWxj+W4pwogICAgZnVuYyBsYXRlc3RGcmFtZSgpIC0+IENWUGl4ZWxCdWZmZXI/IHsKICAgICAgICBsb2NrLmxvY2soKQogICAgICAgIGRlZmVyIHsgbG9jay51bmxvY2soKSB9CiAgICAgICAgcmV0dXJuIGxhdGVzdEJ1ZmZlcgogICAgfQoKICAgIGZ1bmMgc3RvcCgpIHsKICAgICAgICBydW5uaW5nID0gZmFsc2UKICAgICAgICBsb2NrLmxvY2soKQogICAgICAgIGxhdGVzdEJ1ZmZlciA9IG5pbAogICAgICAgIGxvY2sudW5sb2NrKCkKICAgICAgICBpZiBSUFNjcmVlblJlY29yZGVyLnNoYXJlZCgpLmlzUmVjb3JkaW5nIHsKICAgICAgICAgICAgUlBTY3JlZW5SZWNvcmRlci5zaGFyZWQoKS5zdG9wQ2FwdHVyZSB7IGVycm9yIGluCiAgICAgICAgICAgICAgICBpZiBsZXQgZXJyb3IgeyBEaWFnLmxvZygiUmVwbGF5S2l0IOWBnOatouWHuumUmSBcKGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKSIpIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBEaWFnLmxvZygiUmVwbGF5S2l0IOaVtOWxj+aKk+W4p+WBnOatoiIpCiAgICB9Cn0K
+import Foundation
+import CoreVideo
+import CoreImage
+import CoreMedia
+import ReplayKit
+import UIKit
+
+/// ReplayKit 整屏抓帧源。
+///
+/// 把 Cockpit 当前屏幕（仪表 / 数据台 / 设置，任何 SwiftUI 页面）按投屏目标尺寸
+/// 缩放后交出最新帧。界面代码一行不用改——手机上显示什么，仪表上就是什么。
+///
+/// 线程模型：startCapture 的回调用 CIContext 渲染到预分配的 5 块缓冲，latestFrame()
+/// 供发送线程轮询；池太小会在编码器读得慢时覆盖正在读的那块（仪表上"闪一下"）。
+final class ScreenCaptureSource {
+    private let width: Int
+    private let height: Int
+    private let ciContext = CIContext(options: nil)
+    private let lock = NSLock()
+    private var destBuffers: [CVPixelBuffer] = []
+    private var destIndex = 0
+    private var latestBuffer: CVPixelBuffer?
+    private var running = false
+    private(set) var failureMessage = ""
+
+    init(width: Int, height: Int) {
+        self.width = width
+        self.height = height
+    }
+
+    var isRunning: Bool { running }
+
+    func start() {
+        guard !running else { return }
+        guard RPScreenRecorder.shared().isAvailable else {
+            failureMessage = "当前设备不支持屏幕捕获（模拟器或系统限制）"
+            Diag.log("ReplayKit 不可用")
+            return
+        }
+        destBuffers = (0..<5).compactMap { _ in
+            FrameRenderer.makeBuffer(width: width, height: height)
+        }
+        guard !destBuffers.isEmpty else {
+            failureMessage = "目标帧缓冲创建失败"
+            return
+        }
+        failureMessage = ""
+        running = true
+        RPScreenRecorder.shared().startCapture { [weak self] sampleBuffer, type, error in
+            guard let self, self.running else { return }
+            if let error {
+                Diag.log("ReplayKit 抓屏回调错误 \(error.localizedDescription)")
+                return
+            }
+            guard type == .video,
+                  let src = CMSampleBufferGetImageBuffer(sampleBuffer) else { return }
+            self.render(src)
+        }
+        Diag.log("ReplayKit 整屏抓帧启动 → \(width)x\(height)")
+    }
+
+    private func render(_ src: CVPixelBuffer) {
+        lock.lock()
+        defer { lock.unlock() }
+        destIndex = (destIndex + 1) % destBuffers.count
+        let dest = destBuffers[destIndex]
+        let ci = FrameRenderer.aspectFillTransform(
+            CIImage(cvPixelBuffer: src), destWidth: width, destHeight: height)
+        ciContext.render(ci, to: dest,
+                         bounds: CGRect(x: 0, y: 0, width: width, height: height),
+                         colorSpace: CGColorSpaceCreateDeviceRGB())
+        latestBuffer = dest
+    }
+
+    /// 发送线程轮询：拿最新抓到的整屏帧
+    func latestFrame() -> CVPixelBuffer? {
+        lock.lock()
+        defer { lock.unlock() }
+        return latestBuffer
+    }
+
+    func stop() {
+        running = false
+        lock.lock()
+        latestBuffer = nil
+        lock.unlock()
+        if RPScreenRecorder.shared().isRecording {
+            RPScreenRecorder.shared().stopCapture { error in
+                if let error { Diag.log("ReplayKit 停止出错 \(error.localizedDescription)") }
+            }
+        }
+        Diag.log("ReplayKit 整屏抓帧停止")
+    }
+}

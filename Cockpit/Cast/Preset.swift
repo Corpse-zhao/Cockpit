@@ -1,1 +1,49 @@
-aW1wb3J0IEZvdW5kYXRpb24KCi8vLyDku6rooajmipXlsY/pooTorr7vvIjkvp3mja4gbmluZWJvdF9wcm8gUkVBRE1FIOS4juaKk+WMhee7k+iuuu+8iQplbnVtIENvZGVjS2luZDogU3RyaW5nIHsKICAgIGNhc2UgaDI2NHJ0cCAgIC8vIOS6lOWvuO+8mkguMjY0IOi/nue7ree8luegge+8jOagh+WHhiBSVFAg55u05Y+RCiAgICBjYXNlIGgyNjRrY3AgICAvLyDkuIPlr7jvvJpILjI2NO+8jFJUUCDlpJblho3ljIXkuIDlsYIgS0NQ77yI5bim6YeN5Lyg56Gu6K6k77yJCiAgICBjYXNlIGpwZWcgICAgICAvLyA0LjPlr7jvvJrpgJDluKcgSlBFRyDliIfniYfvvIjpqqjmnrbpmLbmrrXmnKrlrp7njrDvvIkKfQoKc3RydWN0IERhc2hib2FyZFByZXNldDogSWRlbnRpZmlhYmxlLCBFcXVhdGFibGUgewogICAgbGV0IGlkOiBTdHJpbmcKICAgIGxldCB0aXRsZTogU3RyaW5nCiAgICBsZXQgd2lkdGg6IEludAogICAgbGV0IGhlaWdodDogSW50CiAgICBsZXQgZnBzOiBJbnQzMgogICAgbGV0IGJpdHJhdGU6IFVJbnQzMgogICAgbGV0IGNvZGVjOiBDb2RlY0tpbmQKICAgIGxldCBydHBQYXlsb2FkVHlwZTogVUludDgKICAgIGxldCBrY3BDb252OiBVSW50MzIKCiAgICAvLy8g5LqU5a+477yIS1oxMTAg6aqM6K+B6L+H77yJ77yaODQ4eDQ4MCBILjI2NC9SVFAgMjBGUFMgMjAwMGticHMKICAgIHN0YXRpYyBsZXQgZml2ZUluY2ggPSBEYXNoYm9hcmRQcmVzZXQoCiAgICAgICAgaWQ6ICI1aW5jaCIsIHRpdGxlOiAi5LqU5a+4IDg0OHg0ODAgMjBGUFMgMk1icHMiLAogICAgICAgIHdpZHRoOiA4NDgsIGhlaWdodDogNDgwLCBmcHM6IDIwLCBiaXRyYXRlOiAyXzAwMF8wMDAsCiAgICAgICAgY29kZWM6IC5oMjY0cnRwLCBydHBQYXlsb2FkVHlwZTogMzIsIGtjcENvbnY6IDApCgogICAgLy8vIOS6lOWvuCBNNVDvvJo4NDh4NDgw77yM5L2G5oyJ5a6Y5pa5IEhVRCDlj4LmlbDvvIgyNWZwcyAvIDUwMGticHMgLyBnb3AgMTDvvIkKICAgIC8vLyDkvp3mja4gTmluZWJvdEVuaGFuY2UgUkVBRE1F77yaTTVQ77yI6L2m5Z6LIDE0MTAz77yJ5Luq6KGoIDg0OMOXNDgwIFdpLUZpIERpcmVjdCBILjI2NCDlrp7mtYvpgJrov4cKICAgIHN0YXRpYyBsZXQgZml2ZUluY2hIdWQgPSBEYXNoYm9hcmRQcmVzZXQoCiAgICAgICAgaWQ6ICI1aW5jaC1odWQiLCB0aXRsZTogIuS6lOWvuCA4NDh4NDgwIDI1RlBTIDgwMGvvvIjlrpjmlrkgSFVE77yJIiwKICAgICAgICB3aWR0aDogODQ4LCBoZWlnaHQ6IDQ4MCwgZnBzOiAyNSwgYml0cmF0ZTogODAwXzAwMCwKICAgICAgICBjb2RlYzogLmgyNjRydHAsIHJ0cFBheWxvYWRUeXBlOiAzMiwga2NwQ29udjogMCkKCiAgICAvLy8g5LiD5a+477yI5b6F5a6e5rWL77yJ77yaMTAyNHg2MDAgSC4yNjQvS0NQIDI1RlBTIDIwMDBrYnBzCiAgICBzdGF0aWMgbGV0IHNldmVuSW5jaCA9IERhc2hib2FyZFByZXNldCgKICAgICAgICBpZDogIjdpbmNoIiwgdGl0bGU6ICLkuIPlr7ggMTAyNHg2MDAgMjVGUFMgS0NQIiwKICAgICAgICB3aWR0aDogMTAyNCwgaGVpZ2h0OiA2MDAsIGZwczogMjUsIGJpdHJhdGU6IDJfMDAwXzAwMCwKICAgICAgICBjb2RlYzogLmgyNjRrY3AsIHJ0cFBheWxvYWRUeXBlOiAzMiwga2NwQ29udjogMSkKCiAgICAvLy8gNC4z5a+477yI5rWL6K+V77yJ77yaNDgweDI3MiBKUEVHL1JUUCAxMEZQUyDigJTigJQg6aqo5p626Zi25q615pyq5a6e546wCiAgICBzdGF0aWMgbGV0IHNtYWxsSW5jaCA9IERhc2hib2FyZFByZXNldCgKICAgICAgICBpZDogIjQuM2luY2giLCB0aXRsZTogIjQuM+WvuCA0ODB4MjcyIEpQRUfvvIjmnKrlrp7njrDvvIkiLAogICAgICAgIHdpZHRoOiA0ODAsIGhlaWdodDogMjcyLCBmcHM6IDEwLCBiaXRyYXRlOiAwLAogICAgICAgIGNvZGVjOiAuanBlZywgcnRwUGF5bG9hZFR5cGU6IDMyLCBrY3BDb252OiAwKQoKICAgIHN0YXRpYyBsZXQgYWxsID0gW2ZpdmVJbmNoLCBmaXZlSW5jaEh1ZCwgc2V2ZW5JbmNoLCBzbWFsbEluY2hdCgogICAgdmFyIGlzSW1wbGVtZW50ZWQ6IEJvb2wgeyBjb2RlYyAhPSAuanBlZyB9Cn0K
+import Foundation
+
+/// 仪表投屏预设（依据 ninebot_pro README 与抓包结论）
+enum CodecKind: String {
+    case h264rtp   // 五寸：H.264 连续编码，标准 RTP 直发
+    case h264kcp   // 七寸：H.264，RTP 外再包一层 KCP（带重传确认）
+    case jpeg      // 4.3寸：逐帧 JPEG 切片（骨架阶段未实现）
+}
+
+struct DashboardPreset: Identifiable, Equatable {
+    let id: String
+    let title: String
+    let width: Int
+    let height: Int
+    let fps: Int32
+    let bitrate: UInt32
+    let codec: CodecKind
+    let rtpPayloadType: UInt8
+    let kcpConv: UInt32
+
+    /// 五寸（KZ110 验证过）：848x480 H.264/RTP 20FPS 2000kbps
+    static let fiveInch = DashboardPreset(
+        id: "5inch", title: "五寸 848x480 20FPS 2Mbps",
+        width: 848, height: 480, fps: 20, bitrate: 2_000_000,
+        codec: .h264rtp, rtpPayloadType: 32, kcpConv: 0)
+
+    /// 五寸 M5P：848x480，但按官方 HUD 参数（25fps / 500kbps / gop 10）
+    /// 依据 NinebotEnhance README：M5P（车型 14103）仪表 848×480 Wi-Fi Direct H.264 实测通过
+    static let fiveInchHud = DashboardPreset(
+        id: "5inch-hud", title: "五寸 848x480 25FPS 800k（官方 HUD）",
+        width: 848, height: 480, fps: 25, bitrate: 800_000,
+        codec: .h264rtp, rtpPayloadType: 32, kcpConv: 0)
+
+    /// 七寸（待实测）：1024x600 H.264/KCP 25FPS 2000kbps
+    static let sevenInch = DashboardPreset(
+        id: "7inch", title: "七寸 1024x600 25FPS KCP",
+        width: 1024, height: 600, fps: 25, bitrate: 2_000_000,
+        codec: .h264kcp, rtpPayloadType: 32, kcpConv: 1)
+
+    /// 4.3寸（测试）：480x272 JPEG/RTP 10FPS —— 骨架阶段未实现
+    static let smallInch = DashboardPreset(
+        id: "4.3inch", title: "4.3寸 480x272 JPEG（未实现）",
+        width: 480, height: 272, fps: 10, bitrate: 0,
+        codec: .jpeg, rtpPayloadType: 32, kcpConv: 0)
+
+    static let all = [fiveInch, fiveInchHud, sevenInch, smallInch]
+
+    var isImplemented: Bool { codec != .jpeg }
+}

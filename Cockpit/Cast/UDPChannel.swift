@@ -1,1 +1,104 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IE5ldHdvcmsKCi8vLyDln7rkuo4gTmV0d29yay5mcmFtZXdvcmsg55qEIFVEUCDpgJrpgZPvvIjop4bpopEgNTAxMiAvIFJUQ1AgNTAxM++8ieOAggovLy8KLy8vIOWumOaWueWunueOsOS8muaKiuacrOWcsOerr+WPo+S5n+e7keWIsCA1MDEyLzUwMTPjgILkvYblrp7mtYvlj5HnjrDvvJrlj6ropoHkuZ3lj7flh7rooYzov5jlnKjlkI7lj7AKLy8vIO+8iOWTquaAleW3siLmmoLlgZzop4bpopEi77yJ77yM5a6D5bCx5Y2g552A6L+Z5Lik5Liq56uv5Y+j77yM5oiR5Lus55qE57uR5a6a5Lya55u05o6lCi8vLyBgQWRkcmVzcyBhbHJlYWR5IGluIHVzZWAg5aSx6LSl4oCU4oCU5LmL5YmN6L+e5o6l6L+b5YWlIGZhaWxlZCDlkI4gc2VuZCDlhajpg6jpnZnpu5jkuKLlvIPvvIwKLy8vIOihqOeOsOS4uiLluKfmlbDlnKjmtqjkvYbku6rooajmr6vml6Dlj43lupQi44CCCi8vLwovLy8g5omA5Lul6L+Z6YeM5YGa5oiQ5Lik5q615byP77ya5YWI5bCd6K+V57uR5a6Y5pa556uv5Y+j77yM5aSx6LSl5bCx6Ieq5Yqo6ZmN57qn5Li65Li05pe256uv5Y+j6YeN6L+e77yMCi8vLyDlubbpgJrov4cgb25GYWxsYmFjayDmiorov5nku7bkuovkuIrmiqXliLDnlYzpnaLvvIjmraTml7blupTlvLrpgIDkuZ3lj7flh7rooYzlho3or5XvvInjgIIKZmluYWwgY2xhc3MgVURQQ2hhbm5lbCB7CiAgICBwcml2YXRlIHZhciBjb25uZWN0aW9uOiBOV0Nvbm5lY3Rpb24/CiAgICBwcml2YXRlIGxldCBxdWV1ZSA9IERpc3BhdGNoUXVldWUobGFiZWw6ICJuaW5lYm90Y2FzdC51ZHAiKQoKICAgIHByaXZhdGUgbGV0IGhvc3Q6IE5XRW5kcG9pbnQuSG9zdAogICAgcHJpdmF0ZSBsZXQgcmVtb3RlUG9ydDogTldFbmRwb2ludC5Qb3J0CiAgICBwcml2YXRlIGxldCBsb2NhbElQOiBTdHJpbmc/CiAgICBwcml2YXRlIGxldCBsb2NhbFBvcnQ6IFVJbnQxNj8KICAgIC8vLyDlvZPliY3ov5nmrKHov57mjqXmmK/lkKbov5jopoHmsYLnu5HlrprlrpjmlrnmnKzlnLDnq6/lj6MKICAgIHByaXZhdGUgdmFyIHdhbnRMb2NhbEJpbmQ6IEJvb2wKCiAgICAvLy8g5pS25Yiw5Luq6KGo5Zue5YyF77yIUlRDUCBwb25nIC8g5YW25LuW5o6n5Yi25Zue5bqU77yJ5pe25Zue6LCDCiAgICB2YXIgb25SZWNlaXZlOiAoKERhdGEpIC0+IFZvaWQpPwoKICAgIC8vLyDmnKzmnLrnq6/lj6PooqvljaDjgIHpmY3nuqfkuLrkuLTml7bnq6/lj6Pml7blm57osIPvvIjlt7LlnKjkuLvnur/nqIvvvIkKICAgIHZhciBvbkZhbGxiYWNrOiAoKFN0cmluZykgLT4gVm9pZCk/CgogICAgaW5pdChob3N0OiBTdHJpbmcsIHJlbW90ZVBvcnQ6IFVJbnQxNiwgbG9jYWxJUDogU3RyaW5nPyA9IG5pbCwgbG9jYWxQb3J0OiBVSW50MTY/ID0gbmlsKSB7CiAgICAgICAgc2VsZi5ob3N0ID0gTldFbmRwb2ludC5Ib3N0KGhvc3QpCiAgICAgICAgc2VsZi5yZW1vdGVQb3J0ID0gTldFbmRwb2ludC5Qb3J0KHJhd1ZhbHVlOiByZW1vdGVQb3J0KSA/PyA1MDEyCiAgICAgICAgc2VsZi5sb2NhbElQID0gbG9jYWxJUAogICAgICAgIHNlbGYubG9jYWxQb3J0ID0gbG9jYWxQb3J0CiAgICAgICAgc2VsZi53YW50TG9jYWxCaW5kID0gKGxvY2FsSVAgIT0gbmlsICYmIGxvY2FsUG9ydCAhPSBuaWwpCiAgICB9CgogICAgZnVuYyBzdGFydCgpIHsKICAgICAgICBzdGFydENvbm5lY3Rpb24oKQogICAgfQoKICAgIHByaXZhdGUgZnVuYyBzdGFydENvbm5lY3Rpb24oKSB7CiAgICAgICAgbGV0IHBhcmFtcyA9IE5XUGFyYW1ldGVycy51ZHAKICAgICAgICBpZiB3YW50TG9jYWxCaW5kLCBsZXQgbG9jYWxJUCwgbGV0IGxvY2FsUG9ydCwKICAgICAgICAgICBsZXQgbHAgPSBOV0VuZHBvaW50LlBvcnQocmF3VmFsdWU6IGxvY2FsUG9ydCkgewogICAgICAgICAgICBwYXJhbXMucmVxdWlyZWRMb2NhbEVuZHBvaW50ID0gTldFbmRwb2ludC5ob3N0UG9ydCgKICAgICAgICAgICAgICAgIGhvc3Q6IE5XRW5kcG9pbnQuSG9zdChsb2NhbElQKSwgcG9ydDogbHApCiAgICAgICAgfQogICAgICAgIGxldCBjb25uID0gTldDb25uZWN0aW9uKGhvc3Q6IGhvc3QsIHBvcnQ6IHJlbW90ZVBvcnQsIHVzaW5nOiBwYXJhbXMpCiAgICAgICAgbGV0IHRhcmdldCA9ICJcKGhvc3QpOlwocmVtb3RlUG9ydC5yYXdWYWx1ZSkiCgogICAgICAgIGNvbm4uc3RhdGVVcGRhdGVIYW5kbGVyID0geyBbd2VhayBzZWxmXSBzdGF0ZSBpbgogICAgICAgICAgICBzd2l0Y2ggc3RhdGUgewogICAgICAgICAgICBjYXNlIC5yZWFkeToKICAgICAgICAgICAgICAgIGxldCBsb2NhbERlc2MgPSBjb25uLmN1cnJlbnRQYXRoPy5sb2NhbEVuZHBvaW50Lm1hcCB7IFN0cmluZyhkZXNjcmliaW5nOiAkMCkgfSA/PyAiPyIKICAgICAgICAgICAgICAgIERpYWcubG9nKCJVRFAg5bCx57uqIOacrOWcsD1cKGxvY2FsRGVzYykg4oaSIFwodGFyZ2V0KSIpCiAgICAgICAgICAgICAgICBzZWxmPy5yZWNlaXZlTG9vcChvbjogY29ubikKICAgICAgICAgICAgY2FzZSAuZmFpbGVkKGxldCBlcnJvcik6CiAgICAgICAgICAgICAgICBEaWFnLmxvZygiVURQIOWksei0pSBcKHRhcmdldCkgXChlcnJvcikiKQogICAgICAgICAgICAgICAgc2VsZj8uaGFuZGxlRmFpbHVyZShlcnJvcikKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgY29ubmVjdGlvbiA9IGNvbm4KICAgICAgICBjb25uLnN0YXJ0KHF1ZXVlOiBxdWV1ZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgaGFuZGxlRmFpbHVyZShfIGVycm9yOiBOV0Vycm9yKSB7CiAgICAgICAgZ3VhcmQgd2FudExvY2FsQmluZCBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAvLyBQT1NJWCA0OCA9IEVBRERSSU5VU0XjgILkuZ3lj7flh7rooYzlnKjlkI7lj7DljaDnnYDlrpjmlrnnq6/lj6PmmK/luLjmgIHvvIwKICAgICAgICAvLyDpmY3nuqfkuLrkuLTml7bnq6/lj6PlhYjorqnljIXlj5Hlh7rljrvvvIzlkIzml7bmj5DphpLnlKjmiLflvLrpgIDkuZ3lj7flh7rooYzjgIIKICAgICAgICB3YW50TG9jYWxCaW5kID0gZmFsc2UKICAgICAgICBEaWFnLmxvZygiVURQIOacrOacuuerr+WPo+iiq+WNoO+8iOWkmuWNiuaYr+S5neWPt+WHuuihjOi/mOW8gOedgO+8ie+8jOmZjee6p+S4uuS4tOaXtuerr+WPo+mHjei/niIpCiAgICAgICAgY29ubmVjdGlvbj8uY2FuY2VsKCkKICAgICAgICBjb25uZWN0aW9uID0gbmlsCiAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgW3dlYWsgc2VsZl0gaW4KICAgICAgICAgICAgbGV0IHBvcnQgPSBzZWxmPy5sb2NhbFBvcnQubWFwKFN0cmluZy5pbml0KSA/PyAiPyIKICAgICAgICAgICAgc2VsZj8ub25GYWxsYmFjaz8oIuacrOacuuerr+WPoyBcKHBvcnQpIOiiq+WNoO+8iOS5neWPt+WHuuihjOayoemAgOW5suWHgO+8ie+8jOW3suaUueeUqOS4tOaXtuerr+WPo+WPkemAge+8m+W7uuiuruW8uumAgOS5neWPt+WHuuihjOWQjumHjeivlSIpCiAgICAgICAgfQogICAgICAgIHN0YXJ0Q29ubmVjdGlvbigpCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIHJlY2VpdmVMb29wKG9uIGNvbm46IE5XQ29ubmVjdGlvbikgewogICAgICAgIGNvbm4ucmVjZWl2ZU1lc3NhZ2UgeyBbd2VhayBzZWxmXSBkYXRhLCBfLCBfLCBlcnJvciBpbgogICAgICAgICAgICBndWFyZCBsZXQgc2VsZiBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgaWYgbGV0IGRhdGEsICFkYXRhLmlzRW1wdHkgewogICAgICAgICAgICAgICAgc2VsZi5vblJlY2VpdmU/KGRhdGEpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgZXJyb3IgPT0gbmlsIHsKICAgICAgICAgICAgICAgIHNlbGYucmVjZWl2ZUxvb3Aob246IGNvbm4pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuYyBzZW5kKF8gZGF0YTogRGF0YSkgewogICAgICAgIGNvbm5lY3Rpb24/LnNlbmQoY29udGVudDogZGF0YSwgY29tcGxldGlvbjogLmNvbnRlbnRQcm9jZXNzZWQgeyBfIGluIH0pCiAgICB9CgogICAgZnVuYyBzdG9wKCkgewogICAgICAgIGNvbm5lY3Rpb24/LmNhbmNlbCgpCiAgICAgICAgY29ubmVjdGlvbiA9IG5pbAogICAgfQp9Cg==
+import Foundation
+import Network
+
+/// 基于 Network.framework 的 UDP 通道（视频 5012 / RTCP 5013）。
+///
+/// 官方实现会把本地端口也绑到 5012/5013。但实测发现：只要九号出行还在后台
+/// （哪怕已"暂停视频"），它就占着这两个端口，我们的绑定会直接
+/// `Address already in use` 失败——之前连接进入 failed 后 send 全部静默丢弃，
+/// 表现为"帧数在涨但仪表毫无反应"。
+///
+/// 所以这里做成两段式：先尝试绑官方端口，失败就自动降级为临时端口重连，
+/// 并通过 onFallback 把这件事上报到界面（此时应强退九号出行再试）。
+final class UDPChannel {
+    private var connection: NWConnection?
+    private let queue = DispatchQueue(label: "ninebotcast.udp")
+
+    private let host: NWEndpoint.Host
+    private let remotePort: NWEndpoint.Port
+    private let localIP: String?
+    private let localPort: UInt16?
+    /// 当前这次连接是否还要求绑定官方本地端口
+    private var wantLocalBind: Bool
+
+    /// 收到仪表回包（RTCP pong / 其他控制回应）时回调
+    var onReceive: ((Data) -> Void)?
+
+    /// 本机端口被占、降级为临时端口时回调（已在主线程）
+    var onFallback: ((String) -> Void)?
+
+    init(host: String, remotePort: UInt16, localIP: String? = nil, localPort: UInt16? = nil) {
+        self.host = NWEndpoint.Host(host)
+        self.remotePort = NWEndpoint.Port(rawValue: remotePort) ?? 5012
+        self.localIP = localIP
+        self.localPort = localPort
+        self.wantLocalBind = (localIP != nil && localPort != nil)
+    }
+
+    func start() {
+        startConnection()
+    }
+
+    private func startConnection() {
+        let params = NWParameters.udp
+        if wantLocalBind, let localIP, let localPort,
+           let lp = NWEndpoint.Port(rawValue: localPort) {
+            params.requiredLocalEndpoint = NWEndpoint.hostPort(
+                host: NWEndpoint.Host(localIP), port: lp)
+        }
+        let conn = NWConnection(host: host, port: remotePort, using: params)
+        let target = "\(host):\(remotePort.rawValue)"
+
+        conn.stateUpdateHandler = { [weak self] state in
+            switch state {
+            case .ready:
+                let localDesc = conn.currentPath?.localEndpoint.map { String(describing: $0) } ?? "?"
+                Diag.log("UDP 就绪 本地=\(localDesc) → \(target)")
+                self?.receiveLoop(on: conn)
+            case .failed(let error):
+                Diag.log("UDP 失败 \(target) \(error)")
+                self?.handleFailure(error)
+            default:
+                break
+            }
+        }
+        connection = conn
+        conn.start(queue: queue)
+    }
+
+    private func handleFailure(_ error: NWError) {
+        guard wantLocalBind else { return }
+        // POSIX 48 = EADDRINUSE。九号出行在后台占着官方端口是常态，
+        // 降级为临时端口先让包发出去，同时提醒用户强退九号出行。
+        wantLocalBind = false
+        Diag.log("UDP 本机端口被占（多半是九号出行还开着），降级为临时端口重连")
+        connection?.cancel()
+        connection = nil
+        DispatchQueue.main.async { [weak self] in
+            let port = self?.localPort.map(String.init) ?? "?"
+            self?.onFallback?("本机端口 \(port) 被占（九号出行没退干净），已改用临时端口发送；建议强退九号出行后重试")
+        }
+        startConnection()
+    }
+
+    private func receiveLoop(on conn: NWConnection) {
+        conn.receiveMessage { [weak self] data, _, _, error in
+            guard let self else { return }
+            if let data, !data.isEmpty {
+                self.onReceive?(data)
+            }
+            if error == nil {
+                self.receiveLoop(on: conn)
+            }
+        }
+    }
+
+    func send(_ data: Data) {
+        connection?.send(content: data, completion: .contentProcessed { _ in })
+    }
+
+    func stop() {
+        connection?.cancel()
+        connection = nil
+    }
+}

@@ -1,1 +1,389 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IENvcmVNZWRpYQppbXBvcnQgVUlLaXQKCi8vLyBDb2NrcGl0IOKGkiDkuZ3lj7cgNSDlr7jku6rooajmipXlsY/lvJXmk47jgIIKLy8vCi8vLyDpk77ot6/vvJpSZXBsYXlLaXQg5pW05bGP5oqT5binIOKGkiBWaWRlb1Rvb2xib3ggSC4yNjQg4oaSIFJUUChQVDMyKSDihpIgVURQIDUwMTIKLy8vICAgICAgIFJUQ1Ag5b+D6LezL+aOoua0uyDihpIgVURQIDUwMTMKLy8vCi8vLyDku44gTmluZWJvdENhc3Qg56e75qSN5LqG5bey5a6e5py66LCD6YCa55qE5qC45b+D77yI57yW56CBIC8gUlRQIOaJk+WMhSAvIOmZkOa1geWPkemAgSAvIOW/g+i3s++8ie+8jAovLy8g5Y+q5L+d55WZIFJlcGxheUtpdCDkuIDkuKrnlLvpnaLmupDigJTigJRDb2NrcGl0IOS7u+S9lemhtemdoumDveiDveaVtOWxj+aKleWHuuWOu+OAggovLy8KLy8vIOe6v+eoi+aooeWei++8mgovLy8gLSBmcmFtZVF1ZXVl77ya5oyJ5bin546H5Y+W5pyA5paw5oqT5bGP5binICsg5o+Q5Lqk57yW56CB77yI5Zyo6aOe5binIOKJpTMg5bCx6Lez6L+H77yM6Ziy5bu26L+f5rua6Zuq55CD77yJCi8vLyAtIHZpZGVvUXVldWXvvJpSVFAg5omT5YyFICsg5q+P5q+r56eS6ZmQ5rWB5Y+R5YyF77yI6L+Q5Yqo55S76Z2i5LiN56C45Lii5Luq6KGo572R5Y2h77yJCi8vLyAtIGNhbGxiYWNrUXVldWXvvJpSVENQIOW/g+i3s+S4juaOoua0u+WbnuWMhQpmaW5hbCBjbGFzcyBDb2NrcGl0Q2FzdEVuZ2luZTogT2JzZXJ2YWJsZU9iamVjdCB7CiAgICBAUHVibGlzaGVkIHZhciBzdGF0dXNUZXh0OiBTdHJpbmcgPSAi5b6F5py6IgogICAgQFB1Ymxpc2hlZCB2YXIgaXNSdW5uaW5nOiBCb29sID0gZmFsc2UKICAgIEBQdWJsaXNoZWQgdmFyIGlzUHJvYmluZzogQm9vbCA9IGZhbHNlCiAgICBAUHVibGlzaGVkIHZhciBzZW50RnJhbWVzOiBJbnQgPSAwCiAgICBAUHVibGlzaGVkIHZhciBzZW50UGFja2V0czogSW50ID0gMAogICAgQFB1Ymxpc2hlZCB2YXIgcG9uZ0NvdW50OiBJbnQgPSAwCiAgICBAUHVibGlzaGVkIHZhciBsYXN0UlRUTXM6IEludCA9IC0xCiAgICBAUHVibGlzaGVkIHZhciBtZWFzdXJlZEZwczogSW50ID0gMAogICAgQFB1Ymxpc2hlZCB2YXIgZGFzaGJvYXJkUmVwb3J0OiBTdHJpbmcgPSAiIgogICAgQFB1Ymxpc2hlZCB2YXIgbG9jYWxJUFRleHQ6IFN0cmluZyA9ICItIgoKICAgIHByaXZhdGUgbGV0IHByZXNldCA9IERhc2hib2FyZFByZXNldC5maXZlSW5jaAogICAgcHJpdmF0ZSBsZXQgZnBzOiBJbnQzMiA9IDIwCiAgICBwcml2YXRlIGxldCBnb3AgPSAxMAogICAgcHJpdmF0ZSBsZXQgcGFja2V0U2l6ZSA9IDEzODAKCiAgICBwcml2YXRlIHZhciB2aWRlb0NoYW5uZWw6IFVEUENoYW5uZWw/CiAgICBwcml2YXRlIHZhciBjb250cm9sQ2hhbm5lbDogVURQQ2hhbm5lbD8KICAgIHByaXZhdGUgdmFyIHByb2JlQ2hhbm5lbDogVURQQ2hhbm5lbD8KICAgIHByaXZhdGUgdmFyIGVuY29kZXI6IEgyNjRFbmNvZGVyPwogICAgcHJpdmF0ZSB2YXIgcmV0aXJlZEVuY29kZXJzOiBbSDI2NEVuY29kZXJdID0gW10KICAgIHByaXZhdGUgdmFyIHNjcmVlblNvdXJjZTogU2NyZWVuQ2FwdHVyZVNvdXJjZT8KCiAgICBwcml2YXRlIHZhciBmcmFtZVRpbWVyOiBEaXNwYXRjaFNvdXJjZVRpbWVyPwogICAgcHJpdmF0ZSB2YXIgcGluZ1RpbWVyOiBEaXNwYXRjaFNvdXJjZVRpbWVyPwogICAgcHJpdmF0ZSB2YXIgcGFjZXJUaW1lcjogRGlzcGF0Y2hTb3VyY2VUaW1lcj8KICAgIHByaXZhdGUgdmFyIHN0YXRUaW1lcjogRGlzcGF0Y2hTb3VyY2VUaW1lcj8KICAgIHByaXZhdGUgdmFyIHByb2JlVGltZXI6IERpc3BhdGNoU291cmNlVGltZXI/CgogICAgcHJpdmF0ZSB2YXIgZnJhbWVJbmRleDogSW50NjQgPSAwCiAgICBwcml2YXRlIHZhciBlbmNvZGVkRnJhbWVJbmRleDogSW50NjQgPSAwCiAgICBwcml2YXRlIHZhciBwaW5nQ291bnRlcjogVUludDMyID0gMAogICAgcHJpdmF0ZSB2YXIgcGluZ1NlbnRUaW1lczogW1VJbnQzMjogSW50XSA9IFs6XQogICAgcHJpdmF0ZSB2YXIgaG9zdDogU3RyaW5nID0gIiIKCiAgICBwcml2YXRlIGxldCBmcmFtZVF1ZXVlID0gRGlzcGF0Y2hRdWV1ZShsYWJlbDogImNvY2twaXRjYXN0LmZyYW1lcyIpCiAgICBwcml2YXRlIGxldCBjYWxsYmFja1F1ZXVlID0gRGlzcGF0Y2hRdWV1ZShsYWJlbDogImNvY2twaXRjYXN0LnJ0Y3AiKQogICAgcHJpdmF0ZSBsZXQgdmlkZW9RdWV1ZSA9IERpc3BhdGNoUXVldWUobGFiZWw6ICJjb2NrcGl0Y2FzdC52aWRlb3NlbmQiKQogICAgcHJpdmF0ZSBsZXQgcXVldWVLZXkgPSBEaXNwYXRjaFNwZWNpZmljS2V5PEludD4oKQoKICAgIC8vIOWPqueUsSB2aWRlb1F1ZXVlIOiuv+mXrgogICAgcHJpdmF0ZSB2YXIgcGFja2VyOiBSVFBQYWNrZXI/CiAgICBwcml2YXRlIHZhciBwZW5kaW5nUGFja2V0czogW0RhdGFdID0gW10KICAgIHByaXZhdGUgdmFyIHNlbmRDdXJzb3IgPSAwCgogICAgcHJpdmF0ZSBsZXQgaW5mbGlnaHRMb2NrID0gTlNMb2NrKCkKICAgIHByaXZhdGUgdmFyIGluZmxpZ2h0RnJhbWVzID0gMAogICAgcHJpdmF0ZSB2YXIgYnl0ZXNXaW5kb3cgPSAwCiAgICBwcml2YXRlIHZhciBmcmFtZXNXaW5kb3cgPSAwCiAgICBwcml2YXRlIHZhciBwYWNrZXRzV2luZG93ID0gMAogICAgcHJpdmF0ZSB2YXIgbGFzdFNhbXBsZUZyYW1lcyA9IDAKICAgIHByaXZhdGUgdmFyIHN0YXRUaWNrcyA9IDAKCiAgICBpbml0KCkgewogICAgICAgIGNhbGxiYWNrUXVldWUuc2V0U3BlY2lmaWMoa2V5OiBxdWV1ZUtleSwgdmFsdWU6IDEpCiAgICB9CgogICAgZGVpbml0IHsKICAgICAgICBzdG9wKCkKICAgICAgICBzdG9wUHJvYmUoKQogICAgfQoKICAgIC8vIE1BUks6IC0g5omL5Yqo5ZCv5YqoIC8g5YGc5q2iCgogICAgZnVuYyBzdGFydChob3N0OiBTdHJpbmcpIHsKICAgICAgICBsZXQgdGFyZ2V0ID0gaG9zdC50cmltbWluZ0NoYXJhY3RlcnMoaW46IC53aGl0ZXNwYWNlc0FuZE5ld2xpbmVzKQogICAgICAgIGd1YXJkICF0YXJnZXQuaXNFbXB0eSBlbHNlIHsKICAgICAgICAgICAgc3RhdHVzVGV4dCA9ICLku6rooaggSVAg5Li656m6IgogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgc3RvcFByb2JlKCkKICAgICAgICBzdG9wKCkKCiAgICAgICAgc2VsZi5ob3N0ID0gdGFyZ2V0CiAgICAgICAgZnJhbWVJbmRleCA9IDAKICAgICAgICBlbmNvZGVkRnJhbWVJbmRleCA9IDAKICAgICAgICBwaW5nQ291bnRlciA9IDAKICAgICAgICBwaW5nU2VudFRpbWVzID0gWzpdCgogICAgICAgIGxldCBsb2NhbElQID0gTG9jYWxBZGRyZXNzLnByaW1hcnlJUHY0KCkKICAgICAgICBsb2NhbElQVGV4dCA9IGxvY2FsSVAgPz8gIu+8iOayoeWPluWIsCBXaS1GaSDlnLDlnYDvvIkiCiAgICAgICAgaWYgbGV0IGxvY2FsSVAsIGxvY2FsSVAgPT0gdGFyZ2V0IHsKICAgICAgICAgICAgc3RhdHVzVGV4dCA9ICLloavnmoTmmK/mnKzmnLrlnLDlnYDvvIzku6rooaggSVAg5LiN5piv6L+Z5LiqIgogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgRGlhZy5sb2coIkNvY2twaXRDYXN0IHN0YXJ0IFwocHJlc2V0LndpZHRoKXhcKHByZXNldC5oZWlnaHQpQFwoZnBzKWZwcyBob3N0PVwodGFyZ2V0KSIpCgogICAgICAgIGxldCB2aWRlbyA9IFVEUENoYW5uZWwoaG9zdDogdGFyZ2V0LCByZW1vdGVQb3J0OiA1MDEyLCBsb2NhbElQOiBsb2NhbElQLCBsb2NhbFBvcnQ6IDUwMTIpCiAgICAgICAgdmlkZW8uc3RhcnQoKQogICAgICAgIHZpZGVvQ2hhbm5lbCA9IHZpZGVvCiAgICAgICAgbGV0IGNvbnRyb2wgPSBVRFBDaGFubmVsKGhvc3Q6IHRhcmdldCwgcmVtb3RlUG9ydDogNTAxMywgbG9jYWxJUDogbG9jYWxJUCwgbG9jYWxQb3J0OiA1MDEzKQogICAgICAgIGNvbnRyb2wuc3RhcnQoKQogICAgICAgIGNvbnRyb2xDaGFubmVsID0gY29udHJvbAoKICAgICAgICBsZXQgZmFsbGJhY2s6IChTdHJpbmcpIC0+IFZvaWQgPSB7IFt3ZWFrIHNlbGZdIG5vdGUgaW4KICAgICAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgc2VsZj8uZGFzaGJvYXJkUmVwb3J0ID0gbm90ZSB9CiAgICAgICAgICAgIERpYWcubG9nKG5vdGUpCiAgICAgICAgfQogICAgICAgIHZpZGVvLm9uRmFsbGJhY2sgPSBmYWxsYmFjawogICAgICAgIGNvbnRyb2wub25GYWxsYmFjayA9IGZhbGxiYWNrCiAgICAgICAgY29udHJvbC5vblJlY2VpdmUgPSB7IFt3ZWFrIHNlbGZdIGRhdGEgaW4gc2VsZj8uaGFuZGxlQ29udHJvbChkYXRhKSB9CiAgICAgICAgdmlkZW8ub25SZWNlaXZlID0geyBbd2VhayBzZWxmXSBkYXRhIGluIHNlbGY/LmhhbmRsZUNvbnRyb2woZGF0YSkgfQoKICAgICAgICBsZXQgc291cmNlID0gU2NyZWVuQ2FwdHVyZVNvdXJjZSh3aWR0aDogcHJlc2V0LndpZHRoLCBoZWlnaHQ6IHByZXNldC5oZWlnaHQpCiAgICAgICAgc291cmNlLnN0YXJ0KCkKICAgICAgICBzY3JlZW5Tb3VyY2UgPSBzb3VyY2UKICAgICAgICBpZiBsZXQgbXNnID0gc291cmNlLmZhaWx1cmVNZXNzYWdlLCAhbXNnLmlzRW1wdHkgewogICAgICAgICAgICBzdGF0dXNUZXh0ID0gbXNnCiAgICAgICAgICAgIHN0b3AoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CgogICAgICAgIGxldCBlbmMgPSBIMjY0RW5jb2RlcigpCiAgICAgICAgZ3VhcmQgZW5jLnNldHVwKHdpZHRoOiBwcmVzZXQud2lkdGgsIGhlaWdodDogcHJlc2V0LmhlaWdodCwKICAgICAgICAgICAgICAgICAgICAgICAgZnBzOiBmcHMsIGJpdHJhdGU6IHByZXNldC5iaXRyYXRlLCBnb3A6IGdvcCkgZWxzZSB7CiAgICAgICAgICAgIHN0YXR1c1RleHQgPSAiSC4yNjQg57yW56CB5Zmo5Yid5aeL5YyW5aSx6LSlIgogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgZW5jLm9uQW5uZXhCRnJhbWUgPSB7IFt3ZWFrIHNlbGZdIGRhdGEsIGlzS2V5IGluCiAgICAgICAgICAgIHNlbGY/LmhhbmRsZUVuY29kZWQoZGF0YSwga2V5ZnJhbWU6IGlzS2V5KQogICAgICAgIH0KICAgICAgICBlbmNvZGVyID0gZW5jCgogICAgICAgIHZpZGVvUXVldWUuc3luYyB7CiAgICAgICAgICAgIHBhY2tlciA9IFJUUFBhY2tlcihjaHVua1NpemU6IHBhY2tldFNpemUpCiAgICAgICAgICAgIHBlbmRpbmdQYWNrZXRzLnJlbW92ZUFsbCgpCiAgICAgICAgICAgIHNlbmRDdXJzb3IgPSAwCiAgICAgICAgfQogICAgICAgIHN0YXJ0UGFjZXIoKQogICAgICAgIHN0YXJ0U3RhdHMoKQoKICAgICAgICBsZXQgcGluZyA9IERpc3BhdGNoU291cmNlLm1ha2VUaW1lclNvdXJjZShxdWV1ZTogY2FsbGJhY2tRdWV1ZSkKICAgICAgICBwaW5nLnNjaGVkdWxlKGRlYWRsaW5lOiAubm93KCkgKyAwLjMsIHJlcGVhdGluZzogLnNlY29uZHMoMSkpCiAgICAgICAgcGluZy5zZXRFdmVudEhhbmRsZXIgeyBbd2VhayBzZWxmXSBpbiBzZWxmPy5zZW5kUGluZygpIH0KICAgICAgICBwaW5nLnJlc3VtZSgpCiAgICAgICAgcGluZ1RpbWVyID0gcGluZwoKICAgICAgICBsZXQgZnJhbWUgPSBEaXNwYXRjaFNvdXJjZS5tYWtlVGltZXJTb3VyY2UocXVldWU6IGZyYW1lUXVldWUpCiAgICAgICAgZnJhbWUuc2NoZWR1bGUoZGVhZGxpbmU6IC5ub3coKSwgcmVwZWF0aW5nOiAxLjAgLyBEb3VibGUoZnBzKSkKICAgICAgICBmcmFtZS5zZXRFdmVudEhhbmRsZXIgeyBbd2VhayBzZWxmXSBpbiBzZWxmPy5wcm9kdWNlRnJhbWUoKSB9CiAgICAgICAgZnJhbWUucmVzdW1lKCkKICAgICAgICBmcmFtZVRpbWVyID0gZnJhbWUKCiAgICAgICAgc2VudEZyYW1lcyA9IDAKICAgICAgICBzZW50UGFja2V0cyA9IDAKICAgICAgICBwb25nQ291bnQgPSAwCiAgICAgICAgbGFzdFJUVE1zID0gLTEKICAgICAgICBtZWFzdXJlZEZwcyA9IDAKICAgICAgICBkYXNoYm9hcmRSZXBvcnQgPSAiIgogICAgICAgIHN0YXR1c1RleHQgPSAi5oqV5bGP5LitIOKGkiBcKHRhcmdldCk6NTAxMu+8iOacrOacuiBcKGxvY2FsSVAgPz8gIi0iKe+8iSIKICAgICAgICBpc1J1bm5pbmcgPSB0cnVlCiAgICAgICAgQmFja2dyb3VuZEtlZXBlci5zaGFyZWQuc3RhcnQoKQogICAgICAgIERpYWcubG9nKCJDb2NrcGl0Q2FzdCBzdGFydCDlrozmiJAiKQogICAgfQoKICAgIGZ1bmMgc3RvcCgpIHsKICAgICAgICBmcmFtZVRpbWVyPy5jYW5jZWwoKTsgZnJhbWVUaW1lciA9IG5pbAogICAgICAgIHBpbmdUaW1lcj8uY2FuY2VsKCk7IHBpbmdUaW1lciA9IG5pbAogICAgICAgIHBhY2VyVGltZXI/LmNhbmNlbCgpOyBwYWNlclRpbWVyID0gbmlsCiAgICAgICAgc3RhdFRpbWVyPy5jYW5jZWwoKTsgc3RhdFRpbWVyID0gbmlsCiAgICAgICAgdmlkZW9RdWV1ZS5zeW5jIHsKICAgICAgICAgICAgcGFja2VyID0gbmlsCiAgICAgICAgICAgIHBlbmRpbmdQYWNrZXRzLnJlbW92ZUFsbCgpCiAgICAgICAgICAgIHNlbmRDdXJzb3IgPSAwCiAgICAgICAgfQogICAgICAgIGluZmxpZ2h0TG9jay5sb2NrKCk7IGluZmxpZ2h0RnJhbWVzID0gMDsgaW5mbGlnaHRMb2NrLnVubG9jaygpCgogICAgICAgIGlmIGxldCBlbmNvZGVyIHsKICAgICAgICAgICAgZW5jb2Rlci5vbkFubmV4QkZyYW1lID0gbmlsCiAgICAgICAgICAgIGVuY29kZXIudGVhcmRvd24oKQogICAgICAgICAgICByZXRpcmVkRW5jb2RlcnMuYXBwZW5kKGVuY29kZXIpCiAgICAgICAgICAgIGlmIHJldGlyZWRFbmNvZGVycy5jb3VudCA+IDYgeyByZXRpcmVkRW5jb2RlcnMucmVtb3ZlRmlyc3QoKSB9CiAgICAgICAgfQogICAgICAgIGVuY29kZXIgPSBuaWwKICAgICAgICBzY3JlZW5Tb3VyY2U/LnN0b3AoKTsgc2NyZWVuU291cmNlID0gbmlsCiAgICAgICAgdmlkZW9DaGFubmVsPy5zdG9wKCk7IHZpZGVvQ2hhbm5lbCA9IG5pbAogICAgICAgIGNvbnRyb2xDaGFubmVsPy5zdG9wKCk7IGNvbnRyb2xDaGFubmVsID0gbmlsCiAgICAgICAgQmFja2dyb3VuZEtlZXBlci5zaGFyZWQuc3RvcCgpCiAgICAgICAgaXNSdW5uaW5nID0gZmFsc2UKICAgICAgICBpZiBzdGF0dXNUZXh0Lmhhc1ByZWZpeCgi5oqV5bGP5LitIikgeyBzdGF0dXNUZXh0ID0gIuW3suWBnOatoiIgfQogICAgICAgIERpYWcubG9nKCJDb2NrcGl0Q2FzdCBzdG9w77yaXChzZW50RnJhbWVzKSDluKcgLyBcKHNlbnRQYWNrZXRzKSDljIUiKQogICAgfQoKICAgIC8vIE1BUks6IC0g6Ieq5Yqo5o6i5rS777yI5Luq6KGo6L+b5o6l5pS25oCB5bCx6Ieq5Yqo5byA5oqV77yJCgogICAgLy8vIOavjyAzIOenkueUqOS4tOaXtuerr+WPo+WQkeS7quihqCA1MDEzIOWPkeS4gOasoeW/g+i3s++8m+aUtuWIsCBwb25nIOWwseiHquWKqCBzdGFydOOAggogICAgLy8vIOazqOaEj++8muS7quihqOi/m+WFpeaOpeaUtuaAgeS7jemcgOS5neWPt+WHuuihjOinpuWPke+8iEJMRSDnp4HmnInmj6HmiYvvvInvvIzov5nkuIDmraXmnKwgQXBwIOabv+S7o+S4jeS6huOAggogICAgZnVuYyBzdGFydFByb2JlKGhvc3Q6IFN0cmluZykgewogICAgICAgIGxldCB0YXJnZXQgPSBob3N0LnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzQW5kTmV3bGluZXMpCiAgICAgICAgZ3VhcmQgIXRhcmdldC5pc0VtcHR5LCAhaXNSdW5uaW5nIGVsc2UgeyByZXR1cm4gfQogICAgICAgIHN0b3BQcm9iZSgpCiAgICAgICAgc2VsZi5ob3N0ID0gdGFyZ2V0CgogICAgICAgIC8vIOaOoua0u+eUqOS4tOaXtuacrOWcsOerr+WPo++8jOmBv+W8gOato+W8j+mAmumBk+eahCA1MDEyLzUwMTMKICAgICAgICBsZXQgcHJvYmUgPSBVRFBDaGFubmVsKGhvc3Q6IHRhcmdldCwgcmVtb3RlUG9ydDogNTAxMykKICAgICAgICBwcm9iZS5zdGFydCgpCiAgICAgICAgcHJvYmVDaGFubmVsID0gcHJvYmUKICAgICAgICBpc1Byb2JpbmcgPSB0cnVlCiAgICAgICAgc3RhdHVzVGV4dCA9ICLmjqLmtLvkuK0g4oaSIFwodGFyZ2V0Ke+8iOaJk+W8gOS5neWPt+WHuuihjOeahOaKleWxj+WvvOiIquWQjuiHquWKqOW8gOaKle+8iSIKCiAgICAgICAgdmFyIGNvdW50ZXI6IFVJbnQzMiA9IDAKICAgICAgICBwcm9iZS5vblJlY2VpdmUgPSB7IFt3ZWFrIHNlbGZdIGRhdGEgaW4KICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYsIFJUQ1AucGFyc2VQb25nKGRhdGEpICE9IG5pbCBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgRGlhZy5sb2coIuaOoua0u+aUtuWIsOS7quihqCBwb25n77yM6Ieq5Yqo5byA5oqVIikKICAgICAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsKICAgICAgICAgICAgICAgIHNlbGYuc3RvcFByb2JlKCkKICAgICAgICAgICAgICAgIHNlbGYuc3RhcnQoaG9zdDogdGFyZ2V0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGxldCB0aW1lciA9IERpc3BhdGNoU291cmNlLm1ha2VUaW1lclNvdXJjZShxdWV1ZTogY2FsbGJhY2tRdWV1ZSkKICAgICAgICB0aW1lci5zY2hlZHVsZShkZWFkbGluZTogLm5vdygpICsgMC4zLCByZXBlYXRpbmc6IC5zZWNvbmRzKDMpKQogICAgICAgIHRpbWVyLnNldEV2ZW50SGFuZGxlciB7CiAgICAgICAgICAgIGNvdW50ZXIgJis9IDEKICAgICAgICAgICAgcHJvYmUuc2VuZChSVENQLmhlYXJ0YmVhdCgpKQogICAgICAgICAgICBwcm9iZS5zZW5kKFJUQ1AucGluZyhjb3VudGVyOiBjb3VudGVyKSkKICAgICAgICB9CiAgICAgICAgdGltZXIucmVzdW1lKCkKICAgICAgICBwcm9iZVRpbWVyID0gdGltZXIKICAgIH0KCiAgICBmdW5jIHN0b3BQcm9iZSgpIHsKICAgICAgICBwcm9iZVRpbWVyPy5jYW5jZWwoKTsgcHJvYmVUaW1lciA9IG5pbAogICAgICAgIHByb2JlQ2hhbm5lbD8uc3RvcCgpOyBwcm9iZUNoYW5uZWwgPSBuaWwKICAgICAgICBpZiBpc1Byb2JpbmcgewogICAgICAgICAgICBpc1Byb2JpbmcgPSBmYWxzZQogICAgICAgICAgICBpZiBzdGF0dXNUZXh0Lmhhc1ByZWZpeCgi5o6i5rS75LitIikgeyBzdGF0dXNUZXh0ID0gIuW+heacuiIgfQogICAgICAgIH0KICAgIH0KCiAgICAvLyBNQVJLOiAtIFJUQ1AKCiAgICBwcml2YXRlIGZ1bmMgb25TZW5kUXVldWUoXyBibG9jazogKCkgLT4gVm9pZCkgewogICAgICAgIGlmIERpc3BhdGNoUXVldWUuZ2V0U3BlY2lmaWMoa2V5OiBxdWV1ZUtleSkgIT0gbmlsIHsgYmxvY2soKTsgcmV0dXJuIH0KICAgICAgICBjYWxsYmFja1F1ZXVlLnN5bmMoZXhlY3V0ZTogYmxvY2spCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIHNlbmRQaW5nKCkgewogICAgICAgIHBpbmdDb3VudGVyICYrPSAxCiAgICAgICAgcGluZ1NlbnRUaW1lc1twaW5nQ291bnRlcl0gPSBJbnQoRGF0ZSgpLnRpbWVJbnRlcnZhbFNpbmNlMTk3MCAqIDEwMDApCiAgICAgICAgaWYgcGluZ1NlbnRUaW1lcy5jb3VudCA+IDE2IHsKICAgICAgICAgICAgcGluZ1NlbnRUaW1lcy5yZW1vdmVWYWx1ZShmb3JLZXk6IHBpbmdTZW50VGltZXMua2V5cy5maXJzdCEpCiAgICAgICAgfQogICAgICAgIGNvbnRyb2xDaGFubmVsPy5zZW5kKFJUQ1AucGluZyhjb3VudGVyOiBwaW5nQ291bnRlcikpCiAgICAgICAgY29udHJvbENoYW5uZWw/LnNlbmQoUlRDUC5oZWFydGJlYXQoKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgaGFuZGxlQ29udHJvbChfIGRhdGE6IERhdGEpIHsKICAgICAgICBpZiBsZXQgc2VxID0gUlRDUC5wYXJzZVBvbmcoZGF0YSkgewogICAgICAgICAgICB2YXIgc2VudEF0OiBJbnQ/ID0gbmlsCiAgICAgICAgICAgIG9uU2VuZFF1ZXVlIHsgc2VudEF0ID0gcGluZ1NlbnRUaW1lcy5yZW1vdmVWYWx1ZShmb3JLZXk6IHNlcSkgfQogICAgICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMgewogICAgICAgICAgICAgICAgc2VsZi5wb25nQ291bnQgKz0gMQogICAgICAgICAgICAgICAgaWYgbGV0IHNlbnRBdCB7CiAgICAgICAgICAgICAgICAgICAgc2VsZi5sYXN0UlRUTXMgPSBJbnQoRGF0ZSgpLnRpbWVJbnRlcnZhbFNpbmNlMTk3MCAqIDEwMDApIC0gc2VudEF0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiBzZWxmLnBvbmdDb3VudCA9PSAxIHsgRGlhZy5sb2coIuS7quihqOWbniBwb25n77ya5Zyo57q/IikgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiBsZXQgcmVwb3J0ID0gUlRDUC5wYXJzZUFwcChkYXRhKSB7CiAgICAgICAgICAgIGlmIHJlcG9ydC5zdWJ0eXBlID09IDMsIGxldCByYXRlID0gcmVwb3J0LnZhbHVlIHsKICAgICAgICAgICAgICAgIGVuY29kZXI/LnVwZGF0ZUJpdHJhdGUocmF0ZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMgewogICAgICAgICAgICAgICAgc2VsZi5kYXNoYm9hcmRSZXBvcnQgPSAi5Luq6KGo5oql5ZGKIHN1YnR5cGU9XChyZXBvcnQuc3VidHlwZSkiCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLy8gTUFSSzogLSDlj5bluKcg4oaSIOe8lueggSDihpIg5Y+R6YCBCgogICAgcHJpdmF0ZSBmdW5jIHByb2R1Y2VGcmFtZSgpIHsKICAgICAgICBhdXRvcmVsZWFzZXBvb2wgewogICAgICAgICAgICBndWFyZCBlbmNvZGVyICE9IG5pbCBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgaW5mbGlnaHRMb2NrLmxvY2soKQogICAgICAgICAgICBsZXQgaW5mbGlnaHQgPSBpbmZsaWdodEZyYW1lcwogICAgICAgICAgICBpbmZsaWdodExvY2sudW5sb2NrKCkKICAgICAgICAgICAgaWYgaW5mbGlnaHQgPj0gMyB7IHJldHVybiB9CgogICAgICAgICAgICBndWFyZCBsZXQgYnVmZmVyID0gc2NyZWVuU291cmNlPy5sYXRlc3RGcmFtZSgpIGVsc2UgeyByZXR1cm4gfQogICAgICAgICAgICBpbmZsaWdodExvY2subG9jaygpOyBpbmZsaWdodEZyYW1lcyArPSAxOyBpbmZsaWdodExvY2sudW5sb2NrKCkKICAgICAgICAgICAgZnJhbWVJbmRleCAmKz0gMQogICAgICAgICAgICBlbmNvZGVyPy5lbmNvZGUoYnVmZmVyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJlc2VudGF0aW9uVGltZTogQ01UaW1lKHZhbHVlOiBmcmFtZUluZGV4LCB0aW1lc2NhbGU6IGZwcykpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuYyBoYW5kbGVFbmNvZGVkKF8gYW5uZXhCOiBEYXRhLCBrZXlmcmFtZTogQm9vbCkgewogICAgICAgIGluZmxpZ2h0TG9jay5sb2NrKCkKICAgICAgICBpZiBpbmZsaWdodEZyYW1lcyA+IDAgeyBpbmZsaWdodEZyYW1lcyAtPSAxIH0KICAgICAgICBpbmZsaWdodExvY2sudW5sb2NrKCkKICAgICAgICBndWFyZCAhYW5uZXhCLmlzRW1wdHkgZWxzZSB7IHJldHVybiB9CgogICAgICAgIHZpZGVvUXVldWUuYXN5bmMgeyBbd2VhayBzZWxmXSBpbgogICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgdmFyIGN1cnJlbnRQYWNrZXIgPSBzZWxmLnBhY2tlciBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgc2VsZi5lbmNvZGVkRnJhbWVJbmRleCAmKz0gMQogICAgICAgICAgICBsZXQgdGltZXN0YW1wTXMgPSBVSW50MzIoKHNlbGYuZW5jb2RlZEZyYW1lSW5kZXggKiAxMDAwKSAvIEludDY0KHNlbGYuZnBzKSkKICAgICAgICAgICAgbGV0IHBhY2tldHMgPSBjdXJyZW50UGFja2VyLnBhY2tldGl6ZUZyYW1lKAogICAgICAgICAgICAgICAgYW5uZXhCLCB0aW1lc3RhbXBNczogdGltZXN0YW1wTXMsIGlzS2V5ZnJhbWU6IGtleWZyYW1lKQogICAgICAgICAgICBzZWxmLnBhY2tlciA9IGN1cnJlbnRQYWNrZXIKICAgICAgICAgICAgZ3VhcmQgIXBhY2tldHMuaXNFbXB0eSBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgc2VsZi5ieXRlc1dpbmRvdyArPSBhbm5leEIuY291bnQKICAgICAgICAgICAgc2VsZi5mcmFtZXNXaW5kb3cgKz0gMQoKICAgICAgICAgICAgLy8g56ev5Y6L6LaF6L+H57qmIDAuMyDnp5LnmoTph4/lsLHkuKLmlbTluKfvvIzliKvorqnlu7bov5/otormu5rotorlpKcKICAgICAgICAgICAgaWYgc2VsZi5wZW5kaW5nUGFja2V0cy5jb3VudCAtIHNlbGYuc2VuZEN1cnNvciA+IDEyMCB7IHJldHVybiB9CiAgICAgICAgICAgIHNlbGYucGVuZGluZ1BhY2tldHMuYXBwZW5kKGNvbnRlbnRzT2Y6IHBhY2tldHMpCiAgICAgICAgICAgIGxldCBjb3VudCA9IHBhY2tldHMuY291bnQKICAgICAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsKICAgICAgICAgICAgICAgIHNlbGYuc2VudEZyYW1lcyArPSAxCiAgICAgICAgICAgICAgICBzZWxmLnNlbnRQYWNrZXRzICs9IGNvdW50CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIGNvbXBhY3RRdWV1ZUlmTmVlZGVkKCkgewogICAgICAgIGd1YXJkIHNlbmRDdXJzb3IgPiAyNTYgZWxzZSB7IHJldHVybiB9CiAgICAgICAgaWYgc2VuZEN1cnNvciA+PSBwZW5kaW5nUGFja2V0cy5jb3VudCB7CiAgICAgICAgICAgIHBlbmRpbmdQYWNrZXRzLnJlbW92ZUFsbChrZWVwaW5nQ2FwYWNpdHk6IHRydWUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcGVuZGluZ1BhY2tldHMucmVtb3ZlRmlyc3Qoc2VuZEN1cnNvcikKICAgICAgICB9CiAgICAgICAgc2VuZEN1cnNvciA9IDAKICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgc3RhcnRQYWNlcigpIHsKICAgICAgICBsZXQgdGltZXIgPSBEaXNwYXRjaFNvdXJjZS5tYWtlVGltZXJTb3VyY2UocXVldWU6IHZpZGVvUXVldWUpCiAgICAgICAgdGltZXIuc2NoZWR1bGUoZGVhZGxpbmU6IC5ub3coKSArIDAuMDAxLCByZXBlYXRpbmc6IC5taWxsaXNlY29uZHMoMSksCiAgICAgICAgICAgICAgICAgICAgICAgbGVld2F5OiAubWljcm9zZWNvbmRzKDIwMCkpCiAgICAgICAgdGltZXIuc2V0RXZlbnRIYW5kbGVyIHsgW3dlYWsgc2VsZl0gaW4KICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYgZWxzZSB7IHJldHVybiB9CiAgICAgICAgICAgIGxldCBiYWNrbG9nID0gc2VsZi5wZW5kaW5nUGFja2V0cy5jb3VudCAtIHNlbGYuc2VuZEN1cnNvcgogICAgICAgICAgICBsZXQgZHJhaW4gPSBtaW4oMTAsIDIgKyBiYWNrbG9nIC8gMjApCiAgICAgICAgICAgIHZhciBzZW50ID0gMAogICAgICAgICAgICB3aGlsZSBzZW50IDwgZHJhaW4sIHNlbGYuc2VuZEN1cnNvciA8IHNlbGYucGVuZGluZ1BhY2tldHMuY291bnQgewogICAgICAgICAgICAgICAgbGV0IHBhY2tldCA9IHNlbGYucGVuZGluZ1BhY2tldHNbc2VsZi5zZW5kQ3Vyc29yXQogICAgICAgICAgICAgICAgc2VsZi5zZW5kQ3Vyc29yICs9IDEKICAgICAgICAgICAgICAgIHNlbnQgKz0gMQogICAgICAgICAgICAgICAgc2VsZi5wYWNrZXRzV2luZG93ICs9IDEKICAgICAgICAgICAgICAgIHNlbGYudmlkZW9DaGFubmVsPy5zZW5kKHBhY2tldCkKICAgICAgICAgICAgfQogICAgICAgICAgICBzZWxmLmNvbXBhY3RRdWV1ZUlmTmVlZGVkKCkKICAgICAgICB9CiAgICAgICAgdGltZXIucmVzdW1lKCkKICAgICAgICBwYWNlclRpbWVyID0gdGltZXIKICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgc3RhcnRTdGF0cygpIHsKICAgICAgICBsZXQgdGltZXIgPSBEaXNwYXRjaFNvdXJjZS5tYWtlVGltZXJTb3VyY2UocXVldWU6IERpc3BhdGNoUXVldWUubWFpbikKICAgICAgICB0aW1lci5zY2hlZHVsZShkZWFkbGluZTogLm5vdygpICsgMSwgcmVwZWF0aW5nOiAuc2Vjb25kcygxKSkKICAgICAgICB0aW1lci5zZXRFdmVudEhhbmRsZXIgeyBbd2VhayBzZWxmXSBpbgogICAgICAgICAgICBndWFyZCBsZXQgc2VsZiBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgc2VsZi5tZWFzdXJlZEZwcyA9IG1heCgwLCBzZWxmLnNlbnRGcmFtZXMgLSBzZWxmLmxhc3RTYW1wbGVGcmFtZXMpCiAgICAgICAgICAgIHNlbGYubGFzdFNhbXBsZUZyYW1lcyA9IHNlbGYuc2VudEZyYW1lcwogICAgICAgICAgICBzZWxmLnZpZGVvUXVldWUuYXN5bmMgewogICAgICAgICAgICAgICAgbGV0IGZyYW1lcyA9IHNlbGYuZnJhbWVzV2luZG93CiAgICAgICAgICAgICAgICBsZXQgYnl0ZXMgPSBzZWxmLmJ5dGVzV2luZG93CiAgICAgICAgICAgICAgICBsZXQgcGFja2V0cyA9IHNlbGYucGFja2V0c1dpbmRvdwogICAgICAgICAgICAgICAgc2VsZi5mcmFtZXNXaW5kb3cgPSAwCiAgICAgICAgICAgICAgICBzZWxmLmJ5dGVzV2luZG93ID0gMAogICAgICAgICAgICAgICAgc2VsZi5wYWNrZXRzV2luZG93ID0gMAogICAgICAgICAgICAgICAgc2VsZi5zdGF0VGlja3MgKz0gMQogICAgICAgICAgICAgICAgaWYgc2VsZi5zdGF0VGlja3MgJSA1ID09IDAgewogICAgICAgICAgICAgICAgICAgIGxldCBrYiA9IGZyYW1lcyA+IDAgPyBieXRlcyAvIGZyYW1lcyAvIDEwMjQgOiAwCiAgICAgICAgICAgICAgICAgICAgRGlhZy5sb2coIue7n+iuoSBmcHM9XChzZWxmLm1lYXN1cmVkRnBzKSDluKflnYc9XChrYilLQiDljIU9XChwYWNrZXRzKS9zIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB0aW1lci5yZXN1bWUoKQogICAgICAgIHN0YXRUaW1lciA9IHRpbWVyCiAgICB9Cn0K
+import Foundation
+import CoreMedia
+import UIKit
+
+/// Cockpit → 九号 5 寸仪表投屏引擎。
+///
+/// 链路：ReplayKit 整屏抓帧 → VideoToolbox H.264 → RTP(PT32) → UDP 5012
+///       RTCP 心跳/探活 → UDP 5013
+///
+/// 从 NinebotCast 移植了已实机调通的核心（编码 / RTP 打包 / 限流发送 / 心跳），
+/// 只保留 ReplayKit 一个画面源——Cockpit 任何页面都能整屏投出去。
+///
+/// 线程模型：
+/// - frameQueue：按帧率取最新抓屏帧 + 提交编码（在飞帧 ≥3 就跳过，防延迟滚雪球）
+/// - videoQueue：RTP 打包 + 每毫秒限流发包（运动画面不砸丢仪表网卡）
+/// - callbackQueue：RTCP 心跳与探活回包
+final class CockpitCastEngine: ObservableObject {
+    @Published var statusText: String = "待机"
+    @Published var isRunning: Bool = false
+    @Published var isProbing: Bool = false
+    @Published var sentFrames: Int = 0
+    @Published var sentPackets: Int = 0
+    @Published var pongCount: Int = 0
+    @Published var lastRTTMs: Int = -1
+    @Published var measuredFps: Int = 0
+    @Published var dashboardReport: String = ""
+    @Published var localIPText: String = "-"
+
+    private let preset = DashboardPreset.fiveInch
+    private let fps: Int32 = 20
+    private let gop = 10
+    private let packetSize = 1380
+
+    private var videoChannel: UDPChannel?
+    private var controlChannel: UDPChannel?
+    private var probeChannel: UDPChannel?
+    private var encoder: H264Encoder?
+    private var retiredEncoders: [H264Encoder] = []
+    private var screenSource: ScreenCaptureSource?
+
+    private var frameTimer: DispatchSourceTimer?
+    private var pingTimer: DispatchSourceTimer?
+    private var pacerTimer: DispatchSourceTimer?
+    private var statTimer: DispatchSourceTimer?
+    private var probeTimer: DispatchSourceTimer?
+
+    private var frameIndex: Int64 = 0
+    private var encodedFrameIndex: Int64 = 0
+    private var pingCounter: UInt32 = 0
+    private var pingSentTimes: [UInt32: Int] = [:]
+    private var host: String = ""
+
+    private let frameQueue = DispatchQueue(label: "cockpitcast.frames")
+    private let callbackQueue = DispatchQueue(label: "cockpitcast.rtcp")
+    private let videoQueue = DispatchQueue(label: "cockpitcast.videosend")
+    private let queueKey = DispatchSpecificKey<Int>()
+
+    // 只由 videoQueue 访问
+    private var packer: RTPPacker?
+    private var pendingPackets: [Data] = []
+    private var sendCursor = 0
+
+    private let inflightLock = NSLock()
+    private var inflightFrames = 0
+    private var bytesWindow = 0
+    private var framesWindow = 0
+    private var packetsWindow = 0
+    private var lastSampleFrames = 0
+    private var statTicks = 0
+
+    init() {
+        callbackQueue.setSpecific(key: queueKey, value: 1)
+    }
+
+    deinit {
+        stop()
+        stopProbe()
+    }
+
+    // MARK: - 手动启动 / 停止
+
+    func start(host: String) {
+        let target = host.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !target.isEmpty else {
+            statusText = "仪表 IP 为空"
+            return
+        }
+        stopProbe()
+        stop()
+
+        self.host = target
+        frameIndex = 0
+        encodedFrameIndex = 0
+        pingCounter = 0
+        pingSentTimes = [:]
+
+        let localIP = LocalAddress.primaryIPv4()
+        localIPText = localIP ?? "（没取到 Wi-Fi 地址）"
+        if let localIP, localIP == target {
+            statusText = "填的是本机地址，仪表 IP 不是这个"
+            return
+        }
+        Diag.log("CockpitCast start \(preset.width)x\(preset.height)@\(fps)fps host=\(target)")
+
+        let video = UDPChannel(host: target, remotePort: 5012, localIP: localIP, localPort: 5012)
+        video.start()
+        videoChannel = video
+        let control = UDPChannel(host: target, remotePort: 5013, localIP: localIP, localPort: 5013)
+        control.start()
+        controlChannel = control
+
+        let fallback: (String) -> Void = { [weak self] note in
+            DispatchQueue.main.async { self?.dashboardReport = note }
+            Diag.log(note)
+        }
+        video.onFallback = fallback
+        control.onFallback = fallback
+        control.onReceive = { [weak self] data in self?.handleControl(data) }
+        video.onReceive = { [weak self] data in self?.handleControl(data) }
+
+        let source = ScreenCaptureSource(width: preset.width, height: preset.height)
+        source.start()
+        screenSource = source
+        if let msg = source.failureMessage, !msg.isEmpty {
+            statusText = msg
+            stop()
+            return
+        }
+
+        let enc = H264Encoder()
+        guard enc.setup(width: preset.width, height: preset.height,
+                        fps: fps, bitrate: preset.bitrate, gop: gop) else {
+            statusText = "H.264 编码器初始化失败"
+            return
+        }
+        enc.onAnnexBFrame = { [weak self] data, isKey in
+            self?.handleEncoded(data, keyframe: isKey)
+        }
+        encoder = enc
+
+        videoQueue.sync {
+            packer = RTPPacker(chunkSize: packetSize)
+            pendingPackets.removeAll()
+            sendCursor = 0
+        }
+        startPacer()
+        startStats()
+
+        let ping = DispatchSource.makeTimerSource(queue: callbackQueue)
+        ping.schedule(deadline: .now() + 0.3, repeating: .seconds(1))
+        ping.setEventHandler { [weak self] in self?.sendPing() }
+        ping.resume()
+        pingTimer = ping
+
+        let frame = DispatchSource.makeTimerSource(queue: frameQueue)
+        frame.schedule(deadline: .now(), repeating: 1.0 / Double(fps))
+        frame.setEventHandler { [weak self] in self?.produceFrame() }
+        frame.resume()
+        frameTimer = frame
+
+        sentFrames = 0
+        sentPackets = 0
+        pongCount = 0
+        lastRTTMs = -1
+        measuredFps = 0
+        dashboardReport = ""
+        statusText = "投屏中 → \(target):5012（本机 \(localIP ?? "-")）"
+        isRunning = true
+        BackgroundKeeper.shared.start()
+        Diag.log("CockpitCast start 完成")
+    }
+
+    func stop() {
+        frameTimer?.cancel(); frameTimer = nil
+        pingTimer?.cancel(); pingTimer = nil
+        pacerTimer?.cancel(); pacerTimer = nil
+        statTimer?.cancel(); statTimer = nil
+        videoQueue.sync {
+            packer = nil
+            pendingPackets.removeAll()
+            sendCursor = 0
+        }
+        inflightLock.lock(); inflightFrames = 0; inflightLock.unlock()
+
+        if let encoder {
+            encoder.onAnnexBFrame = nil
+            encoder.teardown()
+            retiredEncoders.append(encoder)
+            if retiredEncoders.count > 6 { retiredEncoders.removeFirst() }
+        }
+        encoder = nil
+        screenSource?.stop(); screenSource = nil
+        videoChannel?.stop(); videoChannel = nil
+        controlChannel?.stop(); controlChannel = nil
+        BackgroundKeeper.shared.stop()
+        isRunning = false
+        if statusText.hasPrefix("投屏中") { statusText = "已停止" }
+        Diag.log("CockpitCast stop：\(sentFrames) 帧 / \(sentPackets) 包")
+    }
+
+    // MARK: - 自动探活（仪表进接收态就自动开投）
+
+    /// 每 3 秒用临时端口向仪表 5013 发一次心跳；收到 pong 就自动 start。
+    /// 注意：仪表进入接收态仍需九号出行触发（BLE 私有握手），这一步本 App 替代不了。
+    func startProbe(host: String) {
+        let target = host.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !target.isEmpty, !isRunning else { return }
+        stopProbe()
+        self.host = target
+
+        // 探活用临时本地端口，避开正式通道的 5012/5013
+        let probe = UDPChannel(host: target, remotePort: 5013)
+        probe.start()
+        probeChannel = probe
+        isProbing = true
+        statusText = "探活中 → \(target)（打开九号出行的投屏导航后自动开投）"
+
+        var counter: UInt32 = 0
+        probe.onReceive = { [weak self] data in
+            guard let self, RTCP.parsePong(data) != nil else { return }
+            Diag.log("探活收到仪表 pong，自动开投")
+            DispatchQueue.main.async {
+                self.stopProbe()
+                self.start(host: target)
+            }
+        }
+        let timer = DispatchSource.makeTimerSource(queue: callbackQueue)
+        timer.schedule(deadline: .now() + 0.3, repeating: .seconds(3))
+        timer.setEventHandler {
+            counter &+= 1
+            probe.send(RTCP.heartbeat())
+            probe.send(RTCP.ping(counter: counter))
+        }
+        timer.resume()
+        probeTimer = timer
+    }
+
+    func stopProbe() {
+        probeTimer?.cancel(); probeTimer = nil
+        probeChannel?.stop(); probeChannel = nil
+        if isProbing {
+            isProbing = false
+            if statusText.hasPrefix("探活中") { statusText = "待机" }
+        }
+    }
+
+    // MARK: - RTCP
+
+    private func onSendQueue(_ block: () -> Void) {
+        if DispatchQueue.getSpecific(key: queueKey) != nil { block(); return }
+        callbackQueue.sync(execute: block)
+    }
+
+    private func sendPing() {
+        pingCounter &+= 1
+        pingSentTimes[pingCounter] = Int(Date().timeIntervalSince1970 * 1000)
+        if pingSentTimes.count > 16 {
+            pingSentTimes.removeValue(forKey: pingSentTimes.keys.first!)
+        }
+        controlChannel?.send(RTCP.ping(counter: pingCounter))
+        controlChannel?.send(RTCP.heartbeat())
+    }
+
+    private func handleControl(_ data: Data) {
+        if let seq = RTCP.parsePong(data) {
+            var sentAt: Int? = nil
+            onSendQueue { sentAt = pingSentTimes.removeValue(forKey: seq) }
+            DispatchQueue.main.async {
+                self.pongCount += 1
+                if let sentAt {
+                    self.lastRTTMs = Int(Date().timeIntervalSince1970 * 1000) - sentAt
+                }
+                if self.pongCount == 1 { Diag.log("仪表回 pong：在线") }
+            }
+            return
+        }
+        if let report = RTCP.parseApp(data) {
+            if report.subtype == 3, let rate = report.value {
+                encoder?.updateBitrate(rate)
+            }
+            DispatchQueue.main.async {
+                self.dashboardReport = "仪表报告 subtype=\(report.subtype)"
+            }
+        }
+    }
+
+    // MARK: - 取帧 → 编码 → 发送
+
+    private func produceFrame() {
+        autoreleasepool {
+            guard encoder != nil else { return }
+            inflightLock.lock()
+            let inflight = inflightFrames
+            inflightLock.unlock()
+            if inflight >= 3 { return }
+
+            guard let buffer = screenSource?.latestFrame() else { return }
+            inflightLock.lock(); inflightFrames += 1; inflightLock.unlock()
+            frameIndex &+= 1
+            encoder?.encode(buffer,
+                            presentationTime: CMTime(value: frameIndex, timescale: fps))
+        }
+    }
+
+    private func handleEncoded(_ annexB: Data, keyframe: Bool) {
+        inflightLock.lock()
+        if inflightFrames > 0 { inflightFrames -= 1 }
+        inflightLock.unlock()
+        guard !annexB.isEmpty else { return }
+
+        videoQueue.async { [weak self] in
+            guard let self, var currentPacker = self.packer else { return }
+            self.encodedFrameIndex &+= 1
+            let timestampMs = UInt32((self.encodedFrameIndex * 1000) / Int64(self.fps))
+            let packets = currentPacker.packetizeFrame(
+                annexB, timestampMs: timestampMs, isKeyframe: keyframe)
+            self.packer = currentPacker
+            guard !packets.isEmpty else { return }
+            self.bytesWindow += annexB.count
+            self.framesWindow += 1
+
+            // 积压超过约 0.3 秒的量就丢整帧，别让延迟越滚越大
+            if self.pendingPackets.count - self.sendCursor > 120 { return }
+            self.pendingPackets.append(contentsOf: packets)
+            let count = packets.count
+            DispatchQueue.main.async {
+                self.sentFrames += 1
+                self.sentPackets += count
+            }
+        }
+    }
+
+    private func compactQueueIfNeeded() {
+        guard sendCursor > 256 else { return }
+        if sendCursor >= pendingPackets.count {
+            pendingPackets.removeAll(keepingCapacity: true)
+        } else {
+            pendingPackets.removeFirst(sendCursor)
+        }
+        sendCursor = 0
+    }
+
+    private func startPacer() {
+        let timer = DispatchSource.makeTimerSource(queue: videoQueue)
+        timer.schedule(deadline: .now() + 0.001, repeating: .milliseconds(1),
+                       leeway: .microseconds(200))
+        timer.setEventHandler { [weak self] in
+            guard let self else { return }
+            let backlog = self.pendingPackets.count - self.sendCursor
+            let drain = min(10, 2 + backlog / 20)
+            var sent = 0
+            while sent < drain, self.sendCursor < self.pendingPackets.count {
+                let packet = self.pendingPackets[self.sendCursor]
+                self.sendCursor += 1
+                sent += 1
+                self.packetsWindow += 1
+                self.videoChannel?.send(packet)
+            }
+            self.compactQueueIfNeeded()
+        }
+        timer.resume()
+        pacerTimer = timer
+    }
+
+    private func startStats() {
+        let timer = DispatchSource.makeTimerSource(queue: DispatchQueue.main)
+        timer.schedule(deadline: .now() + 1, repeating: .seconds(1))
+        timer.setEventHandler { [weak self] in
+            guard let self else { return }
+            self.measuredFps = max(0, self.sentFrames - self.lastSampleFrames)
+            self.lastSampleFrames = self.sentFrames
+            self.videoQueue.async {
+                let frames = self.framesWindow
+                let bytes = self.bytesWindow
+                let packets = self.packetsWindow
+                self.framesWindow = 0
+                self.bytesWindow = 0
+                self.packetsWindow = 0
+                self.statTicks += 1
+                if self.statTicks % 5 == 0 {
+                    let kb = frames > 0 ? bytes / frames / 1024 : 0
+                    Diag.log("统计 fps=\(self.measuredFps) 帧均=\(kb)KB 包=\(packets)/s")
+                }
+            }
+        }
+        timer.resume()
+        statTimer = timer
+    }
+}

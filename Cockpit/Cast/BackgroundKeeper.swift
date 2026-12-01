@@ -1,1 +1,110 @@
-aW1wb3J0IEFWRm91bmRhdGlvbgppbXBvcnQgVUlLaXQKCi8vLyDmipXlsY/mnJ/pl7TnmoTlkI7lj7Dkv53mtLvjgIIKLy8vCi8vLyDnlKjmiLflrp7mtYvvvJpBcHAg5LiA6YCA5ZCO5Y+w77yM5oqV5bGP5bCx5pat4oCU4oCU5Zug5Li6IGlPUyDkvJrlnKjlh6Dnp5LlhoXmjILotbflkI7lj7Dov5vnqIvvvIwKLy8vIOWumuaXtuWZqOWFqOWBnO+8jOW4p+WSjOW/g+i3s+mDveayoeS6huOAgkluZm8ucGxpc3Qg6YeM5pep5bCx5aOw5piO5LqGIFVJQmFja2dyb3VuZE1vZGVzPWF1ZGlv77yMCi8vLyDkvYblo7DmmI7kuI3nlJ/mlYjvvIzlv4XpobvnnJ/nmoTot5HkuIDkuKrpn7PpopHkvJror53jgIIKLy8vCi8vLyDlgZrms5XvvJpBVkF1ZGlvU2Vzc2lvbiDorr7kuLogLnBsYXliYWNr77yM5ZCv5Yqo5LiA5Liq6L6T5Ye66Z2Z6Z+z55qEIEFWQXVkaW9FbmdpbmXjgIIKLy8vIOW8leaTjuWcqOi3ke+8jOi/m+eoi+WwseS4jeS8muiiq+aMgui1t++8jOaKleWxj+WumuaXtuWZqOWcqOWQjuWPsOe7p+e7rei1sOOAggovLy8g5ZCM5pe25oqV5bGP5pyf6Ze056aB5o6J6Ieq5Yqo6ZSB5bGP77yI6ZSB5bGP562J5LqO6YCA5ZCO5Y+w77yJ44CCCmZpbmFsIGNsYXNzIEJhY2tncm91bmRLZWVwZXIgewogICAgc3RhdGljIGxldCBzaGFyZWQgPSBCYWNrZ3JvdW5kS2VlcGVyKCkKCiAgICBwcml2YXRlIGxldCBlbmdpbmUgPSBBVkF1ZGlvRW5naW5lKCkKICAgIHByaXZhdGUgdmFyIHNvdXJjZU5vZGU6IEFWQXVkaW9Tb3VyY2VOb2RlPwogICAgcHJpdmF0ZSB2YXIgcnVubmluZyA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBvYnNlcnZlcnM6IFtOU09iamVjdFByb3RvY29sXSA9IFtdCgogICAgLy8vIOaYr+WQpuW3suWcqOS/nea0u++8iOe7meeVjOmdouaPkOekuueUqO+8iQogICAgdmFyIGlzQWN0aXZlOiBCb29sIHsgcnVubmluZyB9CgogICAgZnVuYyBzdGFydCgpIHsKICAgICAgICBVSUFwcGxpY2F0aW9uLnNoYXJlZC5pc0lkbGVUaW1lckRpc2FibGVkID0gdHJ1ZQogICAgICAgIGd1YXJkICFydW5uaW5nIGVsc2UgeyByZXR1cm4gfQogICAgICAgIGRvIHsKICAgICAgICAgICAgbGV0IHNlc3Npb24gPSBBVkF1ZGlvU2Vzc2lvbi5zaGFyZWRJbnN0YW5jZSgpCiAgICAgICAgICAgIHRyeSBzZXNzaW9uLnNldENhdGVnb3J5KC5wbGF5YmFjaywgbW9kZTogLmRlZmF1bHQsIG9wdGlvbnM6IFsubWl4V2l0aE90aGVyc10pCiAgICAgICAgICAgIHRyeSBzZXNzaW9uLnNldEFjdGl2ZSh0cnVlKQoKICAgICAgICAgICAgbGV0IGZvcm1hdCA9IEFWQXVkaW9Gb3JtYXQoc3RhbmRhcmRGb3JtYXRXaXRoU2FtcGxlUmF0ZTogNDRfMTAwLCBjaGFubmVsczogMikKICAgICAgICAgICAgZ3VhcmQgbGV0IGZvcm1hdCBlbHNlIHsKICAgICAgICAgICAgICAgIERpYWcubG9nKCLlkI7lj7Dkv53mtLvvvJrpn7PpopHmoLzlvI/liJvlu7rlpLHotKXvvIzpgIDlkI7lj7DkvJrmlq3mtYEiKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGV0IHNyYyA9IEFWQXVkaW9Tb3VyY2VOb2RlKGZvcm1hdDogZm9ybWF0KSB7IF8sIF8sIF8sIGF1ZGlvQnVmZmVyTGlzdCAtPiBPU1N0YXR1cyBpbgogICAgICAgICAgICAgICAgLy8g6L6T5Ye65YWo6Zu2ID0g6Z2Z6Z+z77yb55uu55qE5Y+q5piv6K6p6Z+z6aKR5Lya6K+d5L+d5oyB5rS76LeDCiAgICAgICAgICAgICAgICBsZXQgYnVmZmVycyA9IFVuc2FmZU11dGFibGVBdWRpb0J1ZmZlckxpc3RQb2ludGVyKGF1ZGlvQnVmZmVyTGlzdCkKICAgICAgICAgICAgICAgIGZvciBidWZmZXIgaW4gYnVmZmVycyB7CiAgICAgICAgICAgICAgICAgICAgaWYgbGV0IGRhdGEgPSBidWZmZXIubURhdGEgewogICAgICAgICAgICAgICAgICAgICAgICBtZW1zZXQoZGF0YSwgMCwgSW50KGJ1ZmZlci5tRGF0YUJ5dGVTaXplKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gbm9FcnIKICAgICAgICAgICAgfQogICAgICAgICAgICBlbmdpbmUuYXR0YWNoKHNyYykKICAgICAgICAgICAgZW5naW5lLmNvbm5lY3Qoc3JjLCB0bzogZW5naW5lLm1haW5NaXhlck5vZGUsIGZvcm1hdDogZm9ybWF0KQogICAgICAgICAgICB0cnkgZW5naW5lLnN0YXJ0KCkKICAgICAgICAgICAgc291cmNlTm9kZSA9IHNyYwogICAgICAgICAgICBydW5uaW5nID0gdHJ1ZQogICAgICAgICAgICBpbnN0YWxsT2JzZXJ2ZXJzKCkKICAgICAgICAgICAgRGlhZy5sb2coIuWQjuWPsOS/nea0u+WQr+WKqO+8iOmdmemfs+mfs+mikSArIOemgeatoumUgeWxj++8iSIpCiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICAgIC8vIOS/nea0u+Wksei0peS4jeiHtOWRve+8muWPquaYr+mAgOWQjuWPsOS8muaWrea1ge+8jOWJjeWPsOeFp+W4uAogICAgICAgICAgICBEaWFnLmxvZygi5ZCO5Y+w5L+d5rS75ZCv5Yqo5aSx6LSlIFwoZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pIikKICAgICAgICB9CiAgICB9CgogICAgZnVuYyBzdG9wKCkgewogICAgICAgIFVJQXBwbGljYXRpb24uc2hhcmVkLmlzSWRsZVRpbWVyRGlzYWJsZWQgPSBmYWxzZQogICAgICAgIHJlbW92ZU9ic2VydmVycygpCiAgICAgICAgZ3VhcmQgcnVubmluZyBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBydW5uaW5nID0gZmFsc2UKICAgICAgICBlbmdpbmUuc3RvcCgpCiAgICAgICAgaWYgbGV0IHNvdXJjZU5vZGUgewogICAgICAgICAgICBlbmdpbmUuZGV0YWNoKHNvdXJjZU5vZGUpCiAgICAgICAgfQogICAgICAgIHNvdXJjZU5vZGUgPSBuaWwKICAgICAgICB0cnk/IEFWQXVkaW9TZXNzaW9uLnNoYXJlZEluc3RhbmNlKCkuc2V0QWN0aXZlKAogICAgICAgICAgICBmYWxzZSwgb3B0aW9uczogLm5vdGlmeU90aGVyc09uRGVhY3RpdmF0aW9uKQogICAgICAgIERpYWcubG9nKCLlkI7lj7Dkv53mtLvlgZzmraIiKQogICAgfQoKICAgIC8vLyDmnaXnlLXnrYnpn7PpopHkuK3mlq3nu5PmnZ/lkI7oh6rliqjmiorpnZnpn7PlvJXmk47mi4notbfmnaXvvIzlkKbliJnov5vnqIvov5jmmK/kvJrooqvmjILotbcKICAgIHByaXZhdGUgZnVuYyBpbnN0YWxsT2JzZXJ2ZXJzKCkgewogICAgICAgIGd1YXJkIG9ic2VydmVycy5pc0VtcHR5IGVsc2UgeyByZXR1cm4gfQogICAgICAgIGxldCBjZW50ZXIgPSBOb3RpZmljYXRpb25DZW50ZXIuZGVmYXVsdAogICAgICAgIGxldCBpbnRlcnJ1cHRpb24gPSBjZW50ZXIuYWRkT2JzZXJ2ZXIoCiAgICAgICAgICAgIGZvck5hbWU6IEFWQXVkaW9TZXNzaW9uLmludGVycnVwdGlvbk5vdGlmaWNhdGlvbiwgb2JqZWN0OiBuaWwsIHF1ZXVlOiAubWFpbgogICAgICAgICkgeyBbd2VhayBzZWxmXSBfIGluCiAgICAgICAgICAgIHNlbGY/LnJlc3VtZUlmTmVlZGVkKHJlYXNvbjogIumfs+mikeS4reaWree7k+adnyIpCiAgICAgICAgfQogICAgICAgIGxldCByZXNldCA9IGNlbnRlci5hZGRPYnNlcnZlcigKICAgICAgICAgICAgZm9yTmFtZTogQVZBdWRpb1Nlc3Npb24ubWVkaWFTZXJ2aWNlc1dlcmVSZXNldE5vdGlmaWNhdGlvbiwgb2JqZWN0OiBuaWwsIHF1ZXVlOiAubWFpbgogICAgICAgICkgeyBbd2VhayBzZWxmXSBfIGluCiAgICAgICAgICAgIHNlbGY/LnJlc3VtZUlmTmVlZGVkKHJlYXNvbjogIuWqkuS9k+acjeWKoemHjee9riIpCiAgICAgICAgfQogICAgICAgIG9ic2VydmVycyA9IFtpbnRlcnJ1cHRpb24sIHJlc2V0XQogICAgfQoKICAgIHByaXZhdGUgZnVuYyByZW1vdmVPYnNlcnZlcnMoKSB7CiAgICAgICAgbGV0IGNlbnRlciA9IE5vdGlmaWNhdGlvbkNlbnRlci5kZWZhdWx0CiAgICAgICAgZm9yIG9ic2VydmVyIGluIG9ic2VydmVycyB7CiAgICAgICAgICAgIGNlbnRlci5yZW1vdmVPYnNlcnZlcihvYnNlcnZlcikKICAgICAgICB9CiAgICAgICAgb2JzZXJ2ZXJzID0gW10KICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgcmVzdW1lSWZOZWVkZWQocmVhc29uOiBTdHJpbmcpIHsKICAgICAgICBndWFyZCBydW5uaW5nLCAhZW5naW5lLmlzUnVubmluZyBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBkbyB7CiAgICAgICAgICAgIHRyeSBBVkF1ZGlvU2Vzc2lvbi5zaGFyZWRJbnN0YW5jZSgpLnNldEFjdGl2ZSh0cnVlKQogICAgICAgICAgICB0cnkgZW5naW5lLnN0YXJ0KCkKICAgICAgICAgICAgRGlhZy5sb2coIuWQjuWPsOS/nea0u++8mlwocmVhc29uKe+8jOmdmemfs+W8leaTjuW3suaBouWkjSIpCiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICAgIERpYWcubG9nKCLlkI7lj7Dkv53mtLvvvJpcKHJlYXNvbinmgaLlpI3lpLHotKUgXChlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikiKQogICAgICAgIH0KICAgIH0KfQo=
+import AVFoundation
+import UIKit
+
+/// 投屏期间的后台保活。
+///
+/// 用户实测：App 一退后台，投屏就断——因为 iOS 会在几秒内挂起后台进程，
+/// 定时器全停，帧和心跳都没了。Info.plist 里早就声明了 UIBackgroundModes=audio，
+/// 但声明不生效，必须真的跑一个音频会话。
+///
+/// 做法：AVAudioSession 设为 .playback，启动一个输出静音的 AVAudioEngine。
+/// 引擎在跑，进程就不会被挂起，投屏定时器在后台继续走。
+/// 同时投屏期间禁掉自动锁屏（锁屏等于退后台）。
+final class BackgroundKeeper {
+    static let shared = BackgroundKeeper()
+
+    private let engine = AVAudioEngine()
+    private var sourceNode: AVAudioSourceNode?
+    private var running = false
+    private var observers: [NSObjectProtocol] = []
+
+    /// 是否已在保活（给界面提示用）
+    var isActive: Bool { running }
+
+    func start() {
+        UIApplication.shared.isIdleTimerDisabled = true
+        guard !running else { return }
+        do {
+            let session = AVAudioSession.sharedInstance()
+            try session.setCategory(.playback, mode: .default, options: [.mixWithOthers])
+            try session.setActive(true)
+
+            let format = AVAudioFormat(standardFormatWithSampleRate: 44_100, channels: 2)
+            guard let format else {
+                Diag.log("后台保活：音频格式创建失败，退后台会断流")
+                return
+            }
+            let src = AVAudioSourceNode(format: format) { _, _, _, audioBufferList -> OSStatus in
+                // 输出全零 = 静音；目的只是让音频会话保持活跃
+                let buffers = UnsafeMutableAudioBufferListPointer(audioBufferList)
+                for buffer in buffers {
+                    if let data = buffer.mData {
+                        memset(data, 0, Int(buffer.mDataByteSize))
+                    }
+                }
+                return noErr
+            }
+            engine.attach(src)
+            engine.connect(src, to: engine.mainMixerNode, format: format)
+            try engine.start()
+            sourceNode = src
+            running = true
+            installObservers()
+            Diag.log("后台保活启动（静音音频 + 禁止锁屏）")
+        } catch {
+            // 保活失败不致命：只是退后台会断流，前台照常
+            Diag.log("后台保活启动失败 \(error.localizedDescription)")
+        }
+    }
+
+    func stop() {
+        UIApplication.shared.isIdleTimerDisabled = false
+        removeObservers()
+        guard running else { return }
+        running = false
+        engine.stop()
+        if let sourceNode {
+            engine.detach(sourceNode)
+        }
+        sourceNode = nil
+        try? AVAudioSession.sharedInstance().setActive(
+            false, options: .notifyOthersOnDeactivation)
+        Diag.log("后台保活停止")
+    }
+
+    /// 来电等音频中断结束后自动把静音引擎拉起来，否则进程还是会被挂起
+    private func installObservers() {
+        guard observers.isEmpty else { return }
+        let center = NotificationCenter.default
+        let interruption = center.addObserver(
+            forName: AVAudioSession.interruptionNotification, object: nil, queue: .main
+        ) { [weak self] _ in
+            self?.resumeIfNeeded(reason: "音频中断结束")
+        }
+        let reset = center.addObserver(
+            forName: AVAudioSession.mediaServicesWereResetNotification, object: nil, queue: .main
+        ) { [weak self] _ in
+            self?.resumeIfNeeded(reason: "媒体服务重置")
+        }
+        observers = [interruption, reset]
+    }
+
+    private func removeObservers() {
+        let center = NotificationCenter.default
+        for observer in observers {
+            center.removeObserver(observer)
+        }
+        observers = []
+    }
+
+    private func resumeIfNeeded(reason: String) {
+        guard running, !engine.isRunning else { return }
+        do {
+            try AVAudioSession.sharedInstance().setActive(true)
+            try engine.start()
+            Diag.log("后台保活：\(reason)，静音引擎已恢复")
+        } catch {
+            Diag.log("后台保活：\(reason)恢复失败 \(error.localizedDescription)")
+        }
+    }
+}

@@ -1,1 +1,90 @@
-aW1wb3J0IFVJS2l0CmltcG9ydCBDb3JlVmlkZW8KaW1wb3J0IENvcmVHcmFwaGljcwppbXBvcnQgQ29yZUltYWdlCgovLy8g55S76Z2i5rqQ5YWx55So55qE5riy5p+T5bel5YW377ya5bu6IGJ1ZmZlcuOAgeaXi+i9rOOAgemTuua7oe+8iGFzcGVjdC1maWxs77yJ44CCCi8vLyDlm77niYfjgIHop4bpopHluKfjgIHmkYTlg4/lpLTluKfpg73otbDov5nph4zvvIzkv53or4HjgIzpk7rmu6HlhajlsY/jgIHkuI3pnLLpu5HovrnjgI3jgIIKZW51bSBGcmFtZVJlbmRlcmVyIHsKICAgIC8vLyDlu7rkuIDlnZcgQkdSQSDnmoTnm67moIflsLrlr7ggYnVmZmVyCiAgICBzdGF0aWMgZnVuYyBtYWtlQnVmZmVyKHdpZHRoOiBJbnQsIGhlaWdodDogSW50KSAtPiBDVlBpeGVsQnVmZmVyPyB7CiAgICAgICAgZ3VhcmQgd2lkdGggPiAxNiwgaGVpZ2h0ID4gMTYgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgIHZhciBidWZmZXI6IENWUGl4ZWxCdWZmZXI/CiAgICAgICAgbGV0IGF0dHJzOiBbQ0ZTdHJpbmc6IEFueV0gPSBbCiAgICAgICAgICAgIGtDVlBpeGVsQnVmZmVyQ0dJbWFnZUNvbXBhdGliaWxpdHlLZXk6IHRydWUsCiAgICAgICAgICAgIGtDVlBpeGVsQnVmZmVyQ0dCaXRtYXBDb250ZXh0Q29tcGF0aWJpbGl0eUtleTogdHJ1ZQogICAgICAgIF0KICAgICAgICBndWFyZCBDVlBpeGVsQnVmZmVyQ3JlYXRlKAogICAgICAgICAgICBrQ0ZBbGxvY2F0b3JEZWZhdWx0LCB3aWR0aCwgaGVpZ2h0LAogICAgICAgICAgICBrQ1ZQaXhlbEZvcm1hdFR5cGVfMzJCR1JBLCBhdHRycyBhcyBDRkRpY3Rpb25hcnksICZidWZmZXIpID09IGtDVlJldHVyblN1Y2Nlc3MsCiAgICAgICAgICAgIGxldCBwaXhlbEJ1ZmZlciA9IGJ1ZmZlciBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICAgICAgcmV0dXJuIHBpeGVsQnVmZmVyCiAgICB9CgogICAgLy8vIENJSW1hZ2Ug562J5q+U5pS+5aSn5Yiw6ZO65ruh55uu5qCH5bC65a+45bm25bGF5Lit77yI6LaF5Ye66YOo5YiG6KKr6KOB5o6J77yJCiAgICBzdGF0aWMgZnVuYyBhc3BlY3RGaWxsVHJhbnNmb3JtKF8gaW1hZ2U6IENJSW1hZ2UsIGRlc3RXaWR0aDogSW50LCBkZXN0SGVpZ2h0OiBJbnQpIC0+IENJSW1hZ2UgewogICAgICAgIGxldCBleHQgPSBpbWFnZS5leHRlbnQKICAgICAgICBndWFyZCBleHQud2lkdGggPiAwLCBleHQuaGVpZ2h0ID4gMCBlbHNlIHsgcmV0dXJuIGltYWdlIH0KICAgICAgICBsZXQgc2NhbGUgPSBtYXgoQ0dGbG9hdChkZXN0V2lkdGgpIC8gZXh0LndpZHRoLCBDR0Zsb2F0KGRlc3RIZWlnaHQpIC8gZXh0LmhlaWdodCkKICAgICAgICB2YXIgY2kgPSBpbWFnZS50cmFuc2Zvcm1lZChieTogQ0dBZmZpbmVUcmFuc2Zvcm0oc2NhbGVYOiBzY2FsZSwgeTogc2NhbGUpKQogICAgICAgIGxldCBlMiA9IGNpLmV4dGVudAogICAgICAgIGNpID0gY2kudHJhbnNmb3JtZWQoYnk6IENHQWZmaW5lVHJhbnNmb3JtKAogICAgICAgICAgICB0cmFuc2xhdGlvblg6IENHRmxvYXQoZGVzdFdpZHRoKSAvIDIgLSBlMi5taWRYLAogICAgICAgICAgICB5OiBDR0Zsb2F0KGRlc3RIZWlnaHQpIC8gMiAtIGUyLm1pZFkpKQogICAgICAgIHJldHVybiBjaQogICAgfQoKICAgIC8vLyDlm77niYfot6/lvoTvvJrlhYjml4vovazvvIgwLzkwLzE4MC8yNzDvvInvvIzlho3pk7rmu6HnlLvov5vnm67moIcgYnVmZmVyCiAgICBzdGF0aWMgZnVuYyBkcmF3SW1hZ2UoXyBpbWFnZTogVUlJbWFnZSwgcm90YXRpb246IEludCwgd2lkdGg6IEludCwgaGVpZ2h0OiBJbnQpIC0+IENWUGl4ZWxCdWZmZXI/IHsKICAgICAgICBndWFyZCBsZXQgY2cwID0gaW1hZ2UuY2dJbWFnZSBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICAgICAgbGV0IGNnOiBDR0ltYWdlCiAgICAgICAgaWYgcm90YXRpb24gPT0gOTAgfHwgcm90YXRpb24gPT0gMTgwIHx8IHJvdGF0aW9uID09IDI3MCB7CiAgICAgICAgICAgIGd1YXJkIGxldCByb3RhdGVkID0gcm90YXRlQ0coY2cwLCBkZWdyZWVzOiByb3RhdGlvbikgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgICAgICBjZyA9IHJvdGF0ZWQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBjZyA9IGNnMAogICAgICAgIH0KICAgICAgICBndWFyZCBsZXQgYnVmZmVyID0gbWFrZUJ1ZmZlcih3aWR0aDogd2lkdGgsIGhlaWdodDogaGVpZ2h0KSBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICAgICAgQ1ZQaXhlbEJ1ZmZlckxvY2tCYXNlQWRkcmVzcyhidWZmZXIsIFtdKQogICAgICAgIGRlZmVyIHsgQ1ZQaXhlbEJ1ZmZlclVubG9ja0Jhc2VBZGRyZXNzKGJ1ZmZlciwgW10pIH0KICAgICAgICBndWFyZCBsZXQgY29udGV4dCA9IENHQ29udGV4dCgKICAgICAgICAgICAgZGF0YTogQ1ZQaXhlbEJ1ZmZlckdldEJhc2VBZGRyZXNzKGJ1ZmZlciksCiAgICAgICAgICAgIHdpZHRoOiB3aWR0aCwgaGVpZ2h0OiBoZWlnaHQsCiAgICAgICAgICAgIGJpdHNQZXJDb21wb25lbnQ6IDgsCiAgICAgICAgICAgIGJ5dGVzUGVyUm93OiBDVlBpeGVsQnVmZmVyR2V0Qnl0ZXNQZXJSb3coYnVmZmVyKSwKICAgICAgICAgICAgc3BhY2U6IENHQ29sb3JTcGFjZUNyZWF0ZURldmljZVJHQigpLAogICAgICAgICAgICBiaXRtYXBJbmZvOiBDR0ltYWdlQWxwaGFJbmZvLnByZW11bHRpcGxpZWRGaXJzdC5yYXdWYWx1ZQogICAgICAgICAgICAgICAgfCBDR0JpdG1hcEluZm8uYnl0ZU9yZGVyMzJMaXR0bGUucmF3VmFsdWUpIGVsc2UgeyByZXR1cm4gbmlsIH0KCiAgICAgICAgbGV0IHcgPSBDR0Zsb2F0KHdpZHRoKSwgaCA9IENHRmxvYXQoaGVpZ2h0KQogICAgICAgIGNvbnRleHQuc2V0RmlsbENvbG9yKENHQ29sb3IocmVkOiAwLCBncmVlbjogMCwgYmx1ZTogMCwgYWxwaGE6IDEpKQogICAgICAgIGNvbnRleHQuZmlsbChDR1JlY3QoeDogMCwgeTogMCwgd2lkdGg6IHcsIGhlaWdodDogaCkpCgogICAgICAgIGxldCBpdyA9IENHRmxvYXQoY2cud2lkdGgpLCBpaCA9IENHRmxvYXQoY2cuaGVpZ2h0KQogICAgICAgIGd1YXJkIGl3ID4gMCwgaWggPiAwIGVsc2UgeyByZXR1cm4gYnVmZmVyIH0KICAgICAgICBsZXQgc2NhbGUgPSBtYXgodyAvIGl3LCBoIC8gaWgpIC8vIOmTuua7oe+8muWPluWkp+i+ue+8jOWkmuS9meijgeaOiQogICAgICAgIGxldCBkdyA9IGl3ICogc2NhbGUsIGRoID0gaWggKiBzY2FsZQogICAgICAgIGNvbnRleHQuaW50ZXJwb2xhdGlvblF1YWxpdHkgPSAuaGlnaAogICAgICAgIGNvbnRleHQuZHJhdyhjZywgaW46IENHUmVjdCh4OiAodyAtIGR3KSAvIDIsIHk6IChoIC0gZGgpIC8gMiwgd2lkdGg6IGR3LCBoZWlnaHQ6IGRoKSkKICAgICAgICByZXR1cm4gYnVmZmVyCiAgICB9CgogICAgLy8vIOeUqCBDR0NvbnRleHQg5peL6L2s5LiA5byg5Zu+77yIOTAvMTgwLzI3MO+8jOmhuuaXtumSiO+8iQogICAgc3RhdGljIGZ1bmMgcm90YXRlQ0coXyBjZzogQ0dJbWFnZSwgZGVncmVlczogSW50KSAtPiBDR0ltYWdlPyB7CiAgICAgICAgbGV0IGlzU2lkZSA9IChkZWdyZWVzID09IDkwIHx8IGRlZ3JlZXMgPT0gMjcwKQogICAgICAgIGxldCB3ID0gY2cud2lkdGgsIGggPSBjZy5oZWlnaHQKICAgICAgICBsZXQgb3V0VyA9IGlzU2lkZSA/IGggOiB3CiAgICAgICAgbGV0IG91dEggPSBpc1NpZGUgPyB3IDogaAogICAgICAgIGd1YXJkIG91dFcgPiAwLCBvdXRIID4gMCBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICAgICAgZ3VhcmQgbGV0IGNvbnRleHQgPSBDR0NvbnRleHQoCiAgICAgICAgICAgIGRhdGE6IG5pbCwgd2lkdGg6IG91dFcsIGhlaWdodDogb3V0SCwKICAgICAgICAgICAgYml0c1BlckNvbXBvbmVudDogOCwgYnl0ZXNQZXJSb3c6IDAsCiAgICAgICAgICAgIHNwYWNlOiBDR0NvbG9yU3BhY2VDcmVhdGVEZXZpY2VSR0IoKSwKICAgICAgICAgICAgYml0bWFwSW5mbzogQ0dJbWFnZUFscGhhSW5mby5wcmVtdWx0aXBsaWVkRmlyc3QucmF3VmFsdWUpIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICBjb250ZXh0LnRyYW5zbGF0ZUJ5KHg6IENHRmxvYXQob3V0VykgLyAyLCB5OiBDR0Zsb2F0KG91dEgpIC8gMikKICAgICAgICBjb250ZXh0LnJvdGF0ZShieTogQ0dGbG9hdChEb3VibGUoZGVncmVlcykgKiBEb3VibGUucGkgLyAxODAuMCkpCiAgICAgICAgY29udGV4dC5kcmF3KGNnLCBpbjogQ0dSZWN0KHg6IC1DR0Zsb2F0KHcpIC8gMiwgeTogLUNHRmxvYXQoaCkgLyAyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aWR0aDogQ0dGbG9hdCh3KSwgaGVpZ2h0OiBDR0Zsb2F0KGgpKSkKICAgICAgICByZXR1cm4gY29udGV4dC5tYWtlSW1hZ2UoKQogICAgfQp9Cg==
+import UIKit
+import CoreVideo
+import CoreGraphics
+import CoreImage
+
+/// 画面源共用的渲染工具：建 buffer、旋转、铺满（aspect-fill）。
+/// 图片、视频帧、摄像头帧都走这里，保证「铺满全屏、不露黑边」。
+enum FrameRenderer {
+    /// 建一块 BGRA 的目标尺寸 buffer
+    static func makeBuffer(width: Int, height: Int) -> CVPixelBuffer? {
+        guard width > 16, height > 16 else { return nil }
+        var buffer: CVPixelBuffer?
+        let attrs: [CFString: Any] = [
+            kCVPixelBufferCGImageCompatibilityKey: true,
+            kCVPixelBufferCGBitmapContextCompatibilityKey: true
+        ]
+        guard CVPixelBufferCreate(
+            kCFAllocatorDefault, width, height,
+            kCVPixelFormatType_32BGRA, attrs as CFDictionary, &buffer) == kCVReturnSuccess,
+            let pixelBuffer = buffer else { return nil }
+        return pixelBuffer
+    }
+
+    /// CIImage 等比放大到铺满目标尺寸并居中（超出部分被裁掉）
+    static func aspectFillTransform(_ image: CIImage, destWidth: Int, destHeight: Int) -> CIImage {
+        let ext = image.extent
+        guard ext.width > 0, ext.height > 0 else { return image }
+        let scale = max(CGFloat(destWidth) / ext.width, CGFloat(destHeight) / ext.height)
+        var ci = image.transformed(by: CGAffineTransform(scaleX: scale, y: scale))
+        let e2 = ci.extent
+        ci = ci.transformed(by: CGAffineTransform(
+            translationX: CGFloat(destWidth) / 2 - e2.midX,
+            y: CGFloat(destHeight) / 2 - e2.midY))
+        return ci
+    }
+
+    /// 图片路径：先旋转（0/90/180/270），再铺满画进目标 buffer
+    static func drawImage(_ image: UIImage, rotation: Int, width: Int, height: Int) -> CVPixelBuffer? {
+        guard let cg0 = image.cgImage else { return nil }
+        let cg: CGImage
+        if rotation == 90 || rotation == 180 || rotation == 270 {
+            guard let rotated = rotateCG(cg0, degrees: rotation) else { return nil }
+            cg = rotated
+        } else {
+            cg = cg0
+        }
+        guard let buffer = makeBuffer(width: width, height: height) else { return nil }
+        CVPixelBufferLockBaseAddress(buffer, [])
+        defer { CVPixelBufferUnlockBaseAddress(buffer, []) }
+        guard let context = CGContext(
+            data: CVPixelBufferGetBaseAddress(buffer),
+            width: width, height: height,
+            bitsPerComponent: 8,
+            bytesPerRow: CVPixelBufferGetBytesPerRow(buffer),
+            space: CGColorSpaceCreateDeviceRGB(),
+            bitmapInfo: CGImageAlphaInfo.premultipliedFirst.rawValue
+                | CGBitmapInfo.byteOrder32Little.rawValue) else { return nil }
+
+        let w = CGFloat(width), h = CGFloat(height)
+        context.setFillColor(CGColor(red: 0, green: 0, blue: 0, alpha: 1))
+        context.fill(CGRect(x: 0, y: 0, width: w, height: h))
+
+        let iw = CGFloat(cg.width), ih = CGFloat(cg.height)
+        guard iw > 0, ih > 0 else { return buffer }
+        let scale = max(w / iw, h / ih) // 铺满：取大边，多余裁掉
+        let dw = iw * scale, dh = ih * scale
+        context.interpolationQuality = .high
+        context.draw(cg, in: CGRect(x: (w - dw) / 2, y: (h - dh) / 2, width: dw, height: dh))
+        return buffer
+    }
+
+    /// 用 CGContext 旋转一张图（90/180/270，顺时针）
+    static func rotateCG(_ cg: CGImage, degrees: Int) -> CGImage? {
+        let isSide = (degrees == 90 || degrees == 270)
+        let w = cg.width, h = cg.height
+        let outW = isSide ? h : w
+        let outH = isSide ? w : h
+        guard outW > 0, outH > 0 else { return nil }
+        guard let context = CGContext(
+            data: nil, width: outW, height: outH,
+            bitsPerComponent: 8, bytesPerRow: 0,
+            space: CGColorSpaceCreateDeviceRGB(),
+            bitmapInfo: CGImageAlphaInfo.premultipliedFirst.rawValue) else { return nil }
+        context.translateBy(x: CGFloat(outW) / 2, y: CGFloat(outH) / 2)
+        context.rotate(by: CGFloat(Double(degrees) * Double.pi / 180.0))
+        context.draw(cg, in: CGRect(x: -CGFloat(w) / 2, y: -CGFloat(h) / 2,
+                                    width: CGFloat(w), height: CGFloat(h)))
+        return context.makeImage()
+    }
+}

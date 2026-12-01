@@ -1,1 +1,153 @@
-aW1wb3J0IEZvdW5kYXRpb24KCi8vLyDkuI4gbmluZWJvdF9wcm8gQW5kcm9pZCBBUEsg6YCG5ZCR5Ye655qE5Luq6KGo5Y2P6K6u6YCQ5a2X6IqC5LiA6Ie055qEIFJUUCDmiZPljIXlmajjgIIKLy8vCi8vLyDop4bpopEgUlRQIOWMhee7k+aehO+8iOWFsSAyMCDlrZfoioLlpLTvvInvvJoKLy8vIC0gWzBdICAgICAgMHg5MO+8iFY9MiwgWD0xIOaJqeWxleWktO+8iQovLy8gLSBbMV0gICAgICAobWFya2VyPzB4ODA6MCkgfCAzMu+8iHBheWxvYWQgdHlwZSDlm7rlrpogMzLvvIkKLy8vIC0gWzIuLjNdICAg5bqP5YiX5Y+3IEJFMTbvvIjlhajlsYDpgJDljIXpgJLlop7vvIkKLy8vIC0gWzQuLjddICAg5pe26Ze05oizIEJFMzLvvIjljZXkvY3vvJrmr6vnp5LvvIzluKfpl7TpmpToioLlpY/vvIkKLy8vIC0gWzguLjE0XSAgMAovLy8gLSBbMTVdICAgICAxCi8vLyAtIFsxNl0gICAgIDAKLy8vIC0gWzE3XSAgICAg5qCH5b+X77yaMHgxMD3luKfpppbljIUgMHgwOD3luKflsL7ljIUgMHgwMT3lhbPplK7luKcgMHgwMj3pnZ7lhbPplK7luKcKLy8vIC0gWzE4Li4xOV0gTEUxNijml7bpl7TmiLPkvY4xMOS9jSnvvIjluKfnuqfmoIfor4bvvIzlrpjmlrnlsI/nq6/jgIHml6AgKzEwMjQg5YGP56e777yJCi8vLyAtIOi0n+i9ve+8mkFubmV4LUIg5Y6f5aeL5a2X6IqC5rWB5oyJ5YiG54mH5aSn5bCP5YiH5Z2X77yI5LiN5oyJIE5BTFUg5a+56b2Q77yJCi8vLwovLy8gdjAuMjMg5L6d5o2u5a6Y5pa5IGlPUyDkuozov5vliLbpnZnmgIHpgIblkJHvvIh4bWd6eG1nei9uaW5lYm90LWRhc2gtY2FzdO+8ieS/ruato+S4ieWkhO+8mgovLy8g4pGgIOWIhueJh+m7mOiupCAxMzgw77yIMjAg5aS0ICsgMTM4MCA9IOaVtOWMhSAxNDAw77yMMTQwMCDovb3ojbfkvJrlh5HmiJAgMTQyMCDotoXpg6jliIbku6rooajmjqXmlLbnqpflj6PvvIkKLy8vIOKRoSDpnZ7lhbPplK7luKfmoIflv5fmgZLluKYgMHgwMu+8iOWQpuWImeS7quihqOWPr+iDveaMieWFs+mUruW4p+WkhOeQhuOAgeWPguiAg+mTvumUmeS5se+8iQovLy8g4pGiIOW4p+agh+etvuaUueWwj+err+OAgeWOu+aOiSArMTAyNO+8iOWumOaWuSBMRTE2KHRzICYgMHgzRkYp77yJCnN0cnVjdCBSVFBQYWNrZXIgewogICAgLy8vIOWIhueJh+Wkp+Wwj++8muWumOaWueaVtOWMhSA9IDIwIOWktCArIDEzODAg6L296I2377ybMTQwMCDovb3ojbfnlZnkvZzlhbzlrrnor5XpqowKICAgIHZhciBjaHVua1NpemU6IEludCA9IDEzODAKICAgIHByaXZhdGUoc2V0KSB2YXIgc2VxdWVuY2U6IFVJbnQxNiA9IDAKCiAgICBpbml0KGNodW5rU2l6ZTogSW50ID0gMTM4MCkgewogICAgICAgIHNlbGYuY2h1bmtTaXplID0gY2h1bmtTaXplCiAgICB9CgogICAgbXV0YXRpbmcgZnVuYyBwYWNrZXRpemVGcmFtZShfIGZyYW1lOiBEYXRhLCB0aW1lc3RhbXBNczogVUludDMyLCBpc0tleWZyYW1lOiBCb29sKSAtPiBbRGF0YV0gewogICAgICAgIGxldCBieXRlcyA9IFtVSW50OF0oZnJhbWUpCiAgICAgICAgZ3VhcmQgIWJ5dGVzLmlzRW1wdHkgZWxzZSB7IHJldHVybiBbXSB9CiAgICAgICAgdmFyIHBhY2tldHM6IFtEYXRhXSA9IFtdCiAgICAgICAgdmFyIG9mZnNldCA9IDAKICAgICAgICB3aGlsZSBvZmZzZXQgPCBieXRlcy5jb3VudCB7CiAgICAgICAgICAgIGxldCBjaHVua0xlbiA9IG1pbihjaHVua1NpemUsIGJ5dGVzLmNvdW50IC0gb2Zmc2V0KQogICAgICAgICAgICBsZXQgaXNGaXJzdCA9IG9mZnNldCA9PSAwCiAgICAgICAgICAgIGxldCBpc0xhc3QgPSBvZmZzZXQgKyBjaHVua0xlbiA+PSBieXRlcy5jb3VudAogICAgICAgICAgICBzZXF1ZW5jZSAmKz0gMQoKICAgICAgICAgICAgdmFyIHBhY2tldCA9IERhdGEocmVwZWF0aW5nOiAwLCBjb3VudDogMjAgKyBjaHVua0xlbikKICAgICAgICAgICAgcGFja2V0WzBdID0gMHg5MAogICAgICAgICAgICBwYWNrZXRbMV0gPSAoaXNMYXN0ID8gMHg4MCA6IDB4MDApIHwgMzIKICAgICAgICAgICAgcGFja2V0WzJdID0gVUludDgoc2VxdWVuY2UgPj4gOCkKICAgICAgICAgICAgcGFja2V0WzNdID0gVUludDgoc2VxdWVuY2UgJiAweEZGKQogICAgICAgICAgICBwYWNrZXRbNF0gPSBVSW50OCgodGltZXN0YW1wTXMgPj4gMjQpICYgMHhGRikKICAgICAgICAgICAgcGFja2V0WzVdID0gVUludDgoKHRpbWVzdGFtcE1zID4+IDE2KSAmIDB4RkYpCiAgICAgICAgICAgIHBhY2tldFs2XSA9IFVJbnQ4KCh0aW1lc3RhbXBNcyA+PiA4KSAmIDB4RkYpCiAgICAgICAgICAgIHBhY2tldFs3XSA9IFVJbnQ4KHRpbWVzdGFtcE1zICYgMHhGRikKICAgICAgICAgICAgLy8gWzguLjE0XSDkv53mjIEgMO+8jFsxNV0gPSAx77yMWzE2XSA9IDAKICAgICAgICAgICAgcGFja2V0WzE1XSA9IDEKICAgICAgICAgICAgcGFja2V0WzE3XSA9IChpc0ZpcnN0ID8gMHgxMCA6IDB4MDApIHwgKGlzTGFzdCA/IDB4MDggOiAweDAwKQogICAgICAgICAgICAgICAgfCAoaXNLZXlmcmFtZSA/IDB4MDEgOiAweDAyKQogICAgICAgICAgICBsZXQgZnJhbWVUYWcgPSBVSW50MTYodGltZXN0YW1wTXMgJiAweDNGRikKICAgICAgICAgICAgcGFja2V0WzE4XSA9IFVJbnQ4KGZyYW1lVGFnICYgMHhGRikKICAgICAgICAgICAgcGFja2V0WzE5XSA9IFVJbnQ4KGZyYW1lVGFnID4+IDgpCiAgICAgICAgICAgIHBhY2tldC5yZXBsYWNlU3VicmFuZ2UoMjAuLjwyMCArIGNodW5rTGVuLCB3aXRoOiBieXRlc1tvZmZzZXQuLjxvZmZzZXQgKyBjaHVua0xlbl0pCiAgICAgICAgICAgIHBhY2tldHMuYXBwZW5kKHBhY2tldCkKICAgICAgICAgICAgb2Zmc2V0ICs9IGNodW5rU2l6ZQogICAgICAgIH0KICAgICAgICByZXR1cm4gcGFja2V0cwogICAgfQp9CgovLy8gNTAxMyDkuIrnmoQgUlRDUCDpo47moLzmjqfliLbljIUKZW51bSBSVENQIHsKICAgIC8vLyDlrpjmlrkgaU9TIOW/g+i3s++8mlJUQ1AgQVBQ77yM5a2Q57G75Z6LIDXvvIxsZW5ndGg9NO+8iDIwIOWtl+iKgu+8ie+8jGFwcCBkYXRhID0gaW50MzIgMCwgaW50MzIgMgogICAgLy8vIOS+neaNru+8muS5neWPt+WHuuihjCA2LjEwLjkg6YCG5ZCR5oql5ZGKIOKAlOKAlCBgY3JlYXRlU3RhcnRIZWFydEJlYXRDb21tYW5kYCA9IGNyZWF0ZUFwcENvbW1hbmRCeTo1IHdpdGhWYWx1ZXM6WzAsMl0KICAgIHN0YXRpYyBmdW5jIGhlYXJ0YmVhdCgpIC0+IERhdGEgewogICAgICAgIHZhciBkID0gRGF0YShyZXBlYXRpbmc6IDAsIGNvdW50OiAyMCkKICAgICAgICBkWzBdID0gMHg4NSAgICAgICAgICAvLyBWPTIgfCBzdWJ0eXBlPTUKICAgICAgICBkWzFdID0gMHhDQyAgICAgICAgICAvLyBQVD0yMDQgKEFQUCkKICAgICAgICBkWzNdID0gNCAgICAgICAgICAgICAvLyBsZW5ndGggPSA0IHdvcmRzIOKGkiAyMCDlrZfoioIKICAgICAgICBkWzE5XSA9IDIgICAgICAgICAgICAvLyBhcHAgZGF0YTogWzAsIDJd77yIaW50MzIg5aSn56uv6L+e57ut77yJCiAgICAgICAgcmV0dXJuIGQKICAgIH0KCiAgICAvLy8gMjAg5a2X6IqCIHBpbmfvvJo4NSBDQyAwMCAwNCArIDgg5LiqIDAgKyDluo/lj7coTEUzMikgKyAwMiAwMCAwMCAwMAogICAgLy8vIO+8iEFQSyDpgIblkJHlvpfliLDnmoTlj5jkvZPvvIzkvZzkuLrlv4Pot7PnmoTlhbzlrrnlpIfku73vvIzkuKTkuKrpg73lj5HvvIkKICAgIHN0YXRpYyBmdW5jIHBpbmcoY291bnRlcjogVUludDMyKSAtPiBEYXRhIHsKICAgICAgICB2YXIgZCA9IERhdGEocmVwZWF0aW5nOiAwLCBjb3VudDogMjApCiAgICAgICAgZFswXSA9IDB4ODUKICAgICAgICBkWzFdID0gMHhDQwogICAgICAgIGRbM10gPSA0CiAgICAgICAgZFsxMl0gPSBVSW50OChjb3VudGVyICYgMHhGRikKICAgICAgICBkWzEzXSA9IFVJbnQ4KChjb3VudGVyID4+IDgpICYgMHhGRikKICAgICAgICBkWzE0XSA9IFVJbnQ4KChjb3VudGVyID4+IDE2KSAmIDB4RkYpCiAgICAgICAgZFsxNV0gPSBVSW50OCgoY291bnRlciA+PiAyNCkgJiAweEZGKQogICAgICAgIGRbMTZdID0gMgogICAgICAgIHJldHVybiBkCiAgICB9CgogICAgLy8vIOagoemqjCBwb25nIOW5tuWPluWHuuW6j+WPt+OAggogICAgLy8vIOWunua1i+S6lOWvuOS7quihqOWbniAyMCDlrZfoioLvvIzkuIPlr7jlm54gMjQg5a2X6IqC4oCU4oCU5Lik56eN6ZW/5bqm6YO95o6l5Y+X77yI5Y+q6K6kIDg1IENDIDAwIDA0IOWktO+8ie+8jAogICAgLy8vIOS4jeWGjemAkOWtl+iKguW8uuagoemqjO+8iOWQpuWImeaYjuaYjuacieWbnuW6lOWNtOaYvuekuiLlsJrml6Dlm57lupQi77yJ44CCCiAgICBzdGF0aWMgZnVuYyBwYXJzZVBvbmcoXyBkYXRhOiBEYXRhKSAtPiBVSW50MzI/IHsKICAgICAgICBsZXQgYiA9IFtVSW50OF0oZGF0YSkKICAgICAgICBndWFyZCBiLmNvdW50ID09IDIwIHx8IGIuY291bnQgPT0gMjQsCiAgICAgICAgICAgICAgYlswXSA9PSAweDg1LCBiWzFdID09IDB4Q0MsIGJbMl0gPT0gMCwgYlszXSA9PSA0IGVsc2UgewogICAgICAgICAgICByZXR1cm4gbmlsCiAgICAgICAgfQogICAgICAgIHJldHVybiBVSW50MzIoYlsxMl0pIHwgKFVJbnQzMihiWzEzXSkgPDwgOCkgfCAoVUludDMyKGJbMTRdKSA8PCAxNikgfCAoVUludDMyKGJbMTVdKSA8PCAyNCkKICAgIH0KCiAgICAvLy8g5Luq6KGo5Li75Yqo5Y+R5p2l55qEIFJUQ1AgQVBQIOaKpeWRiu+8iOmAhuWQkeiHqiBOaW5lYm90RW5oYW5jZSDmlofmoaPvvInvvJoKICAgIC8vLyDlrZDnsbvlnosgMSA9IOS4ouWMheaKpeWRiu+8mzIgPSDor7fmsYLluKfnjofvvJszID0g6K+35rGC56CB546H77yI5pWw5YC85Li65bCP56uvIDMyIOS9je+8jOS9jeS6jiBbMTIuLjE1Xe+8iQogICAgc3RydWN0IEFwcFJlcG9ydCB7CiAgICAgICAgbGV0IHN1YnR5cGU6IEludAogICAgICAgIGxldCB2YWx1ZTogVUludDMyPwogICAgfQoKICAgIHN0YXRpYyBmdW5jIHBhcnNlQXBwKF8gZGF0YTogRGF0YSkgLT4gQXBwUmVwb3J0PyB7CiAgICAgICAgbGV0IGIgPSBbVUludDhdKGRhdGEpCiAgICAgICAgZ3VhcmQgYi5jb3VudCA+PSA4LCAoYlswXSA+PiA2KSA9PSAyLCBiWzFdID09IDB4Q0MgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgIGxldCBzdWJ0eXBlID0gSW50KGJbMF0gJiAweDFGKQogICAgICAgIGd1YXJkIHN1YnR5cGUgPT0gMSB8fCBzdWJ0eXBlID09IDIgfHwgc3VidHlwZSA9PSAzIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICB2YXIgdmFsdWU6IFVJbnQzMj8KICAgICAgICBpZiBiLmNvdW50ID49IDE2IHsKICAgICAgICAgICAgdmFsdWUgPSBVSW50MzIoYlsxMl0pIHwgKFVJbnQzMihiWzEzXSkgPDwgOCkgfCAoVUludDMyKGJbMTRdKSA8PCAxNikgfCAoVUludDMyKGJbMTVdKSA8PCAyNCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIEFwcFJlcG9ydChzdWJ0eXBlOiBzdWJ0eXBlLCB2YWx1ZTogdmFsdWUpCiAgICB9Cn0KCi8vLyDmnKzmnLogV2ktRmkgSVB2NO+8iOeUqOS6juaKiuacrOWcsOerr+WPo+e7keWIsCA1MDEyLzUwMTPvvIzkuI7lrpjmlrnlrp7njrDkuIDoh7TvvIkKZW51bSBMb2NhbEFkZHJlc3MgewogICAgc3RhdGljIGZ1bmMgcHJpbWFyeUlQdjQocHJlZmVySW50ZXJmYWNlczogU2V0PFN0cmluZz4gPSBbImVuMCJdKSAtPiBTdHJpbmc/IHsKICAgICAgICB2YXIgaWZhZGRyOiBVbnNhZmVNdXRhYmxlUG9pbnRlcjxpZmFkZHJzPj8KICAgICAgICBndWFyZCBnZXRpZmFkZHJzKCZpZmFkZHIpID09IDAsIGxldCBmaXJzdCA9IGlmYWRkciBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICAgICAgZGVmZXIgeyBmcmVlaWZhZGRycyhmaXJzdCkgfQoKICAgICAgICB2YXIgcHJlZmVycmVkOiBTdHJpbmc/CiAgICAgICAgdmFyIGZhbGxiYWNrOiBTdHJpbmc/CiAgICAgICAgdmFyIGN1cnNvcjogVW5zYWZlTXV0YWJsZVBvaW50ZXI8aWZhZGRycz4/ID0gZmlyc3QKICAgICAgICB3aGlsZSBsZXQgY3VycmVudCA9IGN1cnNvciB7CiAgICAgICAgICAgIGxldCBpZmEgPSBjdXJyZW50LnBvaW50ZWUKICAgICAgICAgICAgY3Vyc29yID0gaWZhLmlmYV9uZXh0CiAgICAgICAgICAgIGd1YXJkIGxldCBhZGRyID0gaWZhLmlmYV9hZGRyLCBhZGRyLnBvaW50ZWUuc2FfZmFtaWx5ID09IFVJbnQ4KEFGX0lORVQpIGVsc2UgeyBjb250aW51ZSB9CiAgICAgICAgICAgIGxldCBuYW1lID0gU3RyaW5nKGNTdHJpbmc6IGlmYS5pZmFfbmFtZSkKICAgICAgICAgICAgdmFyIGhvc3QgPSBbQ0NoYXJdKHJlcGVhdGluZzogMCwgY291bnQ6IEludChOSV9NQVhIT1NUKSkKICAgICAgICAgICAgZ3VhcmQgZ2V0bmFtZWluZm8oYWRkciwgc29ja2xlbl90KGFkZHIucG9pbnRlZS5zYV9sZW4pLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAmaG9zdCwgc29ja2xlbl90KGhvc3QuY291bnQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBuaWwsIDAsIE5JX05VTUVSSUNIT1NUKSA9PSAwIGVsc2UgeyBjb250aW51ZSB9CiAgICAgICAgICAgIGxldCBpcCA9IFN0cmluZyhjU3RyaW5nOiBob3N0KQogICAgICAgICAgICBpZiBwcmVmZXJJbnRlcmZhY2VzLmNvbnRhaW5zKG5hbWUpICYmIHByZWZlcnJlZCA9PSBuaWwgewogICAgICAgICAgICAgICAgcHJlZmVycmVkID0gaXAKICAgICAgICAgICAgfSBlbHNlIGlmIGZhbGxiYWNrID09IG5pbCAmJiBuYW1lLmhhc1ByZWZpeCgiZW4iKSB7CiAgICAgICAgICAgICAgICBmYWxsYmFjayA9IGlwCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHByZWZlcnJlZCA/PyBmYWxsYmFjawogICAgfQp9Cg==
+import Foundation
+
+/// 与 ninebot_pro Android APK 逆向出的仪表协议逐字节一致的 RTP 打包器。
+///
+/// 视频 RTP 包结构（共 20 字节头）：
+/// - [0]      0x90（V=2, X=1 扩展头）
+/// - [1]      (marker?0x80:0) | 32（payload type 固定 32）
+/// - [2..3]   序列号 BE16（全局逐包递增）
+/// - [4..7]   时间戳 BE32（单位：毫秒，帧间隔节奏）
+/// - [8..14]  0
+/// - [15]     1
+/// - [16]     0
+/// - [17]     标志：0x10=帧首包 0x08=帧尾包 0x01=关键帧 0x02=非关键帧
+/// - [18..19] LE16(时间戳低10位)（帧级标识，官方小端、无 +1024 偏移）
+/// - 负载：Annex-B 原始字节流按分片大小切块（不按 NALU 对齐）
+///
+/// v0.23 依据官方 iOS 二进制静态逆向（xmgzxmgz/ninebot-dash-cast）修正三处：
+/// ① 分片默认 1380（20 头 + 1380 = 整包 1400，1400 载荷会凑成 1420 超部分仪表接收窗口）
+/// ② 非关键帧标志恒带 0x02（否则仪表可能按关键帧处理、参考链错乱）
+/// ③ 帧标签改小端、去掉 +1024（官方 LE16(ts & 0x3FF)）
+struct RTPPacker {
+    /// 分片大小：官方整包 = 20 头 + 1380 载荷；1400 载荷留作兼容试验
+    var chunkSize: Int = 1380
+    private(set) var sequence: UInt16 = 0
+
+    init(chunkSize: Int = 1380) {
+        self.chunkSize = chunkSize
+    }
+
+    mutating func packetizeFrame(_ frame: Data, timestampMs: UInt32, isKeyframe: Bool) -> [Data] {
+        let bytes = [UInt8](frame)
+        guard !bytes.isEmpty else { return [] }
+        var packets: [Data] = []
+        var offset = 0
+        while offset < bytes.count {
+            let chunkLen = min(chunkSize, bytes.count - offset)
+            let isFirst = offset == 0
+            let isLast = offset + chunkLen >= bytes.count
+            sequence &+= 1
+
+            var packet = Data(repeating: 0, count: 20 + chunkLen)
+            packet[0] = 0x90
+            packet[1] = (isLast ? 0x80 : 0x00) | 32
+            packet[2] = UInt8(sequence >> 8)
+            packet[3] = UInt8(sequence & 0xFF)
+            packet[4] = UInt8((timestampMs >> 24) & 0xFF)
+            packet[5] = UInt8((timestampMs >> 16) & 0xFF)
+            packet[6] = UInt8((timestampMs >> 8) & 0xFF)
+            packet[7] = UInt8(timestampMs & 0xFF)
+            // [8..14] 保持 0，[15] = 1，[16] = 0
+            packet[15] = 1
+            packet[17] = (isFirst ? 0x10 : 0x00) | (isLast ? 0x08 : 0x00)
+                | (isKeyframe ? 0x01 : 0x02)
+            let frameTag = UInt16(timestampMs & 0x3FF)
+            packet[18] = UInt8(frameTag & 0xFF)
+            packet[19] = UInt8(frameTag >> 8)
+            packet.replaceSubrange(20..<20 + chunkLen, with: bytes[offset..<offset + chunkLen])
+            packets.append(packet)
+            offset += chunkSize
+        }
+        return packets
+    }
+}
+
+/// 5013 上的 RTCP 风格控制包
+enum RTCP {
+    /// 官方 iOS 心跳：RTCP APP，子类型 5，length=4（20 字节），app data = int32 0, int32 2
+    /// 依据：九号出行 6.10.9 逆向报告 —— `createStartHeartBeatCommand` = createAppCommandBy:5 withValues:[0,2]
+    static func heartbeat() -> Data {
+        var d = Data(repeating: 0, count: 20)
+        d[0] = 0x85          // V=2 | subtype=5
+        d[1] = 0xCC          // PT=204 (APP)
+        d[3] = 4             // length = 4 words → 20 字节
+        d[19] = 2            // app data: [0, 2]（int32 大端连续）
+        return d
+    }
+
+    /// 20 字节 ping：85 CC 00 04 + 8 个 0 + 序号(LE32) + 02 00 00 00
+    /// （APK 逆向得到的变体，作为心跳的兼容备份，两个都发）
+    static func ping(counter: UInt32) -> Data {
+        var d = Data(repeating: 0, count: 20)
+        d[0] = 0x85
+        d[1] = 0xCC
+        d[3] = 4
+        d[12] = UInt8(counter & 0xFF)
+        d[13] = UInt8((counter >> 8) & 0xFF)
+        d[14] = UInt8((counter >> 16) & 0xFF)
+        d[15] = UInt8((counter >> 24) & 0xFF)
+        d[16] = 2
+        return d
+    }
+
+    /// 校验 pong 并取出序号。
+    /// 实测五寸仪表回 20 字节，七寸回 24 字节——两种长度都接受（只认 85 CC 00 04 头），
+    /// 不再逐字节强校验（否则明明有回应却显示"尚无回应"）。
+    static func parsePong(_ data: Data) -> UInt32? {
+        let b = [UInt8](data)
+        guard b.count == 20 || b.count == 24,
+              b[0] == 0x85, b[1] == 0xCC, b[2] == 0, b[3] == 4 else {
+            return nil
+        }
+        return UInt32(b[12]) | (UInt32(b[13]) << 8) | (UInt32(b[14]) << 16) | (UInt32(b[15]) << 24)
+    }
+
+    /// 仪表主动发来的 RTCP APP 报告（逆向自 NinebotEnhance 文档）：
+    /// 子类型 1 = 丢包报告；2 = 请求帧率；3 = 请求码率（数值为小端 32 位，位于 [12..15]）
+    struct AppReport {
+        let subtype: Int
+        let value: UInt32?
+    }
+
+    static func parseApp(_ data: Data) -> AppReport? {
+        let b = [UInt8](data)
+        guard b.count >= 8, (b[0] >> 6) == 2, b[1] == 0xCC else { return nil }
+        let subtype = Int(b[0] & 0x1F)
+        guard subtype == 1 || subtype == 2 || subtype == 3 else { return nil }
+        var value: UInt32?
+        if b.count >= 16 {
+            value = UInt32(b[12]) | (UInt32(b[13]) << 8) | (UInt32(b[14]) << 16) | (UInt32(b[15]) << 24)
+        }
+        return AppReport(subtype: subtype, value: value)
+    }
+}
+
+/// 本机 Wi-Fi IPv4（用于把本地端口绑到 5012/5013，与官方实现一致）
+enum LocalAddress {
+    static func primaryIPv4(preferInterfaces: Set<String> = ["en0"]) -> String? {
+        var ifaddr: UnsafeMutablePointer<ifaddrs>?
+        guard getifaddrs(&ifaddr) == 0, let first = ifaddr else { return nil }
+        defer { freeifaddrs(first) }
+
+        var preferred: String?
+        var fallback: String?
+        var cursor: UnsafeMutablePointer<ifaddrs>? = first
+        while let current = cursor {
+            let ifa = current.pointee
+            cursor = ifa.ifa_next
+            guard let addr = ifa.ifa_addr, addr.pointee.sa_family == UInt8(AF_INET) else { continue }
+            let name = String(cString: ifa.ifa_name)
+            var host = [CChar](repeating: 0, count: Int(NI_MAXHOST))
+            guard getnameinfo(addr, socklen_t(addr.pointee.sa_len),
+                              &host, socklen_t(host.count),
+                              nil, 0, NI_NUMERICHOST) == 0 else { continue }
+            let ip = String(cString: host)
+            if preferInterfaces.contains(name) && preferred == nil {
+                preferred = ip
+            } else if fallback == nil && name.hasPrefix("en") {
+                fallback = ip
+            }
+        }
+        return preferred ?? fallback
+    }
+}

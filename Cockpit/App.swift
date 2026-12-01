@@ -1,1 +1,45 @@
-aW1wb3J0IFN3aWZ0VUkNCg0KQG1haW4NCnN0cnVjdCBFNDAwQ29ja3BpdEFwcDogQXBwIHsNCiAgICBAU3RhdGVPYmplY3QgcHJpdmF0ZSB2YXIgY2VudHJhbCA9IENvY2twaXRDZW50cmFsKCkNCiAgICAvLy8g55S15rGg5piv54us56uL55qE5LiA5p2hIEJMRSDpk77ot6/vvIzlkozmjqfliLblmajkupLkuI3lvbHlk40NCiAgICBAU3RhdGVPYmplY3QgcHJpdmF0ZSB2YXIgYm1zID0gQm1zQ2VudHJhbCgpDQogICAgLy8vIOS5neWPt+S7quihqOaKleWxj+W8leaTju+8iOaVtOWxjyDihpIgSC4yNjQg4oaSIFVEUCA1MDEyLzUwMTPvvIkNCiAgICBAU3RhdGVPYmplY3QgcHJpdmF0ZSB2YXIgY2FzdGVyID0gQ29ja3BpdENhc3RFbmdpbmUoKQ0KICAgIEBBcHBTdG9yYWdlKCJjYXN0X2hvc3QiKSBwcml2YXRlIHZhciBjYXN0SG9zdCA9ICIxOTIuMTY4LjEuMSINCiAgICBAQXBwU3RvcmFnZSgiY2FzdF9hdXRvIikgcHJpdmF0ZSB2YXIgY2FzdEF1dG8gPSBmYWxzZQ0KICAgIEBBcHBTdG9yYWdlKCJ0aGVtZV9pZCIpIHByaXZhdGUgdmFyIHRoZW1lSUQgPSBUaGVtZVByZXNldC5waW5rLnJhd1ZhbHVlDQogICAgQEFwcFN0b3JhZ2UoInR1dG9yaWFsX3NlZW4iKSBwcml2YXRlIHZhciB0dXRvcmlhbFNlZW4gPSBmYWxzZQ0KICAgIEBTdGF0ZSBwcml2YXRlIHZhciBzaG93VHV0b3JpYWwgPSBmYWxzZQ0KDQogICAgdmFyIGJvZHk6IHNvbWUgU2NlbmUgew0KICAgICAgICBXaW5kb3dHcm91cCB7DQogICAgICAgICAgICBUYWJWaWV3IHsNCiAgICAgICAgICAgICAgICBEYXNoYm9hcmRWaWV3KCkNCiAgICAgICAgICAgICAgICAgICAgLnRhYkl0ZW0geyBMYWJlbCgi5Luq6KGoIiwgc3lzdGVtSW1hZ2U6ICJzcGVlZG9tZXRlciIpIH0NCiAgICAgICAgICAgICAgICAgICAgLy8g5Luq6KGo6IOM5pmv5bey57uP55S75Yiw5bGP5bmV5pyA5bqV6L6577yM5bqV5qCP5YaN57OK5LiA5bGC5p2Q6LSo5bCx5oiQ5LqGDQogICAgICAgICAgICAgICAgICAgIC8vIOOAjOm7keadoeWOi+WcqOeUu+mdouS4iuOAje+8jOWPjeiAjOS4jeWDj+WFqOWxjw0KICAgICAgICAgICAgICAgICAgICAudG9vbGJhckJhY2tncm91bmQoLmhpZGRlbiwgZm9yOiAudGFiQmFyKQ0KICAgICAgICAgICAgICAgIENvbnNvbGVWaWV3KCkNCiAgICAgICAgICAgICAgICAgICAgLnRhYkl0ZW0geyBMYWJlbCgi5pWw5o2u5Y+wIiwgc3lzdGVtSW1hZ2U6ICJ0ZXJtaW5hbCIpIH0NCiAgICAgICAgICAgICAgICBTZXR0aW5nc1ZpZXcoKQ0KICAgICAgICAgICAgICAgICAgICAudGFiSXRlbSB7IExhYmVsKCLorr7nva4iLCBzeXN0ZW1JbWFnZTogImdlYXJzaGFwZSIpIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIC5lbnZpcm9ubWVudE9iamVjdChjZW50cmFsKQ0KICAgICAgICAgICAgLmVudmlyb25tZW50T2JqZWN0KGJtcykNCiAgICAgICAgICAgIC5lbnZpcm9ubWVudE9iamVjdChjYXN0ZXIpDQogICAgICAgICAgICAucHJlZmVycmVkQ29sb3JTY2hlbWUoLmRhcmspDQogICAgICAgICAgICAudGludChUaGVtZVN0b3JlLnByZXNldChmb3I6IHRoZW1lSUQpLmFjY2VudCkNCiAgICAgICAgICAgIC8vIOmmluasoeWQr+WKqOW8ueS4gOasoeS9v+eUqOaVmeeoi++8jOeci+WujO+8iOaIluWFs+S6hiBBcHDvvInlsLHkuI3lho3miZPmibANCiAgICAgICAgICAgIC5mdWxsU2NyZWVuQ292ZXIoaXNQcmVzZW50ZWQ6ICRzaG93VHV0b3JpYWwpIHsNCiAgICAgICAgICAgICAgICBUdXRvcmlhbFZpZXcoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgLm9uQXBwZWFyIHsNCiAgICAgICAgICAgICAgICBpZiAhdHV0b3JpYWxTZWVuIHsgc2hvd1R1dG9yaWFsID0gdHJ1ZSB9DQogICAgICAgICAgICAgICAgLy8g6Ieq5Yqo5o6i5rS777yaQXBwIOaJk+W8gOWQjuWwseW8gOWni+aJvuS7quihqO+8jOS7quihqOi/m+aOpeaUtuaAgeWbniBwb25nIOWNs+iHquWKqOW8gOaKlQ0KICAgICAgICAgICAgICAgIGlmIGNhc3RBdXRvIHsgY2FzdGVyLnN0YXJ0UHJvYmUoaG9zdDogY2FzdEhvc3QpIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+import SwiftUI
+
+@main
+struct E400CockpitApp: App {
+    @StateObject private var central = CockpitCentral()
+    /// 电池是独立的一条 BLE 链路，和控制器互不影响
+    @StateObject private var bms = BmsCentral()
+    /// 九号仪表投屏引擎（整屏 → H.264 → UDP 5012/5013）
+    @StateObject private var caster = CockpitCastEngine()
+    @AppStorage("cast_host") private var castHost = "192.168.1.1"
+    @AppStorage("cast_auto") private var castAuto = false
+    @AppStorage("theme_id") private var themeID = ThemePreset.pink.rawValue
+    @AppStorage("tutorial_seen") private var tutorialSeen = false
+    @State private var showTutorial = false
+
+    var body: some Scene {
+        WindowGroup {
+            TabView {
+                DashboardView()
+                    .tabItem { Label("仪表", systemImage: "speedometer") }
+                    // 仪表背景已经画到屏幕最底边，底栏再糊一层材质就成了
+                    // 「黑条压在画面上」，反而不像全屏
+                    .toolbarBackground(.hidden, for: .tabBar)
+                ConsoleView()
+                    .tabItem { Label("数据台", systemImage: "terminal") }
+                SettingsView()
+                    .tabItem { Label("设置", systemImage: "gearshape") }
+            }
+            .environmentObject(central)
+            .environmentObject(bms)
+            .environmentObject(caster)
+            .preferredColorScheme(.dark)
+            .tint(ThemeStore.preset(for: themeID).accent)
+            // 首次启动弹一次使用教程，看完（或关了 App）就不再打扰
+            .fullScreenCover(isPresented: $showTutorial) {
+                TutorialView()
+            }
+            .onAppear {
+                if !tutorialSeen { showTutorial = true }
+                // 自动探活：App 打开后就开始找仪表，仪表进接收态回 pong 即自动开投
+                if castAuto { caster.startProbe(host: castHost) }
+            }
+        }
+    }
+}

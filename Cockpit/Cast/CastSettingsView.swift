@@ -1,1 +1,109 @@
-aW1wb3J0IFN3aWZ0VUkKCi8vLyDmipXlsY/liLDkuZ3lj7fku6rooajnmoTorr7nva7pnaLmnb/jgIIKLy8vIOebruagh++8miBDb2NrcGl0IOaVtOWxjyDihpIg5Lmd5Y+3IDUg5a+477yIODQ4eDQ4MCAvIDIwZnBzIC8gSC4yNjTvvIkKc3RydWN0IENhc3RTZXR0aW5nc1ZpZXc6IFZpZXcgewogICAgQEVudmlyb25tZW50T2JqZWN0IHZhciBjYXN0ZXI6IENvY2twaXRDYXN0RW5naW5lCiAgICBAQXBwU3RvcmFnZSgiY2FzdF9ob3N0IikgcHJpdmF0ZSB2YXIgaG9zdCA9ICIxOTIuMTY4LjEuMSIKICAgIEBBcHBTdG9yYWdlKCJjYXN0X2F1dG8iKSBwcml2YXRlIHZhciBhdXRvQ2FzdCA9IGZhbHNlCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgc2hvd0RpYWcgPSBmYWxzZQoKICAgIHByaXZhdGUgdmFyIGRpYWdUZXh0OiBTdHJpbmcgeyBEaWFnLnRhaWwoMTQpIH0KCiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgICAgICBTZWN0aW9uIHsKICAgICAgICAgICAgSFN0YWNrIHsKICAgICAgICAgICAgICAgIFRleHQoIuS7quihqCBJUCIpCiAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgVGV4dEZpZWxkKCIxOTIuMTY4LjEuMSIsIHRleHQ6ICRob3N0KQogICAgICAgICAgICAgICAgICAgIC5rZXlib2FyZFR5cGUoLmRlY2ltYWxQYWQpCiAgICAgICAgICAgICAgICAgICAgLmF1dG9jb3JyZWN0aW9uRGlzYWJsZWQoKQogICAgICAgICAgICAgICAgICAgIC50ZXh0SW5wdXRBdXRvY2FwaXRhbGl6YXRpb24oLm5ldmVyKQogICAgICAgICAgICAgICAgICAgIC5tdWx0aWxpbmVUZXh0QWxpZ25tZW50KC50cmFpbGluZykKICAgICAgICAgICAgICAgICAgICAuZnJhbWUobWF4V2lkdGg6IDIwMCkKICAgICAgICAgICAgICAgICAgICAuZGlzYWJsZWQoY2FzdGVyLmlzUnVubmluZyB8fCBjYXN0ZXIuaXNQcm9iaW5nKQogICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoY2FzdGVyLmlzUnVubmluZyA/IC5ncmF5IDogLnByaW1hcnkpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEhTdGFjayhzcGFjaW5nOiAxMCkgewogICAgICAgICAgICAgICAgQnV0dG9uIHsKICAgICAgICAgICAgICAgICAgICBpZiBjYXN0ZXIuaXNSdW5uaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2FzdGVyLnN0b3AoKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNhc3Rlci5zdGFydChob3N0OiBob3N0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gbGFiZWw6IHsKICAgICAgICAgICAgICAgICAgICBMYWJlbChjYXN0ZXIuaXNSdW5uaW5nID8gIuWBnOatouaKleWxjyIgOiAi5byA5aeL5oqV5bGPIiwKICAgICAgICAgICAgICAgICAgICAgICAgICBzeXN0ZW1JbWFnZTogY2FzdGVyLmlzUnVubmluZyA/ICJzdG9wLmNpcmNsZS5maWxsIiA6ICJwbGF5LmNpcmNsZS5maWxsIikKICAgICAgICAgICAgICAgICAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuYnV0dG9uU3R5bGUoLmJvcmRlcmVkUHJvbWluZW50KQogICAgICAgICAgICAgICAgLnRpbnQoY2FzdGVyLmlzUnVubmluZyA/IC5yZWQgOiAuZ3JlZW4pCgogICAgICAgICAgICAgICAgQnV0dG9uIHsKICAgICAgICAgICAgICAgICAgICBpZiBjYXN0ZXIuaXNQcm9iaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2FzdGVyLnN0b3BQcm9iZSgpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2FzdGVyLnN0YXJ0UHJvYmUoaG9zdDogaG9zdCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICAgICAgTGFiZWwoY2FzdGVyLmlzUHJvYmluZyA/ICLlgZzmraLmjqLmtLsiIDogIuaOoua0u+iHquWKqOW8gOaKlSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgc3lzdGVtSW1hZ2U6IGNhc3Rlci5pc1Byb2JpbmcgPyAiYm9sdC5ob3Jpem9udGFsLmNpcmNsZS5maWxsIiA6ICJib2x0Lmhvcml6b250YWwuY2lyY2xlIikKICAgICAgICAgICAgICAgICAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuYnV0dG9uU3R5bGUoLmJvcmRlcmVkKQogICAgICAgICAgICAgICAgLnRpbnQoY2FzdGVyLmlzUHJvYmluZyA/IC5vcmFuZ2UgOiAuYmx1ZSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgVG9nZ2xlKCLmiZPlvIAgQXBwIOWQjuiHquWKqOaOoua0uyIsIGlzT246ICRhdXRvQ2FzdCkKICAgICAgICAgICAgICAgIC5vbkNoYW5nZShvZjogYXV0b0Nhc3QpIHsgZW5hYmxlZCBpbgogICAgICAgICAgICAgICAgICAgIGlmIGVuYWJsZWQgewogICAgICAgICAgICAgICAgICAgICAgICBjYXN0ZXIuc3RhcnRQcm9iZShob3N0OiBob3N0KQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNhc3Rlci5zdG9wUHJvYmUoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFZTdGFjayhhbGlnbm1lbnQ6IC5sZWFkaW5nLCBzcGFjaW5nOiA0KSB7CiAgICAgICAgICAgICAgICBMYWJlbChjYXN0ZXIuc3RhdHVzVGV4dCwgc3lzdGVtSW1hZ2U6IGNhc3Rlci5pc1J1bm5pbmcKICAgICAgICAgICAgICAgICAgICAgID8gImNoZWNrbWFyay5jaXJjbGUuZmlsbCIgOiAiY2lyY2xlIikKICAgICAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbikKICAgICAgICAgICAgICAgIGlmIGNhc3Rlci5pc1J1bm5pbmcgfHwgY2FzdGVyLmlzUHJvYmluZyB7CiAgICAgICAgICAgICAgICAgICAgSFN0YWNrKHNwYWNpbmc6IDEyKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoIuW4pyBcKGNhc3Rlci5zZW50RnJhbWVzKSIpCiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoIuWMhSBcKGNhc3Rlci5zZW50UGFja2V0cykiKQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCJwb25nIFwoY2FzdGVyLnBvbmdDb3VudCkiKQogICAgICAgICAgICAgICAgICAgICAgICBpZiBjYXN0ZXIubGFzdFJUVE1zID49IDAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgiUlRUIFwoY2FzdGVyLmxhc3RSVFRNcyltcyIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgi5a6e5rWLIFwoY2FzdGVyLm1lYXN1cmVkRnBzKWZwcyIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIC5mb250KC5jYXB0aW9uMikKICAgICAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZENvbG9yKC5zZWNvbmRhcnkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAhY2FzdGVyLmRhc2hib2FyZFJlcG9ydC5pc0VtcHR5IHsKICAgICAgICAgICAgICAgICAgICBUZXh0KGNhc3Rlci5kYXNoYm9hcmRSZXBvcnQpCiAgICAgICAgICAgICAgICAgICAgICAgIC5mb250KC5jYXB0aW9uMikKICAgICAgICAgICAgICAgICAgICAgICAgLmZvcmVncm91bmRDb2xvcigub3JhbmdlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgVGV4dCgi5pys5py6IFwoY2FzdGVyLmxvY2FsSVBUZXh0KSIpCiAgICAgICAgICAgICAgICAgICAgLmZvbnQoLmNhcHRpb24yKQogICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLnNlY29uZGFyeSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgRGlzY2xvc3VyZUdyb3VwKCLor4rmlq3ml6Xlv5ciLCBpc0V4cGFuZGVkOiAkc2hvd0RpYWcpIHsKICAgICAgICAgICAgICAgIFRleHQoZGlhZ1RleHQpCiAgICAgICAgICAgICAgICAgICAgLmZvbnQoLnN5c3RlbShzaXplOiAxMCwgZGVzaWduOiAubW9ub3NwYWNlZCkpCiAgICAgICAgICAgICAgICAgICAgLnRleHRTZWxlY3Rpb24oLmVuYWJsZWQpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFRleHQoIuWFiOWcqOS5neWPt+WHuuihjOW8gOWQr+aKleWxj+WvvOiIquiuqeS7quihqOi/m+WFpeaOpeaUtuaAge+8jOWGjeeUqOOAjOaOoua0u+iHquWKqOW8gOaKleOAje+8myIKICAgICAgICAgICAgICAgICArICLku6rooajkuIDlm57ljIXlsLHoh6rliqjlvIDmipXjgILkupTlr7jku6rooaggSVAg5LiA6Iis5Li6IDE5Mi4xNjguMS4x77yMIgogICAgICAgICAgICAgICAgICsgIuaJi+acuumhu+S4juS7quihqOi/nuWQjOS4gCBXaS1GaeOAguWjsOmfs+eVmeWcqOaJi+acuuOAgiIpCiAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbjIpCiAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZENvbG9yKC5zZWNvbmRhcnkpCiAgICAgICAgfSBoZWFkZXI6IHsKICAgICAgICAgICAgTGFiZWwoIuaKleWxj+WIsOS5neWPt+S7quihqO+8iOaVtOWxj++8iSIsIHN5c3RlbUltYWdlOiAiYWlycGxheXZpZGVvIikKICAgICAgICB9CiAgICB9Cn0K
+import SwiftUI
+
+/// 投屏到九号仪表的设置面板。
+/// 目标： Cockpit 整屏 → 九号 5 寸（848x480 / 20fps / H.264）
+struct CastSettingsView: View {
+    @EnvironmentObject var caster: CockpitCastEngine
+    @AppStorage("cast_host") private var host = "192.168.1.1"
+    @AppStorage("cast_auto") private var autoCast = false
+    @State private var showDiag = false
+
+    private var diagText: String { Diag.tail(14) }
+
+    var body: some View {
+        Section {
+            HStack {
+                Text("仪表 IP")
+                Spacer()
+                TextField("192.168.1.1", text: $host)
+                    .keyboardType(.decimalPad)
+                    .autocorrectionDisabled()
+                    .textInputAutocapitalization(.never)
+                    .multilineTextAlignment(.trailing)
+                    .frame(maxWidth: 200)
+                    .disabled(caster.isRunning || caster.isProbing)
+                    .foregroundColor(caster.isRunning ? .gray : .primary)
+            }
+
+            HStack(spacing: 10) {
+                Button {
+                    if caster.isRunning {
+                        caster.stop()
+                    } else {
+                        caster.start(host: host)
+                    }
+                } label: {
+                    Label(caster.isRunning ? "停止投屏" : "开始投屏",
+                          systemImage: caster.isRunning ? "stop.circle.fill" : "play.circle.fill")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .tint(caster.isRunning ? .red : .green)
+
+                Button {
+                    if caster.isProbing {
+                        caster.stopProbe()
+                    } else {
+                        caster.startProbe(host: host)
+                    }
+                } label: {
+                    Label(caster.isProbing ? "停止探活" : "探活自动开投",
+                          systemImage: caster.isProbing ? "bolt.horizontal.circle.fill" : "bolt.horizontal.circle")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.bordered)
+                .tint(caster.isProbing ? .orange : .blue)
+            }
+
+            Toggle("打开 App 后自动探活", isOn: $autoCast)
+                .onChange(of: autoCast) { enabled in
+                    if enabled {
+                        caster.startProbe(host: host)
+                    } else {
+                        caster.stopProbe()
+                    }
+                }
+
+            VStack(alignment: .leading, spacing: 4) {
+                Label(caster.statusText, systemImage: caster.isRunning
+                      ? "checkmark.circle.fill" : "circle")
+                    .font(.caption)
+                if caster.isRunning || caster.isProbing {
+                    HStack(spacing: 12) {
+                        Text("帧 \(caster.sentFrames)")
+                        Text("包 \(caster.sentPackets)")
+                        Text("pong \(caster.pongCount)")
+                        if caster.lastRTTMs >= 0 {
+                            Text("RTT \(caster.lastRTTMs)ms")
+                        }
+                        Text("实测 \(caster.measuredFps)fps")
+                    }
+                    .font(.caption2)
+                    .foregroundColor(.secondary)
+                }
+                if !caster.dashboardReport.isEmpty {
+                    Text(caster.dashboardReport)
+                        .font(.caption2)
+                        .foregroundColor(.orange)
+                }
+                Text("本机 \(caster.localIPText)")
+                    .font(.caption2)
+                    .foregroundColor(.secondary)
+            }
+
+            DisclosureGroup("诊断日志", isExpanded: $showDiag) {
+                Text(diagText)
+                    .font(.system(size: 10, design: .monospaced))
+                    .textSelection(.enabled)
+            }
+
+            Text("先在九号出行开启投屏导航让仪表进入接收态，再用「探活自动开投」；"
+                 + "仪表一回包就自动开投。五寸仪表 IP 一般为 192.168.1.1，"
+                 + "手机须与仪表连同一 Wi-Fi。声音留在手机。")
+                .font(.caption2)
+                .foregroundColor(.secondary)
+        } header: {
+            Label("投屏到九号仪表（整屏）", systemImage: "airplayvideo")
+        }
+    }
+}
