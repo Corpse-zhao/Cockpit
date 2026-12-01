@@ -687,41 +687,59 @@ struct NeonDashboard: View {
         GeometryReader { geo in
             let W = geo.size.width
             let H = geo.size.height
-            // 投屏时：aspect-fill 会裁掉左右各约 9%（手机2.17:1→仪表1.77:1）。
-            // 把内容预置在中间 81.5% 宽的安全区，裁掉的只是两侧留白，内容不丢、不变形。
+            // 投屏模式：aspect-fill 会裁掉左右各约 9%（手机2.17:1→仪表1.77:1），
+            // 内容预置中间 81.5% 安全区；手机模式：正常满屏。
             let safeW = caster.castActive ? W * 0.815 : W
 
             ZStack {
                 WallpaperBackground()
 
-                ZStack {
-                    // 数据卡片占左侧约 60%，右侧留给三个读数圆 + 仪表 P 挡卡片
-                    HStack(spacing: 0) {
+                if caster.effectiveCastMode {
+                    // ===== 投屏模式：数据卡片 + 三个小圆（避开 P 挡卡片）=====
+                    ZStack {
+                        HStack(spacing: 0) {
+                            NeonStatusPanel()
+                                .frame(maxWidth: .infinity)
+                                .opacity(revealCards ? 1 : 0)
+                                .offset(y: revealCards ? 0 : 10)
+                            Spacer(minLength: 0).frame(width: 360)
+                        }
+                        .padding(.horizontal, 16)
+                        .padding(.vertical, 8)
+
+                        NeonGauge(
+                            progress: gaugeProgress,
+                            speed: booting ? bootSpeed : central.speedKmh,
+                            powerKW: booting ? 0 : (central.telemetry?.busVoltage ?? 0) * (central.telemetry?.busCurrent ?? 0) / 1000.0,
+                            temp: booting ? nil : central.telemetry?.controllerTemp,
+                            voltage: booting ? 0 : (central.telemetry?.busVoltage ?? 0),
+                            maxSpeed: maxSpeed
+                        )
+                        .scaleEffect(booting ? 0.985 : 1.0)
+                    }
+                    .frame(width: safeW, height: H)
+                    .clipped()
+                } else {
+                    // ===== 手机模式：原版大圆表盘 =====
+                    HStack(spacing: 16) {
                         NeonStatusPanel()
                             .frame(maxWidth: .infinity)
                             .opacity(revealCards ? 1 : 0)
                             .offset(y: revealCards ? 0 : 10)
-                        Spacer(minLength: 0)
-                            .frame(width: 360)
+                        NeonBigGauge(
+                            progress: gaugeProgress,
+                            speed: booting ? bootSpeed : central.speedKmh,
+                            powerKW: booting ? 0 : (central.telemetry?.busVoltage ?? 0) * (central.telemetry?.busCurrent ?? 0) / 1000.0,
+                            temp: booting ? nil : central.telemetry?.controllerTemp,
+                            voltage: booting ? 0 : (central.telemetry?.busVoltage ?? 0),
+                            maxSpeed: maxSpeed
+                        )
+                        .frame(width: 310)
+                        .scaleEffect(booting ? 0.985 : 1.0)
                     }
                     .padding(.horizontal, 16)
                     .padding(.vertical, 8)
-
-                    // 三个读数圆覆盖全屏，按仪表实拍红圈的百分比定位，避开右上 P 挡卡片
-                    NeonGauge(
-                        progress: gaugeProgress,
-                        speed: booting ? bootSpeed : central.speedKmh,
-                        powerKW: booting
-                            ? 0
-                            : (central.telemetry?.busVoltage ?? 0) * (central.telemetry?.busCurrent ?? 0) / 1000.0,
-                        temp: booting ? nil : central.telemetry?.controllerTemp,
-                        voltage: booting ? 0 : (central.telemetry?.busVoltage ?? 0),
-                        maxSpeed: maxSpeed
-                    )
-                    .scaleEffect(booting ? 0.985 : 1.0)
                 }
-                .frame(width: safeW, height: H)
-                .clipped()
             }
             .frame(width: W, height: H)
         }

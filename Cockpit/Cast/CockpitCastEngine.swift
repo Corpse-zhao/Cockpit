@@ -20,6 +20,22 @@ final class CockpitCastEngine: ObservableObject {
     @Published var isProbing: Bool = false
     /// 投屏中：界面据此切到「中间安全区」布局，避免被 aspect-fill 裁掉内容
     @Published var castActive: Bool = false
+    /// 显示模式：true=投屏模式（三个小圆避开 P 挡），false=手机模式（原版大圆）
+    /// 由设置页开关控制；投屏时强制用投屏模式，投屏结束恢复用户选择
+    var castMode: Bool {
+        get { UserDefaults.standard.bool(forKey: "cast_view_mode") }
+        set {
+            objectWillChange.send()
+            UserDefaults.standard.set(newValue, forKey: "cast_view_mode")
+            recomputeMode()
+        }
+    }
+    @Published var effectiveCastMode: Bool = false
+
+    private func recomputeMode() {
+        let eff = castActive || castMode
+        if eff != effectiveCastMode { effectiveCastMode = eff }
+    }
     @Published var sentFrames: Int = 0
     @Published var sentPackets: Int = 0
     @Published var pongCount: Int = 0
@@ -170,6 +186,7 @@ final class CockpitCastEngine: ObservableObject {
         statusText = "投屏中 → \(target):5012（本机 \(localIP ?? "-")）"
         isRunning = true
         castActive = true
+        recomputeMode()
         BackgroundKeeper.shared.start()
         Diag.log("CockpitCast start 完成")
     }
@@ -199,6 +216,7 @@ final class CockpitCastEngine: ObservableObject {
         BackgroundKeeper.shared.stop()
         isRunning = false
         castActive = false
+        recomputeMode()
         if statusText.hasPrefix("投屏中") { statusText = "已停止" }
         Diag.log("CockpitCast stop：\(sentFrames) 帧 / \(sentPackets) 包")
     }

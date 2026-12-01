@@ -114,6 +114,7 @@ struct SettingsView: View {
 
     var body: some View {
         Form {
+            gaugeModeSection
             castSection
             appearanceSection
             weatherSection
@@ -197,6 +198,25 @@ struct SettingsView: View {
         }
         .fullScreenCover(isPresented: $showTutorial) {
             TutorialView()
+        }
+    }
+
+    // MARK: 仪表盘显示模式（手机大圆 / 投屏三圆）
+    private var gaugeModeSection: some View {
+        Section {
+            Picker("显示模式", selection: Binding(
+                get: { caster.castMode },
+                set: { caster.castMode = $0 }
+            )) {
+                Text("手机模式（大圆）").tag(false)
+                Text("投屏模式（三圆避开 P 挡）").tag(true)
+            }
+            .pickerStyle(.segmented)
+            Text("手机模式恢复原版大圆表盘；投屏模式用三个小圆避开九号仪表的 P 挡卡片。投屏时会自动切到投屏模式，结束后恢复这里的设置。")
+                .font(.caption2)
+                .foregroundColor(.secondary)
+        } header: {
+            Label("仪表盘模式", systemImage: "gauge.with.dots.needle.bottom.50percent")
         }
     }
 
